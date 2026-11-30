@@ -1,5 +1,191 @@
 {
-  "generatedAt": "2026-11-29T07:47:20Z",
+  "generatedAt": "2026-11-30T08:48:25Z",
   "isBaselineRun": false,
-  "changes": []
+  "changes": [
+    {
+      "type": "added",
+      "key": "awesome-copilot/flowstudio-power-apps-canvas-edit",
+      "ecosystem": "awesome-copilot",
+      "slug": "flowstudio-power-apps-canvas-edit",
+      "displayName": "Flowstudio Power Apps Canvas Edit",
+      "summary": "生态新增 Skill：Flowstudio Power Apps Canvas Edit",
+      "detectedAt": "2026-11-30T08:49:12Z"
+    },
+    {
+      "type": "added",
+      "key": "awesome-copilot/flowstudio-power-apps-canvas-mcp",
+      "ecosystem": "awesome-copilot",
+      "slug": "flowstudio-power-apps-canvas-mcp",
+      "displayName": "Flowstudio Power Apps Canvas Mcp",
+      "summary": "生态新增 Skill：Flowstudio Power Apps Canvas Mcp",
+      "detectedAt": "2026-11-30T08:49:12Z"
+    },
+    {
+      "type": "added",
+      "key": "awesome-copilot/flowstudio-power-apps-canvas-read",
+      "ecosystem": "awesome-copilot",
+      "slug": "flowstudio-power-apps-canvas-read",
+      "displayName": "Flowstudio Power Apps Canvas Read",
+      "summary": "生态新增 Skill：Flowstudio Power Apps Canvas Read",
+      "detectedAt": "2026-11-30T08:49:12Z"
+    },
+    {
+      "type": "added",
+      "key": "awesome-copilot/flowstudio-power-apps-canvas-ship",
+      "ecosystem": "awesome-copilot",
+      "slug": "flowstudio-power-apps-canvas-ship",
+      "displayName": "Flowstudio Power Apps Canvas Ship",
+      "summary": "生态新增 Skill：Flowstudio Power Apps Canvas Ship",
+      "detectedAt": "2026-11-30T08:49:12Z"
+    },
+    {
+      "type": "added",
+      "key": "awesome-copilot/ingress-nginx-security-backport",
+      "ecosystem": "awesome-copilot",
+      "slug": "ingress-nginx-security-backport",
+      "displayName": "Ingress Nginx Security Backport",
+      "summary": "生态新增 Skill：Ingress Nginx Security Backport",
+      "detectedAt": "2026-11-30T08:49:12Z"
+    },
+    {
+      "type": "added",
+      "key": "awesome-copilot/intent-drift",
+      "ecosystem": "awesome-copilot",
+      "slug": "intent-drift",
+      "displayName": "Intent Drift",
+      "summary": "生态新增 Skill：Intent Drift",
+      "detectedAt": "2026-11-30T08:49:12Z"
+    },
+    {
+      "type": "updated",
+      "key": "awesome-copilot/flowstudio-power-automate-build",
+      "ecosystem": "awesome-copilot",
+      "slug": "flowstudio-power-automate-build",
+      "displayName": "Flowstudio Power Automate Build",
+      "changedFields": [
+        "content"
+      ],
+      "summary": "Skill 内容已更新",
+      "sourceUrl": "https://github.com/github/awesome-copilot/tree/main/skills/flowstudio-power-automate-build",
+      "detectedAt": "2026-11-30T08:49:12Z"
+    },
+    {
+      "type": "updated",
+      "key": "awesome-copilot/flowstudio-power-automate-debug",
+      "ecosystem": "awesome-copilot",
+      "slug": "flowstudio-power-automate-debug",
+      "displayName": "Flowstudio Power Automate Debug",
+      "changedFields": [
+        "content"
+      ],
+      "summary": "Skill 内容已更新",
+      "sourceUrl": "https://github.com/github/awesome-copilot/tree/main/skills/flowstudio-power-automate-debug",
+      "detectedAt": "2026-11-30T08:49:12Z"
+    },
+    {
+      "type": "updated",
+      "key": "awesome-copilot/flowstudio-power-automate-governance",
+      "ecosystem": "awesome-copilot",
+      "slug": "flowstudio-power-automate-governance",
+      "displayName": "Flowstudio Power Automate Governance",
+      "changedFields": [
+        "content"
+      ],
+      "summary": "Skill 内容已更新",
+      "sourceUrl": "https://github.com/github/awesome-copilot/tree/main/skills/flowstudio-power-automate-governance",
+      "detectedAt": "2026-11-30T08:49:12Z"
+    },
+    {
+      "type": "updated",
+      "key": "awesome-copilot/flowstudio-power-automate-mcp",
+      "ecosystem": "awesome-copilot",
+      "slug": "flowstudio-power-automate-mcp",
+      "displayName": "Flowstudio Power Automate Mcp",
+      "changedFields": [
+        "content"
+      ],
+      "summary": "Skill 内容已更新",
+      "sourceUrl": "https://github.com/github/awesome-copilot/tree/main/skills/flowstudio-power-automate-mcp",
+      "detectedAt": "2026-11-30T08:49:12Z"
+    },
+    {
+      "type": "updated",
+      "key": "awesome-copilot/flowstudio-power-automate-monitoring",
+      "ecosystem": "awesome-copilot",
+      "slug": "flowstudio-power-automate-monitoring",
+      "displayName": "Flowstudio Power Automate Monitoring",
+      "changedFields": [
+        "content"
+      ],
+      "summary": "Skill 内容已更新",
+      "sourceUrl": "https://github.com/github/awesome-copilot/tree/main/skills/flowstudio-power-automate-monitoring",
+      "detectedAt": "2026-11-30T08:49:12Z"
+    },
+    {
+      "type": "updated",
+      "key": "awesome-copilot/gem-devops-guidelines",
+      "ecosystem": "awesome-copilot",
+      "slug": "gem-devops-guidelines",
+      "displayName": "Gem Devops Guidelines",
+      "changedFields": [
+        "content"
+      ],
+      "summary": "Skill 内容已更新",
+      "sourceUrl": "https://github.com/github/awesome-copilot/tree/main/skills/gem-devops-guidelines",
+      "detectedAt": "2026-11-30T08:49:12Z"
+    },
+    {
+      "type": "updated",
+      "key": "awesome-copilot/postgresql-optimization",
+      "ecosystem": "awesome-copilot",
+      "slug": "postgresql-optimization",
+      "displayName": "Postgresql Optimization",
+      "changedFields": [
+        "content"
+      ],
+      "summary": "Skill 内容已更新",
+      "sourceUrl": "https://github.com/github/awesome-copilot/tree/main/skills/postgresql-optimization",
+      "detectedAt": "2026-11-30T08:49:12Z"
+    },
+    {
+      "type": "updated",
+      "key": "awesome-copilot/prompt-optimizer",
+      "ecosystem": "awesome-copilot",
+      "slug": "prompt-optimizer",
+      "displayName": "Prompt Optimizer",
+      "changedFields": [
+        "content"
+      ],
+      "summary": "Skill 内容已更新",
+      "sourceUrl": "https://github.com/github/awesome-copilot/tree/main/skills/prompt-optimizer",
+      "detectedAt": "2026-11-30T08:49:12Z"
+    },
+    {
+      "type": "updated",
+      "key": "awesome-copilot/roslyn-analyzers",
+      "ecosystem": "awesome-copilot",
+      "slug": "roslyn-analyzers",
+      "displayName": "Roslyn Analyzers",
+      "changedFields": [
+        "content"
+      ],
+      "summary": "Skill 内容已更新",
+      "sourceUrl": "https://github.com/github/awesome-copilot/tree/main/skills/roslyn-analyzers",
+      "detectedAt": "2026-11-30T08:49:12Z"
+    },
+    {
+      "type": "updated",
+      "key": "awesome-copilot/typescript-mcp-server-generator",
+      "ecosystem": "awesome-copilot",
+      "slug": "typescript-mcp-server-generator",
+      "displayName": "Typescript Mcp Server Generator",
+      "changedFields": [
+        "content",
+        "description"
+      ],
+      "summary": "description 更新：Use this skill when the user wants to create a new Model Context Protocol (MCP) server in TypeScript…",
+      "sourceUrl": "https://github.com/github/awesome-copilot/tree/main/skills/typescript-mcp-server-generator",
+      "detectedAt": "2026-11-30T08:49:12Z"
+    }
+  ]
 }

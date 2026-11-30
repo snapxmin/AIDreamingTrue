@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2026-11-29T07:50:00Z",
+    "lastUpdated": "2026-11-30T08:50:42Z",
     "skillCount": 20,
-    "totalComments": 83,
+    "totalComments": 78,
     "sources": [
       "hacker-news",
       "github",
@@ -15,7 +15,7 @@
       "slug": "brainstorming",
       "ecosystem": "superpowers",
       "displayName": "Brainstorming",
-      "feedbackCount": 5,
+      "feedbackCount": 3,
       "comments": [
         {
           "id": "github-https-github-com-obra-superpowers-issues-2530-mbcrawfo",
@@ -29,17 +29,6 @@
           "sentiment": "negative"
         },
         {
-          "id": "github-https-github-com-obra-superpowers-issues-2734-adi-jaya",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "adi-jaya",
-          "date": "2026-11-24",
-          "text": "brainstorming/visual-companion: local server reaped immediately on subshell exit in modern agent harnesses without daemon flag - [x] I searched existing issues and this is not a duplicate ## Who's filing this report? Filing on behalf of user @adi-jaya using Antigravity AI assistant. ## Human-authored summary \"The URL does not display the mockup because the local server process (node server.cjs) is automatically terminated (reaped) by the runner system as soon as the initialization command finishes executing. In the current agent execution environment, non-daemon subshell processes are automati",
-          "url": "https://github.com/obra/superpowers/issues/2734",
-          "score": 1,
-          "sentiment": "negative"
-        },
-        {
           "id": "github-https-github-com-obra-superpowers-issues-2757-jpsamuelson",
           "source": "github",
           "sourceLabel": "GitHub",
@@ -48,17 +37,6 @@
           "text": "brainstorming visual companion: one failing request kills the server; start-server.sh emits invalid JSON on quotes - [x] I searched existing issues and this is not a duplicate ## Who's filing this report? (required) <!-- FILL IN: who you are. --> Drafted by Claude Code (Claude Opus 5.5) at my request, then reviewed and posted by me. My instruction, translated from German: \"Plan the open points 1-3 and fix them. Also write an issue text with a diff that I can put on GitHub.\" Context: I ported the visual companion into my own Claude Code skills, and a code review of that port turned up these bug",
           "url": "https://github.com/obra/superpowers/issues/2757",
           "score": 1,
-          "sentiment": "negative"
-        },
-        {
-          "id": "github-https-github-com-obra-superpowers-issues-2753-umeshkumar20540-oss",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "umeshkumar20540-oss",
-          "date": "2026-11-27",
-          "text": "Feature request: lightweight \"fast-track\" mode for small, single-file changes and quick bug fixes - [x] I searched existing issues and this has not been proposed before ## Who's filing this request? (required) I am a human developer (`@umeshkumar20540-oss`) filing this request directly based on my own workflow. ## Human-authored summary (required, under 200 words) Superpowers' full pipeline (brainstorming, worktree setup, multi-task planning, subagent dispatch, and TDD) is great for building new features, but it feels too heavy for tiny, well-scoped tasks like a 3-line bug fix or a single-file",
-          "url": "https://github.com/obra/superpowers/issues/2753",
-          "score": 0,
           "sentiment": "negative"
         },
         {
@@ -294,7 +272,7 @@
       "slug": "requesting-code-review",
       "ecosystem": "superpowers",
       "displayName": "Requesting Code Review",
-      "feedbackCount": 3,
+      "feedbackCount": 2,
       "comments": [
         {
           "id": "github-https-github-com-obra-superpowers-issues-2034-vida994",
@@ -306,17 +284,6 @@
           "url": "https://github.com/obra/superpowers/issues/2034",
           "score": 3,
           "sentiment": "positive"
-        },
-        {
-          "id": "github-https-github-com-obra-superpowers-issues-2612-mattallshops",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "mattallshops",
-          "date": "2026-10-23",
-          "text": "subagent-driven-development: 15-task port of a ~2,000-line R script hit 5 session limits; coordinator context grew to 830k tokens (Claude Code) - [x] I searched existing issues and this is not a duplicate (searched: token, tokens, context window, controller, expensive, rate limit, long session, session limit, cost, test suite slow; closest: #1152 \"Codex: Implementation of relatively simple plan with subagent-driven development consumes full 5h token budget in a single run (PLUS plan)\", which is on Codex with 5.0.7) ## Environment (required) | Field | Value | Provenance / supporting evidence | ",
-          "url": "https://github.com/obra/superpowers/issues/2612",
-          "score": 2,
-          "sentiment": "negative"
         },
         {
           "id": "github-https-github-com-obra-superpowers-issues-2750-hephyrian",
@@ -335,7 +302,7 @@
       "slug": "using-superpowers",
       "ecosystem": "superpowers",
       "displayName": "Using Superpowers",
-      "feedbackCount": 3,
+      "feedbackCount": 2,
       "comments": [
         {
           "id": "github-https-github-com-obra-superpowers-issues-2530-mbcrawfo",
@@ -346,17 +313,6 @@
           "text": "v7's brainstorm questions are rather annoying Using v7 of the plugin with Claude Code, all results mention are from Opus 5.5. Since I started using superpowers I have always used the brainstorming skill as the entrypoint to all work. I usually use it even when there's an existing spec file or partially completed design, with my intent being \"ensure this work is well defined, spec is accurate, up to date, and complete.\" This does seem to be what the skill has driven models to do, and this flow has worked very well. v7's changes that force model to ask questions during brainstorming lead to some",
           "url": "https://github.com/obra/superpowers/issues/2530",
           "score": 50,
-          "sentiment": "negative"
-        },
-        {
-          "id": "github-https-github-com-obra-superpowers-issues-2753-umeshkumar20540-oss",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "umeshkumar20540-oss",
-          "date": "2026-11-27",
-          "text": "Feature request: lightweight \"fast-track\" mode for small, single-file changes and quick bug fixes - [x] I searched existing issues and this has not been proposed before ## Who's filing this request? (required) I am a human developer (`@umeshkumar20540-oss`) filing this request directly based on my own workflow. ## Human-authored summary (required, under 200 words) Superpowers' full pipeline (brainstorming, worktree setup, multi-task planning, subagent dispatch, and TDD) is great for building new features, but it feels too heavy for tiny, well-scoped tasks like a 3-line bug fix or a single-file",
-          "url": "https://github.com/obra/superpowers/issues/2753",
-          "score": 0,
           "sentiment": "negative"
         },
         {
@@ -754,7 +710,7 @@
       "slug": "skill-creator",
       "ecosystem": "anthropics-skills",
       "displayName": "Skill Creator",
-      "feedbackCount": 7,
+      "feedbackCount": 6,
       "comments": [
         {
           "id": "github-https-github-com-anthropics-skills-issues-1706-stillpimpn",
@@ -766,17 +722,6 @@
           "url": "https://github.com/anthropics/skills/issues/1706",
           "score": 3,
           "sentiment": "positive"
-        },
-        {
-          "id": "github-https-github-com-anthropics-skills-issues-2190-junpei-8",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "junpei-8",
-          "date": "2026-11-11",
-          "text": "skill-creator: eval viewer SIGTERMs unrelated processes on an occupied port ## Problem The skill-creator eval viewer terminates processes using the requested port before it tries to bind, without checking that those processes belong to the viewer. Starting a review can therefore terminate an unrelated development server or another accessible process using that port. ## Current source Verified at commit `2c5958ecac7cee2b583967a2c4981d0f4a75c579`: - [`skills/skill-creator/eval-viewer/generate_review.py:288-306`](https://github.com/anthropics/skills/blob/2c5958ecac7cee2b583967a2c4981d0f4a75c579/s",
-          "url": "https://github.com/anthropics/skills/issues/2190",
-          "score": 2,
-          "sentiment": "negative"
         },
         {
           "id": "github-https-github-com-anthropics-skills-issues-2195-louis8408",
