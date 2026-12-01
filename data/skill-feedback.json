@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2026-11-30T09:19:18Z",
+    "lastUpdated": "2026-12-01T16:26:52Z",
     "skillCount": 20,
-    "totalComments": 78,
+    "totalComments": 75,
     "sources": [
       "hacker-news",
       "github",
@@ -15,40 +15,18 @@
       "slug": "brainstorming",
       "ecosystem": "superpowers",
       "displayName": "Brainstorming",
-      "feedbackCount": 3,
+      "feedbackCount": 1,
       "comments": [
         {
-          "id": "github-https-github-com-obra-superpowers-issues-2530-mbcrawfo",
+          "id": "github-https-github-com-obra-superpowers-issues-2725-robbiesierra",
           "source": "github",
           "sourceLabel": "GitHub",
-          "author": "mbcrawfo",
-          "date": "2026-10-16",
-          "text": "v7's brainstorm questions are rather annoying Using v7 of the plugin with Claude Code, all results mention are from Opus 5.5. Since I started using superpowers I have always used the brainstorming skill as the entrypoint to all work. I usually use it even when there's an existing spec file or partially completed design, with my intent being \"ensure this work is well defined, spec is accurate, up to date, and complete.\" This does seem to be what the skill has driven models to do, and this flow has worked very well. v7's changes that force model to ask questions during brainstorming lead to some",
-          "url": "https://github.com/obra/superpowers/issues/2530",
-          "score": 50,
-          "sentiment": "negative"
-        },
-        {
-          "id": "github-https-github-com-obra-superpowers-issues-2757-jpsamuelson",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "jpsamuelson",
-          "date": "2026-11-28",
-          "text": "brainstorming visual companion: one failing request kills the server; start-server.sh emits invalid JSON on quotes - [x] I searched existing issues and this is not a duplicate ## Who's filing this report? (required) <!-- FILL IN: who you are. --> Drafted by Claude Code (Claude Opus 5.5) at my request, then reviewed and posted by me. My instruction, translated from German: \"Plan the open points 1-3 and fix them. Also write an issue text with a diff that I can put on GitHub.\" Context: I ported the visual companion into my own Claude Code skills, and a code review of that port turned up these bug",
-          "url": "https://github.com/obra/superpowers/issues/2757",
+          "author": "robbiesierra",
+          "date": "2026-11-21",
+          "text": "superpowers: visual companion drops brainstorm.choice() events and loses its screen directory after a restart ## Who's filing this report? (Filer: say who you are and that this came from reading the source, not from a session.) ## Human-authored summary (Filer: write this section yourself, in your own words, before filing.) ## What happened? Two paths in the brainstorming visual companion lose the link between what the agent does and what the server sees. **1. `brainstorm.choice()` events are dropped.** `helper.js` exposes `window.brainstorm.choice(value, metadata)`, which sends `{ type: 'choi",
+          "url": "https://github.com/obra/superpowers/issues/2725",
           "score": 1,
-          "sentiment": "negative"
-        },
-        {
-          "id": "github-https-github-com-obra-superpowers-issues-2758-3pilef",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "3pilef",
-          "date": "2026-11-29",
-          "text": "writing-plans: plan PR boundaries by reviewable size, and don't pin test scope - [x] I searched existing issues and this has not been proposed before ## Who's filing this request? (required) I'm a developer using superpowers to prepare and design features end to end. ## Human-authored summary (required, under 200 words) I was trying to develop a feature that turned out in a single very large PR. When trying to re-work and break into smaller PRs, there was some duplication and the breaking of such activities would have been better if it was considered from the get go, during planning. ## What p",
-          "url": "https://github.com/obra/superpowers/issues/2758",
-          "score": 0,
-          "sentiment": "negative"
+          "sentiment": "positive"
         }
       ]
     },
@@ -130,6 +108,17 @@
           "sentiment": "negative"
         },
         {
+          "id": "github-https-github-com-obra-superpowers-issues-2449-abat-kek",
+          "source": "github",
+          "sourceLabel": "GitHub",
+          "author": "abat-kek",
+          "date": "2026-10-03",
+          "text": "systematic-debugging: check the hypothesis against the user's own data before reporting it as the cause - [x] I searched existing issues and this has not been proposed before ## What problem does this solve? The user reported: \"an all-day event shows on two days in the calendar\". I derived a cause from the code (an all-day toggle kept an end date on the following day when the pre-filled time slot started late in the evening), reproduced it with a unit test and in the browser with fabricated input, fixed it, committed, and reported it as \"the cause\". Only afterwards, at the user's request, did ",
+          "url": "https://github.com/obra/superpowers/issues/2449",
+          "score": 2,
+          "sentiment": "negative"
+        },
+        {
           "id": "github-https-github-com-obra-superpowers-issues-2699-nverheyen",
           "source": "github",
           "sourceLabel": "GitHub",
@@ -138,17 +127,6 @@
           "text": "using-superpowers: pressure wording over-triggers skills on current Claude models The `using-superpowers` skill (7.0.2, `skills/using-superpowers/SKILL.md`) relies on high-pressure wording to make the model reach for skills: - `<EXTREMELY-IMPORTANT>` blocks - \"If you think there is even a 1% chance a skill might apply … you ABSOLUTELY MUST invoke the skill.\" - \"IF A SKILL APPLIES TO YOUR TASK, YOU DO NOT HAVE A CHOICE.\" - a 12-row \"Red Flags\" table that treats any judgment about skipping a skill as rationalizing The same wording appears in `writing-skills` (\"you MUST STOP\", \"MANDATORY for EACH",
           "url": "https://github.com/obra/superpowers/issues/2699",
           "score": 2,
-          "sentiment": "negative"
-        },
-        {
-          "id": "github-https-github-com-obra-superpowers-issues-2449-abat-kek",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "abat-kek",
-          "date": "2026-10-03",
-          "text": "systematic-debugging: check the hypothesis against the user's own data before reporting it as the cause - [x] I searched existing issues and this has not been proposed before ## What problem does this solve? The user reported: \"an all-day event shows on two days in the calendar\". I derived a cause from the code (an all-day toggle kept an end date on the following day when the pre-filled time slot started late in the evening), reproduced it with a unit test and in the browser with fabricated input, fixed it, committed, and reported it as \"the cause\". Only afterwards, at the user's request, did ",
-          "url": "https://github.com/obra/superpowers/issues/2449",
-          "score": 1,
           "sentiment": "negative"
         },
         {
@@ -302,19 +280,8 @@
       "slug": "using-superpowers",
       "ecosystem": "superpowers",
       "displayName": "Using Superpowers",
-      "feedbackCount": 2,
+      "feedbackCount": 1,
       "comments": [
-        {
-          "id": "github-https-github-com-obra-superpowers-issues-2530-mbcrawfo",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "mbcrawfo",
-          "date": "2026-10-16",
-          "text": "v7's brainstorm questions are rather annoying Using v7 of the plugin with Claude Code, all results mention are from Opus 5.5. Since I started using superpowers I have always used the brainstorming skill as the entrypoint to all work. I usually use it even when there's an existing spec file or partially completed design, with my intent being \"ensure this work is well defined, spec is accurate, up to date, and complete.\" This does seem to be what the skill has driven models to do, and this flow has worked very well. v7's changes that force model to ask questions during brainstorming lead to some",
-          "url": "https://github.com/obra/superpowers/issues/2530",
-          "score": 50,
-          "sentiment": "negative"
-        },
         {
           "id": "github-https-github-com-obra-superpowers-issues-2758-3pilef",
           "source": "github",
@@ -735,6 +702,17 @@
           "sentiment": "negative"
         },
         {
+          "id": "github-https-github-com-anthropics-skills-issues-2298-shuhunb515",
+          "source": "github",
+          "sourceLabel": "GitHub",
+          "author": "shuhuNB515",
+          "date": "2026-11-28",
+          "text": "skill-creator: SKILL.md saved as UTF-8 with BOM (Windows default) is rejected as \"missing frontmatter\" by the validator and eval tooling ## Summary A SKILL.md saved as **UTF-8 with BOM** — the default in several Windows editors and in Windows PowerShell 5.1 (`Out-File`, `Set-Content`) — is rejected by skill-creator's tooling as \"missing frontmatter\", even though the file is perfectly valid. Two readers are affected, and together they cover every SKILL.md read in the skill-creator toolchain: 1. **`scripts/quick_validate.py`** (`validate_skill`) — `read_text()` (or `read_text(encoding=\"utf-8\")`)",
+          "url": "https://github.com/anthropics/skills/issues/2298",
+          "score": 1,
+          "sentiment": "negative"
+        },
+        {
           "id": "github-https-github-com-anthropics-skills-issues-2084-benharvey-bis",
           "source": "github",
           "sourceLabel": "GitHub",
@@ -764,17 +742,6 @@
           "date": "2026-11-14",
           "text": "Consider a bounded entrypoint for skill-creator ## Problem The public `skills/skill-creator/SKILL.md` is 33,168 bytes at blob `65b3a402dbd09b8e83f9d637c6b553875189085c`. Some agent environments impose a roughly 15 KiB skill-entry or tool-output budget. Loading an entry of this size in such an environment can truncate the instructions; this is not a claim that every host has this limit. ## Reproduce the size ```sh curl -fsSL https://raw.githubusercontent.com/anthropics/skills/main/skills/skill-creator/SKILL.md | wc -c ``` ## Proposed direction Consider keeping the entrypoint focused on the main",
           "url": "https://github.com/anthropics/skills/issues/2220",
-          "score": 0,
-          "sentiment": "negative"
-        },
-        {
-          "id": "github-https-github-com-anthropics-skills-issues-2298-shuhunb515",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "shuhuNB515",
-          "date": "2026-11-28",
-          "text": "skill-creator: SKILL.md saved as UTF-8 with BOM (Windows default) is rejected as \"missing frontmatter\" by the validator and eval tooling ## Summary A SKILL.md saved as **UTF-8 with BOM** — the default in several Windows editors and in Windows PowerShell 5.1 (`Out-File`, `Set-Content`) — is rejected by skill-creator's tooling as \"missing frontmatter\", even though the file is perfectly valid. Two readers are affected, and together they cover every SKILL.md read in the skill-creator toolchain: 1. **`scripts/quick_validate.py`** (`validate_skill`) — `read_text()` (or `read_text(encoding=\"utf-8\")`)",
-          "url": "https://github.com/anthropics/skills/issues/2298",
           "score": 0,
           "sentiment": "negative"
         }
