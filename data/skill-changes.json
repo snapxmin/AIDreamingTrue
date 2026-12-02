@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-01T16:23:29Z",
+  "generatedAt": "2026-12-02T21:49:54Z",
   "isBaselineRun": false,
   "changes": [
     {
       "type": "updated",
-      "key": "awesome-copilot/agent-owasp-compliance",
-      "ecosystem": "awesome-copilot",
-      "slug": "agent-owasp-compliance",
-      "displayName": "Agent Owasp Compliance",
+      "key": "anthropics-skills/claude-api",
+      "ecosystem": "anthropics-skills",
+      "slug": "claude-api",
+      "displayName": "Claude Api",
       "changedFields": [
         "content"
       ],
       "summary": "Skill 内容已更新",
-      "sourceUrl": "https://github.com/github/awesome-copilot/tree/main/skills/agent-owasp-compliance",
-      "detectedAt": "2026-12-01T16:24:55Z"
+      "sourceUrl": "https://github.com/anthropics/skills/tree/main/skills/claude-api",
+      "detectedAt": "2026-12-02T21:50:43Z"
     }
   ]
 }

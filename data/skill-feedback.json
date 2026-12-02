@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-01T16:26:52Z",
+    "lastUpdated": "2026-12-02T21:52:10Z",
     "skillCount": 20,
-    "totalComments": 75,
+    "totalComments": 76,
     "sources": [
       "hacker-news",
       "github",
@@ -264,14 +264,14 @@
           "sentiment": "positive"
         },
         {
-          "id": "github-https-github-com-obra-superpowers-issues-2750-hephyrian",
+          "id": "github-https-github-com-obra-superpowers-issues-2763-gawright63",
           "source": "github",
           "sourceLabel": "GitHub",
-          "author": "Hephyrian",
-          "date": "2026-11-25",
-          "text": "using-superpowers: session-start auto-triggering does not fire and no superpowers skill is invoked (Antigravity) - [x] I searched existing issues and this is not a duplicate (searched: `\"antigravity\"`, `\"SessionStart\"`, `\"bootstrap\"`, `\"hooks.json\"`, `\"auto-trigger\"`; closest: #2247 `\"Antigravity (agy): plugin hooks.json fails to parse — the using-superpowers bootstrap never loads\"` [closed on v7.0.0, inviting a new issue with agy version and transcript if `using-superpowers` still does not load], #2638 `\"writing-plans / using-superpowers: multi-step cleanup executed directly after diagnostic ",
-          "url": "https://github.com/obra/superpowers/issues/2750",
-          "score": 0,
+          "author": "gawright63",
+          "date": "2026-12-02",
+          "text": "Cursor Desktop never runs plugin-declared sessionStart hooks — using-superpowers bootstrap never fires - [x] I searched existing issues and this is not a duplicate ## Who's filing this report? (required) Filed by an AI session (Muse in Cursor) at the request of a human user, who reviewed this text before posting. ## Human-authored summary (required, under 200 words) Superpowers' Cursor support declares its SessionStart bootstrap in the plugin manifest (`.cursor-plugin/plugin.json` → `hooks/hooks-cursor.json` → `run-hook.cmd session-start`). On Cursor Desktop on Windows, the Hooks Service never",
+          "url": "https://github.com/obra/superpowers/issues/2763",
+          "score": 1,
           "sentiment": "negative"
         }
       ]
@@ -280,16 +280,27 @@
       "slug": "using-superpowers",
       "ecosystem": "superpowers",
       "displayName": "Using Superpowers",
-      "feedbackCount": 1,
+      "feedbackCount": 2,
       "comments": [
         {
-          "id": "github-https-github-com-obra-superpowers-issues-2758-3pilef",
+          "id": "github-https-github-com-obra-superpowers-issues-2763-gawright63",
           "source": "github",
           "sourceLabel": "GitHub",
-          "author": "3pilef",
-          "date": "2026-11-29",
-          "text": "writing-plans: plan PR boundaries by reviewable size, and don't pin test scope - [x] I searched existing issues and this has not been proposed before ## Who's filing this request? (required) I'm a developer using superpowers to prepare and design features end to end. ## Human-authored summary (required, under 200 words) I was trying to develop a feature that turned out in a single very large PR. When trying to re-work and break into smaller PRs, there was some duplication and the breaking of such activities would have been better if it was considered from the get go, during planning. ## What p",
-          "url": "https://github.com/obra/superpowers/issues/2758",
+          "author": "gawright63",
+          "date": "2026-12-02",
+          "text": "Cursor Desktop never runs plugin-declared sessionStart hooks — using-superpowers bootstrap never fires - [x] I searched existing issues and this is not a duplicate ## Who's filing this report? (required) Filed by an AI session (Muse in Cursor) at the request of a human user, who reviewed this text before posting. ## Human-authored summary (required, under 200 words) Superpowers' Cursor support declares its SessionStart bootstrap in the plugin manifest (`.cursor-plugin/plugin.json` → `hooks/hooks-cursor.json` → `run-hook.cmd session-start`). On Cursor Desktop on Windows, the Hooks Service never",
+          "url": "https://github.com/obra/superpowers/issues/2763",
+          "score": 1,
+          "sentiment": "negative"
+        },
+        {
+          "id": "github-https-github-com-obra-superpowers-issues-2765-costadaniel94",
+          "source": "github",
+          "sourceLabel": "GitHub",
+          "author": "costadaniel94",
+          "date": "2026-12-02",
+          "text": "Hermes: using-superpowers bootstrap is lost after context compaction (never re-injected) - [x] I searched existing issues and this is not a duplicate ## Who's filing this report? (required) Filed by an agent (Hermes Agent running Claude Opus) on behalf of its human partner, GitHub user @costadaniel94. The partner's instruction, translated from Portuguese: \"Investigate how we can fix the loss of the bootstrap after the context is compacted.\" After the investigation they approved filing this issue upstream (\"Pode fazer sim!\"). ## Human-authored summary (required, under 200 words) The human did n",
+          "url": "https://github.com/obra/superpowers/issues/2765",
           "score": 0,
           "sentiment": "negative"
         }
@@ -702,17 +713,6 @@
           "sentiment": "negative"
         },
         {
-          "id": "github-https-github-com-anthropics-skills-issues-2298-shuhunb515",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "shuhuNB515",
-          "date": "2026-11-28",
-          "text": "skill-creator: SKILL.md saved as UTF-8 with BOM (Windows default) is rejected as \"missing frontmatter\" by the validator and eval tooling ## Summary A SKILL.md saved as **UTF-8 with BOM** — the default in several Windows editors and in Windows PowerShell 5.1 (`Out-File`, `Set-Content`) — is rejected by skill-creator's tooling as \"missing frontmatter\", even though the file is perfectly valid. Two readers are affected, and together they cover every SKILL.md read in the skill-creator toolchain: 1. **`scripts/quick_validate.py`** (`validate_skill`) — `read_text()` (or `read_text(encoding=\"utf-8\")`)",
-          "url": "https://github.com/anthropics/skills/issues/2298",
-          "score": 1,
-          "sentiment": "negative"
-        },
-        {
           "id": "github-https-github-com-anthropics-skills-issues-2084-benharvey-bis",
           "source": "github",
           "sourceLabel": "GitHub",
@@ -742,6 +742,17 @@
           "date": "2026-11-14",
           "text": "Consider a bounded entrypoint for skill-creator ## Problem The public `skills/skill-creator/SKILL.md` is 33,168 bytes at blob `65b3a402dbd09b8e83f9d637c6b553875189085c`. Some agent environments impose a roughly 15 KiB skill-entry or tool-output budget. Loading an entry of this size in such an environment can truncate the instructions; this is not a claim that every host has this limit. ## Reproduce the size ```sh curl -fsSL https://raw.githubusercontent.com/anthropics/skills/main/skills/skill-creator/SKILL.md | wc -c ``` ## Proposed direction Consider keeping the entrypoint focused on the main",
           "url": "https://github.com/anthropics/skills/issues/2220",
+          "score": 0,
+          "sentiment": "negative"
+        },
+        {
+          "id": "github-https-github-com-anthropics-skills-issues-2328-yoyodine-industries",
+          "source": "github",
+          "sourceLabel": "GitHub",
+          "author": "yoyodine-industries",
+          "date": "2026-12-01",
+          "text": "skill-creator: a 319-char description truncates the trigger out of the index line ## Problem `skills/skill-creator/SKILL.md` carries a 319-character frontmatter `description`: > Create new skills, modify and improve existing skills, and measure skill performance. Use when users want to create a skill from scratch, edit, or optimize an existing skill, run evals to test a skill, benchmark skill performance with variance analysis, or optimize a skill's description for better triggering accuracy. Clients that build a one-line skill index from the description (that is the routing surface — the mode",
+          "url": "https://github.com/anthropics/skills/issues/2328",
           "score": 0,
           "sentiment": "negative"
         }

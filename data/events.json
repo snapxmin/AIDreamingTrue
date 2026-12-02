@@ -1,5 +1,20 @@
 [
   {
+    "id": "auto-claude-v2-1-334",
+    "title": "Claude Code v2.1.334 发布",
+    "date": "2026-12-01",
+    "category": "产品",
+    "topic": "Agent",
+    "company": "Anthropic",
+    "heat": 75,
+    "growth": 8,
+    "sourceTier": "A",
+    "summary": "## What's changed  - Added a search box to `/model` when the list has more than 25 models, matching names and model IDs; press ↓ for `s` and number keys (anthropics/claude-code#99239) (anthropics/clau",
+    "whyImportant": "Claude Code 持续高频迭代，终端 Agent 能力不断增强。",
+    "impact": "关注 release notes 中的权限、MCP 和 subagent 相关变更。",
+    "sourceUrl": "https://github.com/anthropics/claude-code/releases/tag/v2.1.334"
+  },
+  {
     "id": "auto-claude-v2-1-333",
     "title": "Claude Code v2.1.333 发布",
     "date": "2026-11-30",
