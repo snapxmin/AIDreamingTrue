@@ -1,19 +1,5 @@
 {
-  "generatedAt": "2026-12-02T21:49:54Z",
+  "generatedAt": "2026-12-04T01:18:26Z",
   "isBaselineRun": false,
-  "changes": [
-    {
-      "type": "updated",
-      "key": "anthropics-skills/claude-api",
-      "ecosystem": "anthropics-skills",
-      "slug": "claude-api",
-      "displayName": "Claude Api",
-      "changedFields": [
-        "content"
-      ],
-      "summary": "Skill 内容已更新",
-      "sourceUrl": "https://github.com/anthropics/skills/tree/main/skills/claude-api",
-      "detectedAt": "2026-12-02T21:50:43Z"
-    }
-  ]
+  "changes": []
 }

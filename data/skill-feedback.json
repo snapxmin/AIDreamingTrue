@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-02T21:52:10Z",
+    "lastUpdated": "2026-12-04T01:22:23Z",
     "skillCount": 20,
-    "totalComments": 76,
+    "totalComments": 77,
     "sources": [
       "hacker-news",
       "github",
@@ -64,7 +64,7 @@
       "slug": "writing-plans",
       "ecosystem": "superpowers",
       "displayName": "Writing Plans",
-      "feedbackCount": 2,
+      "feedbackCount": 3,
       "comments": [
         {
           "id": "github-https-github-com-obra-superpowers-issues-2092-glen-84",
@@ -87,6 +87,17 @@
           "url": "https://github.com/obra/superpowers/issues/2758",
           "score": 0,
           "sentiment": "negative"
+        },
+        {
+          "id": "github-https-github-com-obra-superpowers-issues-2768-kurtsson",
+          "source": "github",
+          "sourceLabel": "GitHub",
+          "author": "kurtsson",
+          "date": "2026-12-03",
+          "text": "writing-plans: plan header hard-codes \"subagent-driven-development (recommended)\", contradicting the per-plan recommendation in the handoff **Version:** 7.0.2 (Claude Code) ### What happens `skills/writing-plans/SKILL.md` requires every plan to start with this header: > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. The Execution Handoff section of the same skill asks the agent to recommend *one* approach for *this* plan, with a reason drawn from the plan (\"For this plan ",
+          "url": "https://github.com/obra/superpowers/issues/2768",
+          "score": 0,
+          "sentiment": "positive"
         }
       ]
     },
@@ -223,17 +234,6 @@
           "sentiment": "negative"
         },
         {
-          "id": "github-https-github-com-obra-superpowers-issues-2723-robbiesierra",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "robbiesierra",
-          "date": "2026-11-21",
-          "text": "superpowers: executing-plans helpers still exec sibling scripts directly, so Native execution fails where exec bits are stripped ## Who's filing this report? (Filer: say who you are and that this came from reading the source, not from a session.) ## Human-authored summary (Filer: write this section yourself, in your own words, before filing.) ## What happened? The Native executor's helper scripts still run sibling scripts by direct exec, so they fail on installs where a packager strips executable bits. The v6.4.1 release notes say this case was fixed for every bundled script: > Skill prose now",
-          "url": "https://github.com/obra/superpowers/issues/2723",
-          "score": 2,
-          "sentiment": "neutral"
-        },
-        {
           "id": "github-https-github-com-obra-superpowers-issues-2758-3pilef",
           "source": "github",
           "sourceLabel": "GitHub",
@@ -243,6 +243,17 @@
           "url": "https://github.com/obra/superpowers/issues/2758",
           "score": 0,
           "sentiment": "negative"
+        },
+        {
+          "id": "github-https-github-com-obra-superpowers-issues-2768-kurtsson",
+          "source": "github",
+          "sourceLabel": "GitHub",
+          "author": "kurtsson",
+          "date": "2026-12-03",
+          "text": "writing-plans: plan header hard-codes \"subagent-driven-development (recommended)\", contradicting the per-plan recommendation in the handoff **Version:** 7.0.2 (Claude Code) ### What happens `skills/writing-plans/SKILL.md` requires every plan to start with this header: > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. The Execution Handoff section of the same skill asks the agent to recommend *one* approach for *this* plan, with a reason drawn from the plan (\"For this plan ",
+          "url": "https://github.com/obra/superpowers/issues/2768",
+          "score": 0,
+          "sentiment": "positive"
         }
       ]
     },
@@ -301,7 +312,7 @@
           "date": "2026-12-02",
           "text": "Hermes: using-superpowers bootstrap is lost after context compaction (never re-injected) - [x] I searched existing issues and this is not a duplicate ## Who's filing this report? (required) Filed by an agent (Hermes Agent running Claude Opus) on behalf of its human partner, GitHub user @costadaniel94. The partner's instruction, translated from Portuguese: \"Investigate how we can fix the loss of the bootstrap after the context is compacted.\" After the investigation they approved filing this issue upstream (\"Pode fazer sim!\"). ## Human-authored summary (required, under 200 words) The human did n",
           "url": "https://github.com/obra/superpowers/issues/2765",
-          "score": 0,
+          "score": 1,
           "sentiment": "negative"
         }
       ]
