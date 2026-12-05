@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-04T01:22:23Z",
+    "lastUpdated": "2026-12-05T08:13:59Z",
     "skillCount": 20,
     "totalComments": 77,
     "sources": [
@@ -282,7 +282,7 @@
           "date": "2026-12-02",
           "text": "Cursor Desktop never runs plugin-declared sessionStart hooks — using-superpowers bootstrap never fires - [x] I searched existing issues and this is not a duplicate ## Who's filing this report? (required) Filed by an AI session (Muse in Cursor) at the request of a human user, who reviewed this text before posting. ## Human-authored summary (required, under 200 words) Superpowers' Cursor support declares its SessionStart bootstrap in the plugin manifest (`.cursor-plugin/plugin.json` → `hooks/hooks-cursor.json` → `run-hook.cmd session-start`). On Cursor Desktop on Windows, the Hooks Service never",
           "url": "https://github.com/obra/superpowers/issues/2763",
-          "score": 1,
+          "score": 2,
           "sentiment": "negative"
         }
       ]
@@ -301,7 +301,7 @@
           "date": "2026-12-02",
           "text": "Cursor Desktop never runs plugin-declared sessionStart hooks — using-superpowers bootstrap never fires - [x] I searched existing issues and this is not a duplicate ## Who's filing this report? (required) Filed by an AI session (Muse in Cursor) at the request of a human user, who reviewed this text before posting. ## Human-authored summary (required, under 200 words) Superpowers' Cursor support declares its SessionStart bootstrap in the plugin manifest (`.cursor-plugin/plugin.json` → `hooks/hooks-cursor.json` → `run-hook.cmd session-start`). On Cursor Desktop on Windows, the Hooks Service never",
           "url": "https://github.com/obra/superpowers/issues/2763",
-          "score": 1,
+          "score": 2,
           "sentiment": "negative"
         },
         {
@@ -375,7 +375,7 @@
           "date": "2026-11-20",
           "text": "📋 Resource Staleness Report ### Summary - **Stale (>30 days):** 813 resources - **Aging (14–30 days):** 42 resources - **Fresh (<14 days):** 41 resources (not listed below) Note: `prompts/` no longer exists. Dates are from the last commit that added/modified each path (rename-only/bulk commits not individually filtered; hooks/skills use folder-level latest commit). ### 🔴 Stale Resources (>30 days since last major change) <details><summary>813 stale resources</summary> | Resource | Type | Last Major Change | Days Ago | |----------|------|-------------------|----------| | `instructions/nodejs-ja",
           "url": "https://github.com/github/awesome-copilot/issues/6543",
-          "score": 0,
+          "score": 1,
           "sentiment": "negative"
         }
       ]
@@ -427,7 +427,7 @@
           "date": "2026-11-20",
           "text": "📋 Resource Staleness Report ### Summary - **Stale (>30 days):** 813 resources - **Aging (14–30 days):** 42 resources - **Fresh (<14 days):** 41 resources (not listed below) Note: `prompts/` no longer exists. Dates are from the last commit that added/modified each path (rename-only/bulk commits not individually filtered; hooks/skills use folder-level latest commit). ### 🔴 Stale Resources (>30 days since last major change) <details><summary>813 stale resources</summary> | Resource | Type | Last Major Change | Days Ago | |----------|------|-------------------|----------| | `instructions/nodejs-ja",
           "url": "https://github.com/github/awesome-copilot/issues/6543",
-          "score": 0,
+          "score": 1,
           "sentiment": "negative"
         }
       ]
@@ -512,7 +512,7 @@
           "date": "2026-11-20",
           "text": "📋 Resource Staleness Report ### Summary - **Stale (>30 days):** 813 resources - **Aging (14–30 days):** 42 resources - **Fresh (<14 days):** 41 resources (not listed below) Note: `prompts/` no longer exists. Dates are from the last commit that added/modified each path (rename-only/bulk commits not individually filtered; hooks/skills use folder-level latest commit). ### 🔴 Stale Resources (>30 days since last major change) <details><summary>813 stale resources</summary> | Resource | Type | Last Major Change | Days Ago | |----------|------|-------------------|----------| | `instructions/nodejs-ja",
           "url": "https://github.com/github/awesome-copilot/issues/6543",
-          "score": 0,
+          "score": 1,
           "sentiment": "negative"
         }
       ]
@@ -586,7 +586,7 @@
           "date": "2026-11-20",
           "text": "📋 Resource Staleness Report ### Summary - **Stale (>30 days):** 813 resources - **Aging (14–30 days):** 42 resources - **Fresh (<14 days):** 41 resources (not listed below) Note: `prompts/` no longer exists. Dates are from the last commit that added/modified each path (rename-only/bulk commits not individually filtered; hooks/skills use folder-level latest commit). ### 🔴 Stale Resources (>30 days since last major change) <details><summary>813 stale resources</summary> | Resource | Type | Last Major Change | Days Ago | |----------|------|-------------------|----------| | `instructions/nodejs-ja",
           "url": "https://github.com/github/awesome-copilot/issues/6543",
-          "score": 0,
+          "score": 1,
           "sentiment": "negative"
         }
       ]
@@ -642,6 +642,17 @@
           "sentiment": "negative"
         },
         {
+          "id": "github-https-github-com-github-awesome-copilot-issues-6543-github-actions-bot-",
+          "source": "github",
+          "sourceLabel": "GitHub",
+          "author": "github-actions[bot]",
+          "date": "2026-11-20",
+          "text": "📋 Resource Staleness Report ### Summary - **Stale (>30 days):** 813 resources - **Aging (14–30 days):** 42 resources - **Fresh (<14 days):** 41 resources (not listed below) Note: `prompts/` no longer exists. Dates are from the last commit that added/modified each path (rename-only/bulk commits not individually filtered; hooks/skills use folder-level latest commit). ### 🔴 Stale Resources (>30 days since last major change) <details><summary>813 stale resources</summary> | Resource | Type | Last Major Change | Days Ago | |----------|------|-------------------|----------| | `instructions/nodejs-ja",
+          "url": "https://github.com/github/awesome-copilot/issues/6543",
+          "score": 1,
+          "sentiment": "negative"
+        },
+        {
           "id": "github-https-github-com-github-awesome-copilot-issues-6433-pothead42o",
           "source": "github",
           "sourceLabel": "GitHub",
@@ -651,17 +662,6 @@
           "url": "https://github.com/github/awesome-copilot/issues/6433",
           "score": 0,
           "sentiment": "positive"
-        },
-        {
-          "id": "github-https-github-com-github-awesome-copilot-issues-6543-github-actions-bot-",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "github-actions[bot]",
-          "date": "2026-11-20",
-          "text": "📋 Resource Staleness Report ### Summary - **Stale (>30 days):** 813 resources - **Aging (14–30 days):** 42 resources - **Fresh (<14 days):** 41 resources (not listed below) Note: `prompts/` no longer exists. Dates are from the last commit that added/modified each path (rename-only/bulk commits not individually filtered; hooks/skills use folder-level latest commit). ### 🔴 Stale Resources (>30 days since last major change) <details><summary>813 stale resources</summary> | Resource | Type | Last Major Change | Days Ago | |----------|------|-------------------|----------| | `instructions/nodejs-ja",
-          "url": "https://github.com/github/awesome-copilot/issues/6543",
-          "score": 0,
-          "sentiment": "negative"
         }
       ]
     },
@@ -1013,7 +1013,7 @@
           "date": "2026-11-20",
           "text": "📋 Resource Staleness Report ### Summary - **Stale (>30 days):** 813 resources - **Aging (14–30 days):** 42 resources - **Fresh (<14 days):** 41 resources (not listed below) Note: `prompts/` no longer exists. Dates are from the last commit that added/modified each path (rename-only/bulk commits not individually filtered; hooks/skills use folder-level latest commit). ### 🔴 Stale Resources (>30 days since last major change) <details><summary>813 stale resources</summary> | Resource | Type | Last Major Change | Days Ago | |----------|------|-------------------|----------| | `instructions/nodejs-ja",
           "url": "https://github.com/github/awesome-copilot/issues/6543",
-          "score": 0,
+          "score": 1,
           "sentiment": "negative"
         }
       ]
