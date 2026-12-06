@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-05T08:13:59Z",
+    "lastUpdated": "2026-12-06T07:59:05Z",
     "skillCount": 20,
-    "totalComments": 77,
+    "totalComments": 76,
     "sources": [
       "hacker-news",
       "github",
@@ -699,7 +699,7 @@
       "slug": "skill-creator",
       "ecosystem": "anthropics-skills",
       "displayName": "Skill Creator",
-      "feedbackCount": 6,
+      "feedbackCount": 5,
       "comments": [
         {
           "id": "github-https-github-com-anthropics-skills-issues-1706-stillpimpn",
@@ -753,17 +753,6 @@
           "date": "2026-11-14",
           "text": "Consider a bounded entrypoint for skill-creator ## Problem The public `skills/skill-creator/SKILL.md` is 33,168 bytes at blob `65b3a402dbd09b8e83f9d637c6b553875189085c`. Some agent environments impose a roughly 15 KiB skill-entry or tool-output budget. Loading an entry of this size in such an environment can truncate the instructions; this is not a claim that every host has this limit. ## Reproduce the size ```sh curl -fsSL https://raw.githubusercontent.com/anthropics/skills/main/skills/skill-creator/SKILL.md | wc -c ``` ## Proposed direction Consider keeping the entrypoint focused on the main",
           "url": "https://github.com/anthropics/skills/issues/2220",
-          "score": 0,
-          "sentiment": "negative"
-        },
-        {
-          "id": "github-https-github-com-anthropics-skills-issues-2328-yoyodine-industries",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "yoyodine-industries",
-          "date": "2026-12-01",
-          "text": "skill-creator: a 319-char description truncates the trigger out of the index line ## Problem `skills/skill-creator/SKILL.md` carries a 319-character frontmatter `description`: > Create new skills, modify and improve existing skills, and measure skill performance. Use when users want to create a skill from scratch, edit, or optimize an existing skill, run evals to test a skill, benchmark skill performance with variance analysis, or optimize a skill's description for better triggering accuracy. Clients that build a one-line skill index from the description (that is the routing surface — the mode",
-          "url": "https://github.com/anthropics/skills/issues/2328",
           "score": 0,
           "sentiment": "negative"
         }
