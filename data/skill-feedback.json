@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-06T07:59:05Z",
+    "lastUpdated": "2026-12-07T08:46:27Z",
     "skillCount": 20,
-    "totalComments": 76,
+    "totalComments": 73,
     "sources": [
       "hacker-news",
       "github",
@@ -18,15 +18,15 @@
       "feedbackCount": 1,
       "comments": [
         {
-          "id": "github-https-github-com-obra-superpowers-issues-2725-robbiesierra",
+          "id": "github-https-github-com-obra-superpowers-issues-2753-umeshkumar20540-oss",
           "source": "github",
           "sourceLabel": "GitHub",
-          "author": "robbiesierra",
-          "date": "2026-11-21",
-          "text": "superpowers: visual companion drops brainstorm.choice() events and loses its screen directory after a restart ## Who's filing this report? (Filer: say who you are and that this came from reading the source, not from a session.) ## Human-authored summary (Filer: write this section yourself, in your own words, before filing.) ## What happened? Two paths in the brainstorming visual companion lose the link between what the agent does and what the server sees. **1. `brainstorm.choice()` events are dropped.** `helper.js` exposes `window.brainstorm.choice(value, metadata)`, which sends `{ type: 'choi",
-          "url": "https://github.com/obra/superpowers/issues/2725",
+          "author": "umeshkumar20540-oss",
+          "date": "2026-11-27",
+          "text": "Feature request: lightweight \"fast-track\" mode for small, single-file changes and quick bug fixes - [x] I searched existing issues and this has not been proposed before ## Who's filing this request? (required) I am a human developer (`@umeshkumar20540-oss`) filing this request directly based on my own workflow. ## Human-authored summary (required, under 200 words) Superpowers' full pipeline (brainstorming, worktree setup, multi-task planning, subagent dispatch, and TDD) is great for building new features, but it feels too heavy for tiny, well-scoped tasks like a 3-line bug fix or a single-file",
+          "url": "https://github.com/obra/superpowers/issues/2753",
           "score": 1,
-          "sentiment": "positive"
+          "sentiment": "negative"
         }
       ]
     },
@@ -64,30 +64,8 @@
       "slug": "writing-plans",
       "ecosystem": "superpowers",
       "displayName": "Writing Plans",
-      "feedbackCount": 3,
+      "feedbackCount": 1,
       "comments": [
-        {
-          "id": "github-https-github-com-obra-superpowers-issues-2092-glen-84",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "glen-84",
-          "date": "2026-08-05",
-          "text": "test-driven-development: a test whose arrange step silently fails passes every gate (mental mutation check, optional SDD red evidence) - [x] I searched existing issues and this has not been proposed before ## What problem does this solve? A test can be vacuous because its **arrange step silently never creates the condition it claims to exercise**. Real code, no mocks, a hand-written literal expectation, a correct `Unit_Scenario_Expectation` name — and it asserts nothing, because the input was never what the test says it is. Nothing in the current skills catches this, and in `subagent-driven-de",
-          "url": "https://github.com/obra/superpowers/issues/2092",
-          "score": 4,
-          "sentiment": "negative"
-        },
-        {
-          "id": "github-https-github-com-obra-superpowers-issues-2758-3pilef",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "3pilef",
-          "date": "2026-11-29",
-          "text": "writing-plans: plan PR boundaries by reviewable size, and don't pin test scope - [x] I searched existing issues and this has not been proposed before ## Who's filing this request? (required) I'm a developer using superpowers to prepare and design features end to end. ## Human-authored summary (required, under 200 words) I was trying to develop a feature that turned out in a single very large PR. When trying to re-work and break into smaller PRs, there was some duplication and the breaking of such activities would have been better if it was considered from the get go, during planning. ## What p",
-          "url": "https://github.com/obra/superpowers/issues/2758",
-          "score": 0,
-          "sentiment": "negative"
-        },
         {
           "id": "github-https-github-com-obra-superpowers-issues-2768-kurtsson",
           "source": "github",
@@ -105,19 +83,8 @@
       "slug": "systematic-debugging",
       "ecosystem": "superpowers",
       "displayName": "Systematic Debugging",
-      "feedbackCount": 4,
+      "feedbackCount": 2,
       "comments": [
-        {
-          "id": "github-https-github-com-obra-superpowers-issues-2145-kylekellogg",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "kylekellogg",
-          "date": "2026-08-13",
-          "text": "Four additions: when the error names the wrong thing, and when the fix is wider than the symptom **Repo:** obra/superpowers - **Skill:** `skills/systematic-debugging/SKILL.md` - **Version seen:** 6.2.0 Four proposed additions, all additive - no existing guidance is contradicted, so this could go straight to a PR if the wording lands. They fall into two pairs. **Pair A (Phase 1)** - the error message is accurate but points at the wrong thing. The skill already opens with \"Read Error Messages Carefully... they often contain the exact solution.\" These are the two cases where reading carefully mea",
-          "url": "https://github.com/obra/superpowers/issues/2145",
-          "score": 6,
-          "sentiment": "negative"
-        },
         {
           "id": "github-https-github-com-obra-superpowers-issues-2449-abat-kek",
           "source": "github",
@@ -126,17 +93,6 @@
           "date": "2026-10-03",
           "text": "systematic-debugging: check the hypothesis against the user's own data before reporting it as the cause - [x] I searched existing issues and this has not been proposed before ## What problem does this solve? The user reported: \"an all-day event shows on two days in the calendar\". I derived a cause from the code (an all-day toggle kept an end date on the following day when the pre-filled time slot started late in the evening), reproduced it with a unit test and in the browser with fabricated input, fixed it, committed, and reported it as \"the cause\". Only afterwards, at the user's request, did ",
           "url": "https://github.com/obra/superpowers/issues/2449",
-          "score": 2,
-          "sentiment": "negative"
-        },
-        {
-          "id": "github-https-github-com-obra-superpowers-issues-2699-nverheyen",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "NVerheyen",
-          "date": "2026-11-14",
-          "text": "using-superpowers: pressure wording over-triggers skills on current Claude models The `using-superpowers` skill (7.0.2, `skills/using-superpowers/SKILL.md`) relies on high-pressure wording to make the model reach for skills: - `<EXTREMELY-IMPORTANT>` blocks - \"If you think there is even a 1% chance a skill might apply … you ABSOLUTELY MUST invoke the skill.\" - \"IF A SKILL APPLIES TO YOUR TASK, YOU DO NOT HAVE A CHOICE.\" - a 12-row \"Red Flags\" table that treats any judgment about skipping a skill as rationalizing The same wording appears in `writing-skills` (\"you MUST STOP\", \"MANDATORY for EACH",
-          "url": "https://github.com/obra/superpowers/issues/2699",
           "score": 2,
           "sentiment": "negative"
         },
@@ -212,17 +168,6 @@
       "feedbackCount": 4,
       "comments": [
         {
-          "id": "github-https-github-com-obra-superpowers-issues-2092-glen-84",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "glen-84",
-          "date": "2026-08-05",
-          "text": "test-driven-development: a test whose arrange step silently fails passes every gate (mental mutation check, optional SDD red evidence) - [x] I searched existing issues and this has not been proposed before ## What problem does this solve? A test can be vacuous because its **arrange step silently never creates the condition it claims to exercise**. Real code, no mocks, a hand-written literal expectation, a correct `Unit_Scenario_Expectation` name — and it asserts nothing, because the input was never what the test says it is. Nothing in the current skills catches this, and in `subagent-driven-de",
-          "url": "https://github.com/obra/superpowers/issues/2092",
-          "score": 4,
-          "sentiment": "negative"
-        },
-        {
           "id": "github-https-github-com-obra-superpowers-issues-2660-auza009",
           "source": "github",
           "sourceLabel": "GitHub",
@@ -254,6 +199,17 @@
           "url": "https://github.com/obra/superpowers/issues/2768",
           "score": 0,
           "sentiment": "positive"
+        },
+        {
+          "id": "github-https-github-com-obra-superpowers-issues-2772-smkelt",
+          "source": "github",
+          "sourceLabel": "GitHub",
+          "author": "smkelt",
+          "date": "2026-12-06",
+          "text": "subagent-driven-development: respect the parent model as a hard ceiling when selecting subagents ## Summary In a Codex-based session using Superpowers 7.0.2, the assistant explicitly selected powerful subagent models while following `subagent-driven-development`. The user objected that these exceeded the model selected in the client. The parent model’s exact ID was not visible to the assistant, so the comparison with the UI setting is user-reported. Explicit model overrides and `high`/`xhigh` reasoning settings were observed. ## Human-authored expectation > Introduce a strict rule: subagents m",
+          "url": "https://github.com/obra/superpowers/issues/2772",
+          "score": 0,
+          "sentiment": "negative"
         }
       ]
     },
@@ -291,7 +247,7 @@
       "slug": "using-superpowers",
       "ecosystem": "superpowers",
       "displayName": "Using Superpowers",
-      "feedbackCount": 2,
+      "feedbackCount": 4,
       "comments": [
         {
           "id": "github-https-github-com-obra-superpowers-issues-2763-gawright63",
@@ -305,6 +261,17 @@
           "sentiment": "negative"
         },
         {
+          "id": "github-https-github-com-obra-superpowers-issues-2753-umeshkumar20540-oss",
+          "source": "github",
+          "sourceLabel": "GitHub",
+          "author": "umeshkumar20540-oss",
+          "date": "2026-11-27",
+          "text": "Feature request: lightweight \"fast-track\" mode for small, single-file changes and quick bug fixes - [x] I searched existing issues and this has not been proposed before ## Who's filing this request? (required) I am a human developer (`@umeshkumar20540-oss`) filing this request directly based on my own workflow. ## Human-authored summary (required, under 200 words) Superpowers' full pipeline (brainstorming, worktree setup, multi-task planning, subagent dispatch, and TDD) is great for building new features, but it feels too heavy for tiny, well-scoped tasks like a 3-line bug fix or a single-file",
+          "url": "https://github.com/obra/superpowers/issues/2753",
+          "score": 1,
+          "sentiment": "negative"
+        },
+        {
           "id": "github-https-github-com-obra-superpowers-issues-2765-costadaniel94",
           "source": "github",
           "sourceLabel": "GitHub",
@@ -313,6 +280,17 @@
           "text": "Hermes: using-superpowers bootstrap is lost after context compaction (never re-injected) - [x] I searched existing issues and this is not a duplicate ## Who's filing this report? (required) Filed by an agent (Hermes Agent running Claude Opus) on behalf of its human partner, GitHub user @costadaniel94. The partner's instruction, translated from Portuguese: \"Investigate how we can fix the loss of the bootstrap after the context is compacted.\" After the investigation they approved filing this issue upstream (\"Pode fazer sim!\"). ## Human-authored summary (required, under 200 words) The human did n",
           "url": "https://github.com/obra/superpowers/issues/2765",
           "score": 1,
+          "sentiment": "negative"
+        },
+        {
+          "id": "github-https-github-com-obra-superpowers-issues-2772-smkelt",
+          "source": "github",
+          "sourceLabel": "GitHub",
+          "author": "smkelt",
+          "date": "2026-12-06",
+          "text": "subagent-driven-development: respect the parent model as a hard ceiling when selecting subagents ## Summary In a Codex-based session using Superpowers 7.0.2, the assistant explicitly selected powerful subagent models while following `subagent-driven-development`. The user objected that these exceeded the model selected in the client. The parent model’s exact ID was not visible to the assistant, so the comparison with the UI setting is user-reported. Explicit model overrides and `high`/`xhigh` reasoning settings were observed. ## Human-authored expectation > Introduce a strict rule: subagents m",
+          "url": "https://github.com/obra/superpowers/issues/2772",
+          "score": 0,
           "sentiment": "negative"
         }
       ]
@@ -384,19 +362,8 @@
       "slug": "security-review",
       "ecosystem": "awesome-copilot",
       "displayName": "Security Review",
-      "feedbackCount": 4,
+      "feedbackCount": 3,
       "comments": [
-        {
-          "id": "github-https-github-com-github-awesome-copilot-issues-5320-github-actions-bot-",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "github-actions[bot]",
-          "date": "2026-10-23",
-          "text": "📋 Resource Staleness Report ### Summary - **Stale (>30 days):** 791 resources - **Aging (14–30 days):** 17 resources - **Fresh (<14 days):** 45 resources (not listed below) Dates are from `git log` on the current checkout, ignoring commits whose messages indicate formatting, renaming, line-ending or bulk changes. Most files were last touched by large repo-wide commits, so the age figures are approximate. ### 🔴 Stale Resources (>30 days since last major change) <details> <summary>791 stale resources</summary> | Resource | Type | Last Major Change | Days Ago | |----------|------|----------------",
-          "url": "https://github.com/github/awesome-copilot/issues/5320",
-          "score": 1,
-          "sentiment": "neutral"
-        },
         {
           "id": "github-https-github-com-github-awesome-copilot-issues-5990-github-actions-bot-",
           "source": "github",
