@@ -1,42 +1,5 @@
 {
-  "generatedAt": "2026-12-07T08:43:52Z",
+  "generatedAt": "2026-12-07T09:15:23Z",
   "isBaselineRun": false,
-  "changes": [
-    {
-      "type": "added",
-      "key": "awesome-copilot/activity-log",
-      "ecosystem": "awesome-copilot",
-      "slug": "activity-log",
-      "displayName": "Activity Log",
-      "summary": "生态新增 Skill：Activity Log",
-      "detectedAt": "2026-12-07T08:44:44Z"
-    },
-    {
-      "type": "added",
-      "key": "awesome-copilot/adobe-after-effects-integrations",
-      "ecosystem": "awesome-copilot",
-      "slug": "adobe-after-effects-integrations",
-      "displayName": "Adobe After Effects Integrations",
-      "summary": "生态新增 Skill：Adobe After Effects Integrations",
-      "detectedAt": "2026-12-07T08:44:44Z"
-    },
-    {
-      "type": "added",
-      "key": "awesome-copilot/adobe-after-effects-scripting",
-      "ecosystem": "awesome-copilot",
-      "slug": "adobe-after-effects-scripting",
-      "displayName": "Adobe After Effects Scripting",
-      "summary": "生态新增 Skill：Adobe After Effects Scripting",
-      "detectedAt": "2026-12-07T08:44:44Z"
-    },
-    {
-      "type": "added",
-      "key": "awesome-copilot/power-platform-alm-review",
-      "ecosystem": "awesome-copilot",
-      "slug": "power-platform-alm-review",
-      "displayName": "Power Platform Alm Review",
-      "summary": "生态新增 Skill：Power Platform Alm Review",
-      "detectedAt": "2026-12-07T08:44:44Z"
-    }
-  ]
+  "changes": []
 }
