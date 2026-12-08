@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-07T09:18:23Z",
+    "lastUpdated": "2026-12-08T11:07:48Z",
     "skillCount": 20,
-    "totalComments": 73,
+    "totalComments": 58,
     "sources": [
       "hacker-news",
       "github",
@@ -15,75 +15,28 @@
       "slug": "brainstorming",
       "ecosystem": "superpowers",
       "displayName": "Brainstorming",
-      "feedbackCount": 1,
-      "comments": [
-        {
-          "id": "github-https-github-com-obra-superpowers-issues-2753-umeshkumar20540-oss",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "umeshkumar20540-oss",
-          "date": "2026-11-27",
-          "text": "Feature request: lightweight \"fast-track\" mode for small, single-file changes and quick bug fixes - [x] I searched existing issues and this has not been proposed before ## Who's filing this request? (required) I am a human developer (`@umeshkumar20540-oss`) filing this request directly based on my own workflow. ## Human-authored summary (required, under 200 words) Superpowers' full pipeline (brainstorming, worktree setup, multi-task planning, subagent dispatch, and TDD) is great for building new features, but it feels too heavy for tiny, well-scoped tasks like a 3-line bug fix or a single-file",
-          "url": "https://github.com/obra/superpowers/issues/2753",
-          "score": 1,
-          "sentiment": "negative"
-        }
-      ]
+      "feedbackCount": 0,
+      "comments": []
     },
     "superpowers/test-driven-development": {
       "slug": "test-driven-development",
       "ecosystem": "superpowers",
       "displayName": "Test-Driven Development",
-      "feedbackCount": 2,
-      "comments": [
-        {
-          "id": "github-https-github-com-obra-superpowers-issues-2092-glen-84",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "glen-84",
-          "date": "2026-08-05",
-          "text": "test-driven-development: a test whose arrange step silently fails passes every gate (mental mutation check, optional SDD red evidence) - [x] I searched existing issues and this has not been proposed before ## What problem does this solve? A test can be vacuous because its **arrange step silently never creates the condition it claims to exercise**. Real code, no mocks, a hand-written literal expectation, a correct `Unit_Scenario_Expectation` name — and it asserts nothing, because the input was never what the test says it is. Nothing in the current skills catches this, and in `subagent-driven-de",
-          "url": "https://github.com/obra/superpowers/issues/2092",
-          "score": 4,
-          "sentiment": "negative"
-        },
-        {
-          "id": "github-https-github-com-obra-superpowers-issues-2546-achievebysteve",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "achievebysteve",
-          "date": "2026-10-17",
-          "text": "test-driven-development / executing-plans: \"batch the test and the code to save a turn\" is missing from the rationalization table, and fix-pass ledger lines don't require RED output - [x] I searched existing issues and this has not been proposed before Related but distinct: #994 (closed — RED evidence in TDD subagent reports), #2146 (RED passing for the wrong reason), #2230. ## What problem does this solve? During an executing-plans Final Review fix pass, the agent wrote the new failing tests and the implementation in consecutive responses without running the tests in between. The context moni",
-          "url": "https://github.com/obra/superpowers/issues/2546",
-          "score": 1,
-          "sentiment": "negative"
-        }
-      ]
+      "feedbackCount": 0,
+      "comments": []
     },
     "superpowers/writing-plans": {
       "slug": "writing-plans",
       "ecosystem": "superpowers",
       "displayName": "Writing Plans",
-      "feedbackCount": 1,
-      "comments": [
-        {
-          "id": "github-https-github-com-obra-superpowers-issues-2768-kurtsson",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "kurtsson",
-          "date": "2026-12-03",
-          "text": "writing-plans: plan header hard-codes \"subagent-driven-development (recommended)\", contradicting the per-plan recommendation in the handoff **Version:** 7.0.2 (Claude Code) ### What happens `skills/writing-plans/SKILL.md` requires every plan to start with this header: > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. The Execution Handoff section of the same skill asks the agent to recommend *one* approach for *this* plan, with a reason drawn from the plan (\"For this plan ",
-          "url": "https://github.com/obra/superpowers/issues/2768",
-          "score": 0,
-          "sentiment": "positive"
-        }
-      ]
+      "feedbackCount": 0,
+      "comments": []
     },
     "superpowers/systematic-debugging": {
       "slug": "systematic-debugging",
       "ecosystem": "superpowers",
       "displayName": "Systematic Debugging",
-      "feedbackCount": 2,
+      "feedbackCount": 1,
       "comments": [
         {
           "id": "github-https-github-com-obra-superpowers-issues-2449-abat-kek",
@@ -95,17 +48,6 @@
           "url": "https://github.com/obra/superpowers/issues/2449",
           "score": 2,
           "sentiment": "negative"
-        },
-        {
-          "id": "github-https-github-com-obra-superpowers-issues-2750-hephyrian",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "Hephyrian",
-          "date": "2026-11-25",
-          "text": "using-superpowers: session-start auto-triggering does not fire and no superpowers skill is invoked (Antigravity) - [x] I searched existing issues and this is not a duplicate (searched: `\"antigravity\"`, `\"SessionStart\"`, `\"bootstrap\"`, `\"hooks.json\"`, `\"auto-trigger\"`; closest: #2247 `\"Antigravity (agy): plugin hooks.json fails to parse — the using-superpowers bootstrap never loads\"` [closed on v7.0.0, inviting a new issue with agy version and transcript if `using-superpowers` still does not load], #2638 `\"writing-plans / using-superpowers: multi-step cleanup executed directly after diagnostic ",
-          "url": "https://github.com/obra/superpowers/issues/2750",
-          "score": 0,
-          "sentiment": "negative"
         }
       ]
     },
@@ -113,7 +55,7 @@
       "slug": "verification-before-completion",
       "ecosystem": "superpowers",
       "displayName": "Verification Before Completion",
-      "feedbackCount": 4,
+      "feedbackCount": 3,
       "comments": [
         {
           "id": "github-https-github-com-obra-superpowers-issues-2660-auza009",
@@ -124,17 +66,6 @@
           "text": "verification-before-completion / receiving-code-review: no skill invoked while applying audit fixes; final summary claims completion with no per-result trust level (Claude Code) <html> <body> <!--StartFragment--><html><head></head><body><ul> <li>[x] I searched existing issues and this is not a duplicate (searched: \"verification-before-completion\", \"skill not invoked\", \"receiving-code-review\", \"completion claim without verification\", \"subagent skill not used\", \"summary confidence\"; closest: #2186 \"verification-before-completion: a distilled set of instrument-failure classes the gate doesn't yet",
           "url": "https://github.com/obra/superpowers/issues/2660",
           "score": 3,
-          "sentiment": "negative"
-        },
-        {
-          "id": "github-https-github-com-obra-superpowers-issues-2231-abhineshkr",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "abhineshkr",
-          "date": "2026-08-31",
-          "text": "skills/verification-before-completion: `git checkout` in a verified-red loop destroys uncommitted work *Found in real use over ~10 days on a single large project, captured in a skill-observation log and triaged in a review on 2026-08-31. Filed upstream rather than patched locally because the plugin is version-pinned — a local edit is erased on the next update.* *Version: **superpowers 6.3.0 (`b36e0829c6d0`), via the claude-plugins-official marketplace**. Each item below gives what happened, a concrete suggested change, and the generalisable principle. Happy to open a PR for any of them if you'",
-          "url": "https://github.com/obra/superpowers/issues/2231",
-          "score": 2,
           "sentiment": "negative"
         },
         {
@@ -165,71 +96,15 @@
       "slug": "subagent-driven-development",
       "ecosystem": "superpowers",
       "displayName": "Subagent-Driven Development",
-      "feedbackCount": 4,
-      "comments": [
-        {
-          "id": "github-https-github-com-obra-superpowers-issues-2660-auza009",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "auza009",
-          "date": "2026-11-04",
-          "text": "verification-before-completion / receiving-code-review: no skill invoked while applying audit fixes; final summary claims completion with no per-result trust level (Claude Code) <html> <body> <!--StartFragment--><html><head></head><body><ul> <li>[x] I searched existing issues and this is not a duplicate (searched: \"verification-before-completion\", \"skill not invoked\", \"receiving-code-review\", \"completion claim without verification\", \"subagent skill not used\", \"summary confidence\"; closest: #2186 \"verification-before-completion: a distilled set of instrument-failure classes the gate doesn't yet",
-          "url": "https://github.com/obra/superpowers/issues/2660",
-          "score": 3,
-          "sentiment": "negative"
-        },
-        {
-          "id": "github-https-github-com-obra-superpowers-issues-2758-3pilef",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "3pilef",
-          "date": "2026-11-29",
-          "text": "writing-plans: plan PR boundaries by reviewable size, and don't pin test scope - [x] I searched existing issues and this has not been proposed before ## Who's filing this request? (required) I'm a developer using superpowers to prepare and design features end to end. ## Human-authored summary (required, under 200 words) I was trying to develop a feature that turned out in a single very large PR. When trying to re-work and break into smaller PRs, there was some duplication and the breaking of such activities would have been better if it was considered from the get go, during planning. ## What p",
-          "url": "https://github.com/obra/superpowers/issues/2758",
-          "score": 0,
-          "sentiment": "negative"
-        },
-        {
-          "id": "github-https-github-com-obra-superpowers-issues-2768-kurtsson",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "kurtsson",
-          "date": "2026-12-03",
-          "text": "writing-plans: plan header hard-codes \"subagent-driven-development (recommended)\", contradicting the per-plan recommendation in the handoff **Version:** 7.0.2 (Claude Code) ### What happens `skills/writing-plans/SKILL.md` requires every plan to start with this header: > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. The Execution Handoff section of the same skill asks the agent to recommend *one* approach for *this* plan, with a reason drawn from the plan (\"For this plan ",
-          "url": "https://github.com/obra/superpowers/issues/2768",
-          "score": 0,
-          "sentiment": "positive"
-        },
-        {
-          "id": "github-https-github-com-obra-superpowers-issues-2772-smkelt",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "smkelt",
-          "date": "2026-12-06",
-          "text": "subagent-driven-development: respect the parent model as a hard ceiling when selecting subagents ## Summary In a Codex-based session using Superpowers 7.0.2, the assistant explicitly selected powerful subagent models while following `subagent-driven-development`. The user objected that these exceeded the model selected in the client. The parent model’s exact ID was not visible to the assistant, so the comparison with the UI setting is user-reported. Explicit model overrides and `high`/`xhigh` reasoning settings were observed. ## Human-authored expectation > Introduce a strict rule: subagents m",
-          "url": "https://github.com/obra/superpowers/issues/2772",
-          "score": 0,
-          "sentiment": "negative"
-        }
-      ]
+      "feedbackCount": 0,
+      "comments": []
     },
     "superpowers/requesting-code-review": {
       "slug": "requesting-code-review",
       "ecosystem": "superpowers",
       "displayName": "Requesting Code Review",
-      "feedbackCount": 2,
+      "feedbackCount": 1,
       "comments": [
-        {
-          "id": "github-https-github-com-obra-superpowers-issues-2034-vida994",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "vida994",
-          "date": "2026-07-24",
-          "text": "Subagent dispatches outside SDD have no model guidance, so they inherit the session model ### Summary `subagent-driven-development` treats the subagent model as a required, explicit choice. Every other skill that dispatches a subagent omits it entirely, so those dispatches silently inherit the session model — the exact failure SDD's own guidance calls out. ### The inconsistency SDD's prompt templates make it a required field: ``` Subagent (general-purpose): model: [MODEL — REQUIRED: choose per SKILL.md Model Selection; an omitted model silently inherits the session's most expensive one] ``` an",
-          "url": "https://github.com/obra/superpowers/issues/2034",
-          "score": 3,
-          "sentiment": "positive"
-        },
         {
           "id": "github-https-github-com-obra-superpowers-issues-2763-gawright63",
           "source": "github",
@@ -247,53 +122,8 @@
       "slug": "using-superpowers",
       "ecosystem": "superpowers",
       "displayName": "Using Superpowers",
-      "feedbackCount": 4,
-      "comments": [
-        {
-          "id": "github-https-github-com-obra-superpowers-issues-2763-gawright63",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "gawright63",
-          "date": "2026-12-02",
-          "text": "Cursor Desktop never runs plugin-declared sessionStart hooks — using-superpowers bootstrap never fires - [x] I searched existing issues and this is not a duplicate ## Who's filing this report? (required) Filed by an AI session (Muse in Cursor) at the request of a human user, who reviewed this text before posting. ## Human-authored summary (required, under 200 words) Superpowers' Cursor support declares its SessionStart bootstrap in the plugin manifest (`.cursor-plugin/plugin.json` → `hooks/hooks-cursor.json` → `run-hook.cmd session-start`). On Cursor Desktop on Windows, the Hooks Service never",
-          "url": "https://github.com/obra/superpowers/issues/2763",
-          "score": 2,
-          "sentiment": "negative"
-        },
-        {
-          "id": "github-https-github-com-obra-superpowers-issues-2753-umeshkumar20540-oss",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "umeshkumar20540-oss",
-          "date": "2026-11-27",
-          "text": "Feature request: lightweight \"fast-track\" mode for small, single-file changes and quick bug fixes - [x] I searched existing issues and this has not been proposed before ## Who's filing this request? (required) I am a human developer (`@umeshkumar20540-oss`) filing this request directly based on my own workflow. ## Human-authored summary (required, under 200 words) Superpowers' full pipeline (brainstorming, worktree setup, multi-task planning, subagent dispatch, and TDD) is great for building new features, but it feels too heavy for tiny, well-scoped tasks like a 3-line bug fix or a single-file",
-          "url": "https://github.com/obra/superpowers/issues/2753",
-          "score": 1,
-          "sentiment": "negative"
-        },
-        {
-          "id": "github-https-github-com-obra-superpowers-issues-2765-costadaniel94",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "costadaniel94",
-          "date": "2026-12-02",
-          "text": "Hermes: using-superpowers bootstrap is lost after context compaction (never re-injected) - [x] I searched existing issues and this is not a duplicate ## Who's filing this report? (required) Filed by an agent (Hermes Agent running Claude Opus) on behalf of its human partner, GitHub user @costadaniel94. The partner's instruction, translated from Portuguese: \"Investigate how we can fix the loss of the bootstrap after the context is compacted.\" After the investigation they approved filing this issue upstream (\"Pode fazer sim!\"). ## Human-authored summary (required, under 200 words) The human did n",
-          "url": "https://github.com/obra/superpowers/issues/2765",
-          "score": 1,
-          "sentiment": "negative"
-        },
-        {
-          "id": "github-https-github-com-obra-superpowers-issues-2772-smkelt",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "smkelt",
-          "date": "2026-12-06",
-          "text": "subagent-driven-development: respect the parent model as a hard ceiling when selecting subagents ## Summary In a Codex-based session using Superpowers 7.0.2, the assistant explicitly selected powerful subagent models while following `subagent-driven-development`. The user objected that these exceeded the model selected in the client. The parent model’s exact ID was not visible to the assistant, so the comparison with the UI setting is user-reported. Explicit model overrides and `high`/`xhigh` reasoning settings were observed. ## Human-authored expectation > Introduce a strict rule: subagents m",
-          "url": "https://github.com/obra/superpowers/issues/2772",
-          "score": 0,
-          "sentiment": "negative"
-        }
-      ]
+      "feedbackCount": 0,
+      "comments": []
     },
     "awesome-copilot/ai-ready": {
       "slug": "ai-ready",

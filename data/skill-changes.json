@@ -1,5 +1,29 @@
 {
-  "generatedAt": "2026-12-07T09:15:23Z",
+  "generatedAt": "2026-12-08T11:05:18Z",
   "isBaselineRun": false,
-  "changes": []
+  "changes": [
+    {
+      "type": "added",
+      "key": "awesome-copilot/web-performance-investigation",
+      "ecosystem": "awesome-copilot",
+      "slug": "web-performance-investigation",
+      "displayName": "Web Performance Investigation",
+      "summary": "生态新增 Skill：Web Performance Investigation",
+      "detectedAt": "2026-12-08T11:06:12Z"
+    },
+    {
+      "type": "updated",
+      "key": "awesome-copilot/codebase-memory-mcp",
+      "ecosystem": "awesome-copilot",
+      "slug": "codebase-memory-mcp",
+      "displayName": "Codebase Memory Mcp",
+      "changedFields": [
+        "content",
+        "description"
+      ],
+      "summary": "description 更新：Use for code structure, symbol/caller/dependency tracing, impact analysis, or Codebase Memory questi…",
+      "sourceUrl": "https://github.com/github/awesome-copilot/tree/main/skills/codebase-memory-mcp",
+      "detectedAt": "2026-12-08T11:06:12Z"
+    }
+  ]
 }
