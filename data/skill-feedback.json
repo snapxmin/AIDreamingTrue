@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-08T11:07:48Z",
+    "lastUpdated": "2026-12-09T11:51:16Z",
     "skillCount": 20,
-    "totalComments": 58,
+    "totalComments": 60,
     "sources": [
       "hacker-news",
       "github",
@@ -122,8 +122,20 @@
       "slug": "using-superpowers",
       "ecosystem": "superpowers",
       "displayName": "Using Superpowers",
-      "feedbackCount": 0,
-      "comments": []
+      "feedbackCount": 1,
+      "comments": [
+        {
+          "id": "github-https-github-com-obra-superpowers-issues-2776-asdasd-dev",
+          "source": "github",
+          "sourceLabel": "GitHub",
+          "author": "asdasd-dev",
+          "date": "2026-12-09",
+          "text": "Opt-out for the SessionStart bootstrap The `using-superpowers` bootstrap is injected on every session start with no way to disable it short of disabling the plugin. Anthropic's current guidance for Claude 5-generation models (\"Unhobbling Agent Harnesses\") recommends against mandatory-process and pressure language (\"1% chance… ABSOLUTELY MUST\"). Users who already route skills from their own instructions want the skills without the bootstrap. **Proposal:** skip the injection in `hooks/session-start` when `SUPERPOWERS_DISABLE_BOOTSTRAP` is set, mirroring `SUPERPOWERS_DISABLE_TELEMETRY`. Happy to ",
+          "url": "https://github.com/obra/superpowers/issues/2776",
+          "score": 0,
+          "sentiment": "positive"
+        }
+      ]
     },
     "awesome-copilot/ai-ready": {
       "slug": "ai-ready",
@@ -466,7 +478,7 @@
       "slug": "frontend-design",
       "ecosystem": "anthropics-skills",
       "displayName": "Frontend Design",
-      "feedbackCount": 2,
+      "feedbackCount": 3,
       "comments": [
         {
           "id": "github-https-github-com-anthropics-skills-issues-141-michellepace",
@@ -489,6 +501,17 @@
           "url": "https://github.com/anthropics/skills/issues/206",
           "score": 1,
           "sentiment": "negative"
+        },
+        {
+          "id": "github-https-github-com-anthropics-skills-issues-2367-mahdi-devm",
+          "source": "github",
+          "sourceLabel": "GitHub",
+          "author": "Mahdi-Devm",
+          "date": "2026-12-09",
+          "text": "Building skills to build a creative front Hello, don't be tired I have always needed a skill that can be creative, separate things that are always repeated everywhere, and come to the page creatively. My suggestion so far has been that two skills: ui-ux-pro-max frontend-design",
+          "url": "https://github.com/anthropics/skills/issues/2367",
+          "score": 0,
+          "sentiment": "neutral"
         }
       ]
     },
