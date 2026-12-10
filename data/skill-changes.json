@@ -1,5 +1,29 @@
 {
-  "generatedAt": "2026-12-09T11:48:38Z",
+  "generatedAt": "2026-12-10T14:41:20Z",
   "isBaselineRun": false,
-  "changes": []
+  "changes": [
+    {
+      "type": "added",
+      "key": "awesome-copilot/copilot-studio-agent-review",
+      "ecosystem": "awesome-copilot",
+      "slug": "copilot-studio-agent-review",
+      "displayName": "Copilot Studio Agent Review",
+      "summary": "生态新增 Skill：Copilot Studio Agent Review",
+      "detectedAt": "2026-12-10T14:43:12Z"
+    },
+    {
+      "type": "updated",
+      "key": "awesome-copilot/webapp-testing",
+      "ecosystem": "awesome-copilot",
+      "slug": "webapp-testing",
+      "displayName": "Webapp Testing",
+      "changedFields": [
+        "content",
+        "description"
+      ],
+      "summary": "description 更新：Use this skill to verify a change in a local web app and to diagnose a broken or blank page. The ski…",
+      "sourceUrl": "https://github.com/github/awesome-copilot/tree/main/skills/webapp-testing",
+      "detectedAt": "2026-12-10T14:43:12Z"
+    }
+  ]
 }

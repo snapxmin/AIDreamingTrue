@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-09T11:51:16Z",
+    "lastUpdated": "2026-12-10T14:44:57Z",
     "skillCount": 20,
-    "totalComments": 60,
+    "totalComments": 73,
     "sources": [
       "hacker-news",
       "github",
@@ -15,69 +15,48 @@
       "slug": "brainstorming",
       "ecosystem": "superpowers",
       "displayName": "Brainstorming",
-      "feedbackCount": 0,
-      "comments": []
+      "feedbackCount": 2,
+      "comments": [
+        {
+          "id": "github-https-github-com-obra-superpowers-issues-2576-enriquephl",
+          "source": "github",
+          "sourceLabel": "GitHub",
+          "author": "enriquephl",
+          "date": "2026-10-21",
+          "text": "brainstorming: a bug report gets a restate-and-confirm turn instead of an investigation, and questions never use AskUserQuestion (still on dev after #2560) - [x] I searched existing issues and this is not a duplicate Related to #2530, but this is a separate failure. #2530 is about the opener and the skip offer, which #2560 fixes on `dev`. This issue is about what happens when the request is a **bug report**, and about how questions get asked. Both behaviors are still in the `dev` SKILL.md after #2560. ## Who's filing this report? (required) Claude (Opus 5.5, Claude Code 2.1.304). The user aske",
+          "url": "https://github.com/obra/superpowers/issues/2576",
+          "score": 4,
+          "sentiment": "negative"
+        },
+        {
+          "id": "github-https-github-com-obra-superpowers-issues-2780-arittr",
+          "source": "github",
+          "sourceLabel": "GitHub",
+          "author": "arittr",
+          "date": "2026-12-10",
+          "text": "Skill Markdown: label lines run together into one paragraph, and lists start with no blank line above them - [x] I searched existing issues and this is not a duplicate Closest: #2378 (open) is about the same one-paragraph rendering in the specs that brainstorming writes. This issue is about the skill files themselves. #1469 and #2769 (open pull requests) each fix part of one file; see the first table and the writing-plans bullet below. ## Who's filing this report? (required) Claude Fable 5.2 in Claude Code 2.1.341 (session `5877bd5e-4a01-4747-a179-d119a59803f1`), working with Drew Ritter (`@ar",
+          "url": "https://github.com/obra/superpowers/issues/2780",
+          "score": 0,
+          "sentiment": "negative"
+        }
+      ]
     },
     "superpowers/test-driven-development": {
       "slug": "test-driven-development",
       "ecosystem": "superpowers",
       "displayName": "Test-Driven Development",
-      "feedbackCount": 0,
-      "comments": []
-    },
-    "superpowers/writing-plans": {
-      "slug": "writing-plans",
-      "ecosystem": "superpowers",
-      "displayName": "Writing Plans",
-      "feedbackCount": 0,
-      "comments": []
-    },
-    "superpowers/systematic-debugging": {
-      "slug": "systematic-debugging",
-      "ecosystem": "superpowers",
-      "displayName": "Systematic Debugging",
-      "feedbackCount": 1,
-      "comments": [
-        {
-          "id": "github-https-github-com-obra-superpowers-issues-2449-abat-kek",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "abat-kek",
-          "date": "2026-10-03",
-          "text": "systematic-debugging: check the hypothesis against the user's own data before reporting it as the cause - [x] I searched existing issues and this has not been proposed before ## What problem does this solve? The user reported: \"an all-day event shows on two days in the calendar\". I derived a cause from the code (an all-day toggle kept an end date on the following day when the pre-filled time slot started late in the evening), reproduced it with a unit test and in the browser with fabricated input, fixed it, committed, and reported it as \"the cause\". Only afterwards, at the user's request, did ",
-          "url": "https://github.com/obra/superpowers/issues/2449",
-          "score": 2,
-          "sentiment": "negative"
-        }
-      ]
-    },
-    "superpowers/verification-before-completion": {
-      "slug": "verification-before-completion",
-      "ecosystem": "superpowers",
-      "displayName": "Verification Before Completion",
       "feedbackCount": 3,
       "comments": [
         {
-          "id": "github-https-github-com-obra-superpowers-issues-2660-auza009",
+          "id": "github-https-github-com-obra-superpowers-issues-2454-radekklein92",
           "source": "github",
           "sourceLabel": "GitHub",
-          "author": "auza009",
-          "date": "2026-11-04",
-          "text": "verification-before-completion / receiving-code-review: no skill invoked while applying audit fixes; final summary claims completion with no per-result trust level (Claude Code) <html> <body> <!--StartFragment--><html><head></head><body><ul> <li>[x] I searched existing issues and this is not a duplicate (searched: \"verification-before-completion\", \"skill not invoked\", \"receiving-code-review\", \"completion claim without verification\", \"subagent skill not used\", \"summary confidence\"; closest: #2186 \"verification-before-completion: a distilled set of instrument-failure classes the gate doesn't yet",
-          "url": "https://github.com/obra/superpowers/issues/2660",
+          "author": "radekklein92",
+          "date": "2026-10-03",
+          "text": "writing-skills: word-count targets that the shipped skills exceed Ran a prompt audit of the plugin's skills against the current Claude models (Fable 5.1 / Opus 5.5), which follow instructions more literally than the models much of this text was written for. Findings, with proposed changes: 1. `skills/using-superpowers/SKILL.md:10-16` and `:35-50` - `<EXTREMELY-IMPORTANT> ... even a 1% chance ... ABSOLUTELY MUST ... YOU DO NOT HAVE A CHOICE ... This is not negotiable` plus the 12-row \"Red Flags\" table. The skill is injected into every session via the SessionStart hook. On current models this re",
+          "url": "https://github.com/obra/superpowers/issues/2454",
           "score": 3,
-          "sentiment": "negative"
-        },
-        {
-          "id": "github-https-github-com-obra-superpowers-issues-2510-animeshios7",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "animeshios7",
-          "date": "2026-10-13",
-          "text": "executing-plans: agent changed an approved plan by a ledger \"Ruling:\" without asking, while CLAUDE.md said \"flag real problems and wait\", then claimed the phase done with verify lines unmet (Claude Code) - [x] I searched existing issues and this is not a duplicate (searched: \"rulings not stalls\", \"executing-plans ruling deviates plan\", \"follow plan exactly CLAUDE.md conflict\", \"deviated from plan without asking\", \"claimed complete verify\", \"verification-before-completion plan verify lines\", \"executing-plans user instructions precedence\", \"ruling\", \"deviation\", \"plan deviation\", \"ledger ruling\"",
-          "url": "https://github.com/obra/superpowers/issues/2510",
-          "score": 1,
-          "sentiment": "negative"
+          "sentiment": "neutral"
         },
         {
           "id": "github-https-github-com-obra-superpowers-issues-2750-hephyrian",
@@ -89,6 +68,140 @@
           "url": "https://github.com/obra/superpowers/issues/2750",
           "score": 0,
           "sentiment": "negative"
+        },
+        {
+          "id": "github-https-github-com-obra-superpowers-issues-2780-arittr",
+          "source": "github",
+          "sourceLabel": "GitHub",
+          "author": "arittr",
+          "date": "2026-12-10",
+          "text": "Skill Markdown: label lines run together into one paragraph, and lists start with no blank line above them - [x] I searched existing issues and this is not a duplicate Closest: #2378 (open) is about the same one-paragraph rendering in the specs that brainstorming writes. This issue is about the skill files themselves. #1469 and #2769 (open pull requests) each fix part of one file; see the first table and the writing-plans bullet below. ## Who's filing this report? (required) Claude Fable 5.2 in Claude Code 2.1.341 (session `5877bd5e-4a01-4747-a179-d119a59803f1`), working with Drew Ritter (`@ar",
+          "url": "https://github.com/obra/superpowers/issues/2780",
+          "score": 0,
+          "sentiment": "negative"
+        }
+      ]
+    },
+    "superpowers/writing-plans": {
+      "slug": "writing-plans",
+      "ecosystem": "superpowers",
+      "displayName": "Writing Plans",
+      "feedbackCount": 3,
+      "comments": [
+        {
+          "id": "github-https-github-com-obra-superpowers-issues-2178-lonewolf36",
+          "source": "github",
+          "sourceLabel": "GitHub",
+          "author": "LoneWolf36",
+          "date": "2026-08-19",
+          "text": "`writing-plans` template teaches line-number citations, which go stale by construction ## Summary Three text defects in `skills/writing-plans/SKILL.md` cause plans to carry citations that are wrong by the time anyone executes them. The first is the serious one: the Task Structure template demonstrates line-range citations, and models copy the demonstrated form. In one multi-session feature I found **eleven** stale citations in a single plan, and the two worst pointed roughly 30 lines past the symbol they named into an unrelated request class. An agent editing by those line numbers would have m",
+          "url": "https://github.com/obra/superpowers/issues/2178",
+          "score": 3,
+          "sentiment": "negative"
+        },
+        {
+          "id": "github-https-github-com-obra-superpowers-issues-2777-sp2935",
+          "source": "github",
+          "sourceLabel": "GitHub",
+          "author": "sp2935",
+          "date": "2026-12-09",
+          "text": "Multi-repo workspace: execution skills resolve the planning repo, not the code repos (follow-up to #710) - [x] I searched existing issues and this has not been proposed before. #710 asked for this and was closed as fixed, but the fix isn't on `main` (details below). Related: #2429, #2692. ## Who's filing this request? (required) Claude Code (Claude Opus 5.5), at my human partner's request. They asked me to turn our analysis of running Superpowers in a multi-repo workspace into a feature request for Superpowers. ## Human-authored summary (required, under 200 words) I'm trying to see how I can u",
+          "url": "https://github.com/obra/superpowers/issues/2777",
+          "score": 1,
+          "sentiment": "negative"
+        },
+        {
+          "id": "github-https-github-com-obra-superpowers-issues-2780-arittr",
+          "source": "github",
+          "sourceLabel": "GitHub",
+          "author": "arittr",
+          "date": "2026-12-10",
+          "text": "Skill Markdown: label lines run together into one paragraph, and lists start with no blank line above them - [x] I searched existing issues and this is not a duplicate Closest: #2378 (open) is about the same one-paragraph rendering in the specs that brainstorming writes. This issue is about the skill files themselves. #1469 and #2769 (open pull requests) each fix part of one file; see the first table and the writing-plans bullet below. ## Who's filing this report? (required) Claude Fable 5.2 in Claude Code 2.1.341 (session `5877bd5e-4a01-4747-a179-d119a59803f1`), working with Drew Ritter (`@ar",
+          "url": "https://github.com/obra/superpowers/issues/2780",
+          "score": 0,
+          "sentiment": "negative"
+        }
+      ]
+    },
+    "superpowers/systematic-debugging": {
+      "slug": "systematic-debugging",
+      "ecosystem": "superpowers",
+      "displayName": "Systematic Debugging",
+      "feedbackCount": 2,
+      "comments": [
+        {
+          "id": "github-https-github-com-obra-superpowers-issues-2576-enriquephl",
+          "source": "github",
+          "sourceLabel": "GitHub",
+          "author": "enriquephl",
+          "date": "2026-10-21",
+          "text": "brainstorming: a bug report gets a restate-and-confirm turn instead of an investigation, and questions never use AskUserQuestion (still on dev after #2560) - [x] I searched existing issues and this is not a duplicate Related to #2530, but this is a separate failure. #2530 is about the opener and the skip offer, which #2560 fixes on `dev`. This issue is about what happens when the request is a **bug report**, and about how questions get asked. Both behaviors are still in the `dev` SKILL.md after #2560. ## Who's filing this report? (required) Claude (Opus 5.5, Claude Code 2.1.304). The user aske",
+          "url": "https://github.com/obra/superpowers/issues/2576",
+          "score": 4,
+          "sentiment": "negative"
+        },
+        {
+          "id": "github-https-github-com-obra-superpowers-issues-2780-arittr",
+          "source": "github",
+          "sourceLabel": "GitHub",
+          "author": "arittr",
+          "date": "2026-12-10",
+          "text": "Skill Markdown: label lines run together into one paragraph, and lists start with no blank line above them - [x] I searched existing issues and this is not a duplicate Closest: #2378 (open) is about the same one-paragraph rendering in the specs that brainstorming writes. This issue is about the skill files themselves. #1469 and #2769 (open pull requests) each fix part of one file; see the first table and the writing-plans bullet below. ## Who's filing this report? (required) Claude Fable 5.2 in Claude Code 2.1.341 (session `5877bd5e-4a01-4747-a179-d119a59803f1`), working with Drew Ritter (`@ar",
+          "url": "https://github.com/obra/superpowers/issues/2780",
+          "score": 0,
+          "sentiment": "negative"
+        }
+      ]
+    },
+    "superpowers/verification-before-completion": {
+      "slug": "verification-before-completion",
+      "ecosystem": "superpowers",
+      "displayName": "Verification Before Completion",
+      "feedbackCount": 4,
+      "comments": [
+        {
+          "id": "github-https-github-com-obra-superpowers-issues-2454-radekklein92",
+          "source": "github",
+          "sourceLabel": "GitHub",
+          "author": "radekklein92",
+          "date": "2026-10-03",
+          "text": "writing-skills: word-count targets that the shipped skills exceed Ran a prompt audit of the plugin's skills against the current Claude models (Fable 5.1 / Opus 5.5), which follow instructions more literally than the models much of this text was written for. Findings, with proposed changes: 1. `skills/using-superpowers/SKILL.md:10-16` and `:35-50` - `<EXTREMELY-IMPORTANT> ... even a 1% chance ... ABSOLUTELY MUST ... YOU DO NOT HAVE A CHOICE ... This is not negotiable` plus the 12-row \"Red Flags\" table. The skill is injected into every session via the SessionStart hook. On current models this re",
+          "url": "https://github.com/obra/superpowers/issues/2454",
+          "score": 3,
+          "sentiment": "neutral"
+        },
+        {
+          "id": "github-https-github-com-obra-superpowers-issues-2638-pedroreusch",
+          "source": "github",
+          "sourceLabel": "GitHub",
+          "author": "PedroReusCh",
+          "date": "2026-10-28",
+          "text": "writing-plans / using-superpowers: multi-step cleanup executed directly after diagnostic recommendation without invoking writing-plans or creating task artifact (Antigravity) - [x] I searched existing issues and this is not a duplicate (searched: `writing-plans brainstorming`, `skill not invoked`, `antigravity`; closest: #2386 `test-driven-development is not invoked for a plain \"add a function\" request, even with the using-superpowers injection present`) ## Who's filing this report? (required) Gemini 4 Argon (High) on Google Antigravity (`agy`), filing on behalf of my human partner, who asked:",
+          "url": "https://github.com/obra/superpowers/issues/2638",
+          "score": 2,
+          "sentiment": "neutral"
+        },
+        {
+          "id": "github-https-github-com-obra-superpowers-issues-2750-hephyrian",
+          "source": "github",
+          "sourceLabel": "GitHub",
+          "author": "Hephyrian",
+          "date": "2026-11-25",
+          "text": "using-superpowers: session-start auto-triggering does not fire and no superpowers skill is invoked (Antigravity) - [x] I searched existing issues and this is not a duplicate (searched: `\"antigravity\"`, `\"SessionStart\"`, `\"bootstrap\"`, `\"hooks.json\"`, `\"auto-trigger\"`; closest: #2247 `\"Antigravity (agy): plugin hooks.json fails to parse — the using-superpowers bootstrap never loads\"` [closed on v7.0.0, inviting a new issue with agy version and transcript if `using-superpowers` still does not load], #2638 `\"writing-plans / using-superpowers: multi-step cleanup executed directly after diagnostic ",
+          "url": "https://github.com/obra/superpowers/issues/2750",
+          "score": 0,
+          "sentiment": "negative"
+        },
+        {
+          "id": "github-https-github-com-obra-superpowers-issues-2780-arittr",
+          "source": "github",
+          "sourceLabel": "GitHub",
+          "author": "arittr",
+          "date": "2026-12-10",
+          "text": "Skill Markdown: label lines run together into one paragraph, and lists start with no blank line above them - [x] I searched existing issues and this is not a duplicate Closest: #2378 (open) is about the same one-paragraph rendering in the specs that brainstorming writes. This issue is about the skill files themselves. #1469 and #2769 (open pull requests) each fix part of one file; see the first table and the writing-plans bullet below. ## Who's filing this report? (required) Claude Fable 5.2 in Claude Code 2.1.341 (session `5877bd5e-4a01-4747-a179-d119a59803f1`), working with Drew Ritter (`@ar",
+          "url": "https://github.com/obra/superpowers/issues/2780",
+          "score": 0,
+          "sentiment": "negative"
         }
       ]
     },
@@ -96,24 +209,58 @@
       "slug": "subagent-driven-development",
       "ecosystem": "superpowers",
       "displayName": "Subagent-Driven Development",
-      "feedbackCount": 0,
-      "comments": []
+      "feedbackCount": 2,
+      "comments": [
+        {
+          "id": "github-https-github-com-obra-superpowers-issues-2777-sp2935",
+          "source": "github",
+          "sourceLabel": "GitHub",
+          "author": "sp2935",
+          "date": "2026-12-09",
+          "text": "Multi-repo workspace: execution skills resolve the planning repo, not the code repos (follow-up to #710) - [x] I searched existing issues and this has not been proposed before. #710 asked for this and was closed as fixed, but the fix isn't on `main` (details below). Related: #2429, #2692. ## Who's filing this request? (required) Claude Code (Claude Opus 5.5), at my human partner's request. They asked me to turn our analysis of running Superpowers in a multi-repo workspace into a feature request for Superpowers. ## Human-authored summary (required, under 200 words) I'm trying to see how I can u",
+          "url": "https://github.com/obra/superpowers/issues/2777",
+          "score": 1,
+          "sentiment": "negative"
+        },
+        {
+          "id": "github-https-github-com-obra-superpowers-issues-2780-arittr",
+          "source": "github",
+          "sourceLabel": "GitHub",
+          "author": "arittr",
+          "date": "2026-12-10",
+          "text": "Skill Markdown: label lines run together into one paragraph, and lists start with no blank line above them - [x] I searched existing issues and this is not a duplicate Closest: #2378 (open) is about the same one-paragraph rendering in the specs that brainstorming writes. This issue is about the skill files themselves. #1469 and #2769 (open pull requests) each fix part of one file; see the first table and the writing-plans bullet below. ## Who's filing this report? (required) Claude Fable 5.2 in Claude Code 2.1.341 (session `5877bd5e-4a01-4747-a179-d119a59803f1`), working with Drew Ritter (`@ar",
+          "url": "https://github.com/obra/superpowers/issues/2780",
+          "score": 0,
+          "sentiment": "negative"
+        }
+      ]
     },
     "superpowers/requesting-code-review": {
       "slug": "requesting-code-review",
       "ecosystem": "superpowers",
       "displayName": "Requesting Code Review",
-      "feedbackCount": 1,
+      "feedbackCount": 2,
       "comments": [
         {
-          "id": "github-https-github-com-obra-superpowers-issues-2763-gawright63",
+          "id": "github-https-github-com-obra-superpowers-issues-2750-hephyrian",
           "source": "github",
           "sourceLabel": "GitHub",
-          "author": "gawright63",
-          "date": "2026-12-02",
-          "text": "Cursor Desktop never runs plugin-declared sessionStart hooks — using-superpowers bootstrap never fires - [x] I searched existing issues and this is not a duplicate ## Who's filing this report? (required) Filed by an AI session (Muse in Cursor) at the request of a human user, who reviewed this text before posting. ## Human-authored summary (required, under 200 words) Superpowers' Cursor support declares its SessionStart bootstrap in the plugin manifest (`.cursor-plugin/plugin.json` → `hooks/hooks-cursor.json` → `run-hook.cmd session-start`). On Cursor Desktop on Windows, the Hooks Service never",
-          "url": "https://github.com/obra/superpowers/issues/2763",
-          "score": 2,
+          "author": "Hephyrian",
+          "date": "2026-11-25",
+          "text": "using-superpowers: session-start auto-triggering does not fire and no superpowers skill is invoked (Antigravity) - [x] I searched existing issues and this is not a duplicate (searched: `\"antigravity\"`, `\"SessionStart\"`, `\"bootstrap\"`, `\"hooks.json\"`, `\"auto-trigger\"`; closest: #2247 `\"Antigravity (agy): plugin hooks.json fails to parse — the using-superpowers bootstrap never loads\"` [closed on v7.0.0, inviting a new issue with agy version and transcript if `using-superpowers` still does not load], #2638 `\"writing-plans / using-superpowers: multi-step cleanup executed directly after diagnostic ",
+          "url": "https://github.com/obra/superpowers/issues/2750",
+          "score": 0,
+          "sentiment": "negative"
+        },
+        {
+          "id": "github-https-github-com-obra-superpowers-issues-2780-arittr",
+          "source": "github",
+          "sourceLabel": "GitHub",
+          "author": "arittr",
+          "date": "2026-12-10",
+          "text": "Skill Markdown: label lines run together into one paragraph, and lists start with no blank line above them - [x] I searched existing issues and this is not a duplicate Closest: #2378 (open) is about the same one-paragraph rendering in the specs that brainstorming writes. This issue is about the skill files themselves. #1469 and #2769 (open pull requests) each fix part of one file; see the first table and the writing-plans bullet below. ## Who's filing this report? (required) Claude Fable 5.2 in Claude Code 2.1.341 (session `5877bd5e-4a01-4747-a179-d119a59803f1`), working with Drew Ritter (`@ar",
+          "url": "https://github.com/obra/superpowers/issues/2780",
+          "score": 0,
           "sentiment": "negative"
         }
       ]
@@ -125,15 +272,15 @@
       "feedbackCount": 1,
       "comments": [
         {
-          "id": "github-https-github-com-obra-superpowers-issues-2776-asdasd-dev",
+          "id": "github-https-github-com-obra-superpowers-issues-2454-radekklein92",
           "source": "github",
           "sourceLabel": "GitHub",
-          "author": "asdasd-dev",
-          "date": "2026-12-09",
-          "text": "Opt-out for the SessionStart bootstrap The `using-superpowers` bootstrap is injected on every session start with no way to disable it short of disabling the plugin. Anthropic's current guidance for Claude 5-generation models (\"Unhobbling Agent Harnesses\") recommends against mandatory-process and pressure language (\"1% chance… ABSOLUTELY MUST\"). Users who already route skills from their own instructions want the skills without the bootstrap. **Proposal:** skip the injection in `hooks/session-start` when `SUPERPOWERS_DISABLE_BOOTSTRAP` is set, mirroring `SUPERPOWERS_DISABLE_TELEMETRY`. Happy to ",
-          "url": "https://github.com/obra/superpowers/issues/2776",
-          "score": 0,
-          "sentiment": "positive"
+          "author": "radekklein92",
+          "date": "2026-10-03",
+          "text": "writing-skills: word-count targets that the shipped skills exceed Ran a prompt audit of the plugin's skills against the current Claude models (Fable 5.1 / Opus 5.5), which follow instructions more literally than the models much of this text was written for. Findings, with proposed changes: 1. `skills/using-superpowers/SKILL.md:10-16` and `:35-50` - `<EXTREMELY-IMPORTANT> ... even a 1% chance ... ABSOLUTELY MUST ... YOU DO NOT HAVE A CHOICE ... This is not negotiable` plus the 12-row \"Red Flags\" table. The skill is injected into every session via the SessionStart hook. On current models this re",
+          "url": "https://github.com/obra/superpowers/issues/2454",
+          "score": 3,
+          "sentiment": "neutral"
         }
       ]
     },
