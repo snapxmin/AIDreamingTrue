@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-10T14:44:57Z",
+    "lastUpdated": "2026-12-11T15:34:31Z",
     "skillCount": 20,
-    "totalComments": 73,
+    "totalComments": 80,
     "sources": [
       "hacker-news",
       "github",
@@ -15,17 +15,28 @@
       "slug": "brainstorming",
       "ecosystem": "superpowers",
       "displayName": "Brainstorming",
-      "feedbackCount": 2,
+      "feedbackCount": 3,
       "comments": [
         {
-          "id": "github-https-github-com-obra-superpowers-issues-2576-enriquephl",
+          "id": "github-https-github-com-obra-superpowers-issues-2377-haruntekin89",
           "source": "github",
           "sourceLabel": "GitHub",
-          "author": "enriquephl",
-          "date": "2026-10-21",
-          "text": "brainstorming: a bug report gets a restate-and-confirm turn instead of an investigation, and questions never use AskUserQuestion (still on dev after #2560) - [x] I searched existing issues and this is not a duplicate Related to #2530, but this is a separate failure. #2530 is about the opener and the skip offer, which #2560 fixes on `dev`. This issue is about what happens when the request is a **bug report**, and about how questions get asked. Both behaviors are still in the `dev` SKILL.md after #2560. ## Who's filing this report? (required) Claude (Opus 5.5, Claude Code 2.1.304). The user aske",
-          "url": "https://github.com/obra/superpowers/issues/2576",
-          "score": 4,
+          "author": "haruntekin89",
+          "date": "2026-09-24",
+          "text": "Pressure-language bootstrap and narration suppressors degrade behavior on current Claude models Found during a prompt audit of my global Claude Code setup (target models: Claude Fable 5.1 as main model, Claude Opus 5.5 for subagents). Line numbers are against `main` today. Happy to turn any of this into a PR. ## 1. The session-start bootstrap is a pressure booster, injected into every context `hooks/session-start:27` wraps the whole `using-superpowers` skill in `<EXTREMELY_IMPORTANT>` and injects it on `startup|clear|compact`. The skill body (`skills/using-superpowers/SKILL.md:10-16`) says: > ",
+          "url": "https://github.com/obra/superpowers/issues/2377",
+          "score": 5,
+          "sentiment": "negative"
+        },
+        {
+          "id": "github-https-github-com-obra-superpowers-issues-2750-hephyrian",
+          "source": "github",
+          "sourceLabel": "GitHub",
+          "author": "Hephyrian",
+          "date": "2026-11-25",
+          "text": "using-superpowers: session-start auto-triggering does not fire and no superpowers skill is invoked (Antigravity) - [x] I searched existing issues and this is not a duplicate (searched: `\"antigravity\"`, `\"SessionStart\"`, `\"bootstrap\"`, `\"hooks.json\"`, `\"auto-trigger\"`; closest: #2247 `\"Antigravity (agy): plugin hooks.json fails to parse — the using-superpowers bootstrap never loads\"` [closed on v7.0.0, inviting a new issue with agy version and transcript if `using-superpowers` still does not load], #2638 `\"writing-plans / using-superpowers: multi-step cleanup executed directly after diagnostic ",
+          "url": "https://github.com/obra/superpowers/issues/2750",
+          "score": 1,
           "sentiment": "negative"
         },
         {
@@ -45,8 +56,19 @@
       "slug": "test-driven-development",
       "ecosystem": "superpowers",
       "displayName": "Test-Driven Development",
-      "feedbackCount": 3,
+      "feedbackCount": 4,
       "comments": [
+        {
+          "id": "github-https-github-com-obra-superpowers-issues-2377-haruntekin89",
+          "source": "github",
+          "sourceLabel": "GitHub",
+          "author": "haruntekin89",
+          "date": "2026-09-24",
+          "text": "Pressure-language bootstrap and narration suppressors degrade behavior on current Claude models Found during a prompt audit of my global Claude Code setup (target models: Claude Fable 5.1 as main model, Claude Opus 5.5 for subagents). Line numbers are against `main` today. Happy to turn any of this into a PR. ## 1. The session-start bootstrap is a pressure booster, injected into every context `hooks/session-start:27` wraps the whole `using-superpowers` skill in `<EXTREMELY_IMPORTANT>` and injects it on `startup|clear|compact`. The skill body (`skills/using-superpowers/SKILL.md:10-16`) says: > ",
+          "url": "https://github.com/obra/superpowers/issues/2377",
+          "score": 5,
+          "sentiment": "negative"
+        },
         {
           "id": "github-https-github-com-obra-superpowers-issues-2454-radekklein92",
           "source": "github",
@@ -66,7 +88,7 @@
           "date": "2026-11-25",
           "text": "using-superpowers: session-start auto-triggering does not fire and no superpowers skill is invoked (Antigravity) - [x] I searched existing issues and this is not a duplicate (searched: `\"antigravity\"`, `\"SessionStart\"`, `\"bootstrap\"`, `\"hooks.json\"`, `\"auto-trigger\"`; closest: #2247 `\"Antigravity (agy): plugin hooks.json fails to parse — the using-superpowers bootstrap never loads\"` [closed on v7.0.0, inviting a new issue with agy version and transcript if `using-superpowers` still does not load], #2638 `\"writing-plans / using-superpowers: multi-step cleanup executed directly after diagnostic ",
           "url": "https://github.com/obra/superpowers/issues/2750",
-          "score": 0,
+          "score": 1,
           "sentiment": "negative"
         },
         {
@@ -86,7 +108,7 @@
       "slug": "writing-plans",
       "ecosystem": "superpowers",
       "displayName": "Writing Plans",
-      "feedbackCount": 3,
+      "feedbackCount": 4,
       "comments": [
         {
           "id": "github-https-github-com-obra-superpowers-issues-2178-lonewolf36",
@@ -97,6 +119,17 @@
           "text": "`writing-plans` template teaches line-number citations, which go stale by construction ## Summary Three text defects in `skills/writing-plans/SKILL.md` cause plans to carry citations that are wrong by the time anyone executes them. The first is the serious one: the Task Structure template demonstrates line-range citations, and models copy the demonstrated form. In one multi-session feature I found **eleven** stale citations in a single plan, and the two worst pointed roughly 30 lines past the symbol they named into an unrelated request class. An agent editing by those line numbers would have m",
           "url": "https://github.com/obra/superpowers/issues/2178",
           "score": 3,
+          "sentiment": "negative"
+        },
+        {
+          "id": "github-https-github-com-obra-superpowers-issues-2750-hephyrian",
+          "source": "github",
+          "sourceLabel": "GitHub",
+          "author": "Hephyrian",
+          "date": "2026-11-25",
+          "text": "using-superpowers: session-start auto-triggering does not fire and no superpowers skill is invoked (Antigravity) - [x] I searched existing issues and this is not a duplicate (searched: `\"antigravity\"`, `\"SessionStart\"`, `\"bootstrap\"`, `\"hooks.json\"`, `\"auto-trigger\"`; closest: #2247 `\"Antigravity (agy): plugin hooks.json fails to parse — the using-superpowers bootstrap never loads\"` [closed on v7.0.0, inviting a new issue with agy version and transcript if `using-superpowers` still does not load], #2638 `\"writing-plans / using-superpowers: multi-step cleanup executed directly after diagnostic ",
+          "url": "https://github.com/obra/superpowers/issues/2750",
+          "score": 1,
           "sentiment": "negative"
         },
         {
@@ -127,8 +160,19 @@
       "slug": "systematic-debugging",
       "ecosystem": "superpowers",
       "displayName": "Systematic Debugging",
-      "feedbackCount": 2,
+      "feedbackCount": 4,
       "comments": [
+        {
+          "id": "github-https-github-com-obra-superpowers-issues-2377-haruntekin89",
+          "source": "github",
+          "sourceLabel": "GitHub",
+          "author": "haruntekin89",
+          "date": "2026-09-24",
+          "text": "Pressure-language bootstrap and narration suppressors degrade behavior on current Claude models Found during a prompt audit of my global Claude Code setup (target models: Claude Fable 5.1 as main model, Claude Opus 5.5 for subagents). Line numbers are against `main` today. Happy to turn any of this into a PR. ## 1. The session-start bootstrap is a pressure booster, injected into every context `hooks/session-start:27` wraps the whole `using-superpowers` skill in `<EXTREMELY_IMPORTANT>` and injects it on `startup|clear|compact`. The skill body (`skills/using-superpowers/SKILL.md:10-16`) says: > ",
+          "url": "https://github.com/obra/superpowers/issues/2377",
+          "score": 5,
+          "sentiment": "negative"
+        },
         {
           "id": "github-https-github-com-obra-superpowers-issues-2576-enriquephl",
           "source": "github",
@@ -138,6 +182,17 @@
           "text": "brainstorming: a bug report gets a restate-and-confirm turn instead of an investigation, and questions never use AskUserQuestion (still on dev after #2560) - [x] I searched existing issues and this is not a duplicate Related to #2530, but this is a separate failure. #2530 is about the opener and the skip offer, which #2560 fixes on `dev`. This issue is about what happens when the request is a **bug report**, and about how questions get asked. Both behaviors are still in the `dev` SKILL.md after #2560. ## Who's filing this report? (required) Claude (Opus 5.5, Claude Code 2.1.304). The user aske",
           "url": "https://github.com/obra/superpowers/issues/2576",
           "score": 4,
+          "sentiment": "negative"
+        },
+        {
+          "id": "github-https-github-com-obra-superpowers-issues-2750-hephyrian",
+          "source": "github",
+          "sourceLabel": "GitHub",
+          "author": "Hephyrian",
+          "date": "2026-11-25",
+          "text": "using-superpowers: session-start auto-triggering does not fire and no superpowers skill is invoked (Antigravity) - [x] I searched existing issues and this is not a duplicate (searched: `\"antigravity\"`, `\"SessionStart\"`, `\"bootstrap\"`, `\"hooks.json\"`, `\"auto-trigger\"`; closest: #2247 `\"Antigravity (agy): plugin hooks.json fails to parse — the using-superpowers bootstrap never loads\"` [closed on v7.0.0, inviting a new issue with agy version and transcript if `using-superpowers` still does not load], #2638 `\"writing-plans / using-superpowers: multi-step cleanup executed directly after diagnostic ",
+          "url": "https://github.com/obra/superpowers/issues/2750",
+          "score": 1,
           "sentiment": "negative"
         },
         {
@@ -160,6 +215,17 @@
       "feedbackCount": 4,
       "comments": [
         {
+          "id": "github-https-github-com-obra-superpowers-issues-2377-haruntekin89",
+          "source": "github",
+          "sourceLabel": "GitHub",
+          "author": "haruntekin89",
+          "date": "2026-09-24",
+          "text": "Pressure-language bootstrap and narration suppressors degrade behavior on current Claude models Found during a prompt audit of my global Claude Code setup (target models: Claude Fable 5.1 as main model, Claude Opus 5.5 for subagents). Line numbers are against `main` today. Happy to turn any of this into a PR. ## 1. The session-start bootstrap is a pressure booster, injected into every context `hooks/session-start:27` wraps the whole `using-superpowers` skill in `<EXTREMELY_IMPORTANT>` and injects it on `startup|clear|compact`. The skill body (`skills/using-superpowers/SKILL.md:10-16`) says: > ",
+          "url": "https://github.com/obra/superpowers/issues/2377",
+          "score": 5,
+          "sentiment": "negative"
+        },
+        {
           "id": "github-https-github-com-obra-superpowers-issues-2454-radekklein92",
           "source": "github",
           "sourceLabel": "GitHub",
@@ -171,17 +237,6 @@
           "sentiment": "neutral"
         },
         {
-          "id": "github-https-github-com-obra-superpowers-issues-2638-pedroreusch",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "PedroReusCh",
-          "date": "2026-10-28",
-          "text": "writing-plans / using-superpowers: multi-step cleanup executed directly after diagnostic recommendation without invoking writing-plans or creating task artifact (Antigravity) - [x] I searched existing issues and this is not a duplicate (searched: `writing-plans brainstorming`, `skill not invoked`, `antigravity`; closest: #2386 `test-driven-development is not invoked for a plain \"add a function\" request, even with the using-superpowers injection present`) ## Who's filing this report? (required) Gemini 4 Argon (High) on Google Antigravity (`agy`), filing on behalf of my human partner, who asked:",
-          "url": "https://github.com/obra/superpowers/issues/2638",
-          "score": 2,
-          "sentiment": "neutral"
-        },
-        {
           "id": "github-https-github-com-obra-superpowers-issues-2750-hephyrian",
           "source": "github",
           "sourceLabel": "GitHub",
@@ -189,7 +244,7 @@
           "date": "2026-11-25",
           "text": "using-superpowers: session-start auto-triggering does not fire and no superpowers skill is invoked (Antigravity) - [x] I searched existing issues and this is not a duplicate (searched: `\"antigravity\"`, `\"SessionStart\"`, `\"bootstrap\"`, `\"hooks.json\"`, `\"auto-trigger\"`; closest: #2247 `\"Antigravity (agy): plugin hooks.json fails to parse — the using-superpowers bootstrap never loads\"` [closed on v7.0.0, inviting a new issue with agy version and transcript if `using-superpowers` still does not load], #2638 `\"writing-plans / using-superpowers: multi-step cleanup executed directly after diagnostic ",
           "url": "https://github.com/obra/superpowers/issues/2750",
-          "score": 0,
+          "score": 1,
           "sentiment": "negative"
         },
         {
@@ -209,8 +264,30 @@
       "slug": "subagent-driven-development",
       "ecosystem": "superpowers",
       "displayName": "Subagent-Driven Development",
-      "feedbackCount": 2,
+      "feedbackCount": 4,
       "comments": [
+        {
+          "id": "github-https-github-com-obra-superpowers-issues-2377-haruntekin89",
+          "source": "github",
+          "sourceLabel": "GitHub",
+          "author": "haruntekin89",
+          "date": "2026-09-24",
+          "text": "Pressure-language bootstrap and narration suppressors degrade behavior on current Claude models Found during a prompt audit of my global Claude Code setup (target models: Claude Fable 5.1 as main model, Claude Opus 5.5 for subagents). Line numbers are against `main` today. Happy to turn any of this into a PR. ## 1. The session-start bootstrap is a pressure booster, injected into every context `hooks/session-start:27` wraps the whole `using-superpowers` skill in `<EXTREMELY_IMPORTANT>` and injects it on `startup|clear|compact`. The skill body (`skills/using-superpowers/SKILL.md:10-16`) says: > ",
+          "url": "https://github.com/obra/superpowers/issues/2377",
+          "score": 5,
+          "sentiment": "negative"
+        },
+        {
+          "id": "github-https-github-com-obra-superpowers-issues-2750-hephyrian",
+          "source": "github",
+          "sourceLabel": "GitHub",
+          "author": "Hephyrian",
+          "date": "2026-11-25",
+          "text": "using-superpowers: session-start auto-triggering does not fire and no superpowers skill is invoked (Antigravity) - [x] I searched existing issues and this is not a duplicate (searched: `\"antigravity\"`, `\"SessionStart\"`, `\"bootstrap\"`, `\"hooks.json\"`, `\"auto-trigger\"`; closest: #2247 `\"Antigravity (agy): plugin hooks.json fails to parse — the using-superpowers bootstrap never loads\"` [closed on v7.0.0, inviting a new issue with agy version and transcript if `using-superpowers` still does not load], #2638 `\"writing-plans / using-superpowers: multi-step cleanup executed directly after diagnostic ",
+          "url": "https://github.com/obra/superpowers/issues/2750",
+          "score": 1,
+          "sentiment": "negative"
+        },
         {
           "id": "github-https-github-com-obra-superpowers-issues-2777-sp2935",
           "source": "github",
@@ -249,7 +326,7 @@
           "date": "2026-11-25",
           "text": "using-superpowers: session-start auto-triggering does not fire and no superpowers skill is invoked (Antigravity) - [x] I searched existing issues and this is not a duplicate (searched: `\"antigravity\"`, `\"SessionStart\"`, `\"bootstrap\"`, `\"hooks.json\"`, `\"auto-trigger\"`; closest: #2247 `\"Antigravity (agy): plugin hooks.json fails to parse — the using-superpowers bootstrap never loads\"` [closed on v7.0.0, inviting a new issue with agy version and transcript if `using-superpowers` still does not load], #2638 `\"writing-plans / using-superpowers: multi-step cleanup executed directly after diagnostic ",
           "url": "https://github.com/obra/superpowers/issues/2750",
-          "score": 0,
+          "score": 1,
           "sentiment": "negative"
         },
         {
@@ -269,18 +346,29 @@
       "slug": "using-superpowers",
       "ecosystem": "superpowers",
       "displayName": "Using Superpowers",
-      "feedbackCount": 1,
+      "feedbackCount": 2,
       "comments": [
         {
-          "id": "github-https-github-com-obra-superpowers-issues-2454-radekklein92",
+          "id": "github-https-github-com-obra-superpowers-issues-2377-haruntekin89",
           "source": "github",
           "sourceLabel": "GitHub",
-          "author": "radekklein92",
-          "date": "2026-10-03",
-          "text": "writing-skills: word-count targets that the shipped skills exceed Ran a prompt audit of the plugin's skills against the current Claude models (Fable 5.1 / Opus 5.5), which follow instructions more literally than the models much of this text was written for. Findings, with proposed changes: 1. `skills/using-superpowers/SKILL.md:10-16` and `:35-50` - `<EXTREMELY-IMPORTANT> ... even a 1% chance ... ABSOLUTELY MUST ... YOU DO NOT HAVE A CHOICE ... This is not negotiable` plus the 12-row \"Red Flags\" table. The skill is injected into every session via the SessionStart hook. On current models this re",
-          "url": "https://github.com/obra/superpowers/issues/2454",
-          "score": 3,
-          "sentiment": "neutral"
+          "author": "haruntekin89",
+          "date": "2026-09-24",
+          "text": "Pressure-language bootstrap and narration suppressors degrade behavior on current Claude models Found during a prompt audit of my global Claude Code setup (target models: Claude Fable 5.1 as main model, Claude Opus 5.5 for subagents). Line numbers are against `main` today. Happy to turn any of this into a PR. ## 1. The session-start bootstrap is a pressure booster, injected into every context `hooks/session-start:27` wraps the whole `using-superpowers` skill in `<EXTREMELY_IMPORTANT>` and injects it on `startup|clear|compact`. The skill body (`skills/using-superpowers/SKILL.md:10-16`) says: > ",
+          "url": "https://github.com/obra/superpowers/issues/2377",
+          "score": 5,
+          "sentiment": "negative"
+        },
+        {
+          "id": "github-https-github-com-obra-superpowers-issues-2750-hephyrian",
+          "source": "github",
+          "sourceLabel": "GitHub",
+          "author": "Hephyrian",
+          "date": "2026-11-25",
+          "text": "using-superpowers: session-start auto-triggering does not fire and no superpowers skill is invoked (Antigravity) - [x] I searched existing issues and this is not a duplicate (searched: `\"antigravity\"`, `\"SessionStart\"`, `\"bootstrap\"`, `\"hooks.json\"`, `\"auto-trigger\"`; closest: #2247 `\"Antigravity (agy): plugin hooks.json fails to parse — the using-superpowers bootstrap never loads\"` [closed on v7.0.0, inviting a new issue with agy version and transcript if `using-superpowers` still does not load], #2638 `\"writing-plans / using-superpowers: multi-step cleanup executed directly after diagnostic ",
+          "url": "https://github.com/obra/superpowers/issues/2750",
+          "score": 1,
+          "sentiment": "negative"
         }
       ]
     },
@@ -288,7 +376,7 @@
       "slug": "ai-ready",
       "ecosystem": "awesome-copilot",
       "displayName": "AI Ready",
-      "feedbackCount": 5,
+      "feedbackCount": 4,
       "comments": [
         {
           "id": "github-https-github-com-github-awesome-copilot-issues-1750-johnpapa",
@@ -299,17 +387,6 @@
           "text": "[External Plugin]: ai-ready <!-- external-plugin-submission --> ### Plugin name ai-ready ### Short description Analyze any repository and generate AI-ready configuration — AGENTS.md, copilot-instructions.md, CI workflows, issue templates, and more. Mines your PR review patterns and creates files customized to your stack. ### GitHub repository johnpapa/ai-ready ### Plugin path inside the repository .github/plugin ### Immutable ref to review b993d6512c918d8a21a61b7931726f5980c3c920 ### Version 1.0.0 ### License identifier MIT ### Author name John Papa ### Author URL https://github.com/johnpapa #",
           "url": "https://github.com/github/awesome-copilot/issues/1750",
           "score": 5,
-          "sentiment": "neutral"
-        },
-        {
-          "id": "github-https-github-com-github-awesome-copilot-issues-5320-github-actions-bot-",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "github-actions[bot]",
-          "date": "2026-10-23",
-          "text": "📋 Resource Staleness Report ### Summary - **Stale (>30 days):** 791 resources - **Aging (14–30 days):** 17 resources - **Fresh (<14 days):** 45 resources (not listed below) Dates are from `git log` on the current checkout, ignoring commits whose messages indicate formatting, renaming, line-ending or bulk changes. Most files were last touched by large repo-wide commits, so the age figures are approximate. ### 🔴 Stale Resources (>30 days since last major change) <details> <summary>791 stale resources</summary> | Resource | Type | Last Major Change | Days Ago | |----------|------|----------------",
-          "url": "https://github.com/github/awesome-copilot/issues/5320",
-          "score": 1,
           "sentiment": "neutral"
         },
         {
@@ -554,17 +631,6 @@
       "feedbackCount": 6,
       "comments": [
         {
-          "id": "github-https-github-com-github-awesome-copilot-issues-5114-github-actions-bot-",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "github-actions[bot]",
-          "date": "2026-10-16",
-          "text": "📋 Resource Staleness Report ### Summary - **Stale (>30 days):** 803 resources - **Aging (14–30 days):** 15 resources - **Fresh (<14 days):** 38 resources (not listed below) Note: dates come from the latest `M`/`A` commit per file (no renames; commits mentioning formatting/line endings/bulk/normalize/rename excluded). Prompts directory (`prompts/`) no longer exists. Many old dates (2025-07-02/13) reflect bulk lint-style commits that could not all be filtered, so some dates may be slightly generous. ### 🔴 Stale Resources (>30 days since last major change) <details><summary>803 stale resources (o",
-          "url": "https://github.com/github/awesome-copilot/issues/5114",
-          "score": 1,
-          "sentiment": "negative"
-        },
-        {
           "id": "github-https-github-com-github-awesome-copilot-issues-5320-github-actions-bot-",
           "source": "github",
           "sourceLabel": "GitHub",
@@ -607,6 +673,17 @@
           "url": "https://github.com/github/awesome-copilot/issues/6543",
           "score": 1,
           "sentiment": "negative"
+        },
+        {
+          "id": "github-https-github-com-github-awesome-copilot-issues-7068-ifen1",
+          "source": "github",
+          "sourceLabel": "GitHub",
+          "author": "ifen1",
+          "date": "2026-12-11",
+          "text": "acquire-codebase-knowledge leaves an eighth file in its seven-file output directory The skill’s output contract says that exactly seven named files should exist in `docs/codebase/`. Phase 1 writes its scan to `.codebase-scan.txt` in that same directory, and the final validation step leaves it there. A completed onboarding run had all seven filled-in guides plus the scan file. ### Reproduction From the `awesome-copilot` repository root at `661f6a79`, run the documented scanner and copy the seven bundled templates into a fresh project. ```sh skill=\"$PWD/skills/acquire-codebase-knowledge\" work=$(",
+          "url": "https://github.com/github/awesome-copilot/issues/7068",
+          "score": 1,
+          "sentiment": "positive"
         },
         {
           "id": "github-https-github-com-github-awesome-copilot-issues-6433-pothead42o",
