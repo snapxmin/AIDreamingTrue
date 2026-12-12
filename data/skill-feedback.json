@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-11T15:34:31Z",
+    "lastUpdated": "2026-12-12T15:00:33Z",
     "skillCount": 20,
-    "totalComments": 80,
+    "totalComments": 81,
     "sources": [
       "hacker-news",
       "github",
@@ -15,17 +15,17 @@
       "slug": "brainstorming",
       "ecosystem": "superpowers",
       "displayName": "Brainstorming",
-      "feedbackCount": 3,
+      "feedbackCount": 2,
       "comments": [
         {
-          "id": "github-https-github-com-obra-superpowers-issues-2377-haruntekin89",
+          "id": "github-https-github-com-obra-superpowers-issues-2530-mbcrawfo",
           "source": "github",
           "sourceLabel": "GitHub",
-          "author": "haruntekin89",
-          "date": "2026-09-24",
-          "text": "Pressure-language bootstrap and narration suppressors degrade behavior on current Claude models Found during a prompt audit of my global Claude Code setup (target models: Claude Fable 5.1 as main model, Claude Opus 5.5 for subagents). Line numbers are against `main` today. Happy to turn any of this into a PR. ## 1. The session-start bootstrap is a pressure booster, injected into every context `hooks/session-start:27` wraps the whole `using-superpowers` skill in `<EXTREMELY_IMPORTANT>` and injects it on `startup|clear|compact`. The skill body (`skills/using-superpowers/SKILL.md:10-16`) says: > ",
-          "url": "https://github.com/obra/superpowers/issues/2377",
-          "score": 5,
+          "author": "mbcrawfo",
+          "date": "2026-10-16",
+          "text": "v7's brainstorm questions are rather annoying Using v7 of the plugin with Claude Code, all results mention are from Opus 5.5. Since I started using superpowers I have always used the brainstorming skill as the entrypoint to all work. I usually use it even when there's an existing spec file or partially completed design, with my intent being \"ensure this work is well defined, spec is accurate, up to date, and complete.\" This does seem to be what the skill has driven models to do, and this flow has worked very well. v7's changes that force model to ask questions during brainstorming lead to some",
+          "url": "https://github.com/obra/superpowers/issues/2530",
+          "score": 51,
           "sentiment": "negative"
         },
         {
@@ -37,17 +37,6 @@
           "text": "using-superpowers: session-start auto-triggering does not fire and no superpowers skill is invoked (Antigravity) - [x] I searched existing issues and this is not a duplicate (searched: `\"antigravity\"`, `\"SessionStart\"`, `\"bootstrap\"`, `\"hooks.json\"`, `\"auto-trigger\"`; closest: #2247 `\"Antigravity (agy): plugin hooks.json fails to parse — the using-superpowers bootstrap never loads\"` [closed on v7.0.0, inviting a new issue with agy version and transcript if `using-superpowers` still does not load], #2638 `\"writing-plans / using-superpowers: multi-step cleanup executed directly after diagnostic ",
           "url": "https://github.com/obra/superpowers/issues/2750",
           "score": 1,
-          "sentiment": "negative"
-        },
-        {
-          "id": "github-https-github-com-obra-superpowers-issues-2780-arittr",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "arittr",
-          "date": "2026-12-10",
-          "text": "Skill Markdown: label lines run together into one paragraph, and lists start with no blank line above them - [x] I searched existing issues and this is not a duplicate Closest: #2378 (open) is about the same one-paragraph rendering in the specs that brainstorming writes. This issue is about the skill files themselves. #1469 and #2769 (open pull requests) each fix part of one file; see the first table and the writing-plans bullet below. ## Who's filing this report? (required) Claude Fable 5.2 in Claude Code 2.1.341 (session `5877bd5e-4a01-4747-a179-d119a59803f1`), working with Drew Ritter (`@ar",
-          "url": "https://github.com/obra/superpowers/issues/2780",
-          "score": 0,
           "sentiment": "negative"
         }
       ]
@@ -346,8 +335,19 @@
       "slug": "using-superpowers",
       "ecosystem": "superpowers",
       "displayName": "Using Superpowers",
-      "feedbackCount": 2,
+      "feedbackCount": 3,
       "comments": [
+        {
+          "id": "github-https-github-com-obra-superpowers-issues-2530-mbcrawfo",
+          "source": "github",
+          "sourceLabel": "GitHub",
+          "author": "mbcrawfo",
+          "date": "2026-10-16",
+          "text": "v7's brainstorm questions are rather annoying Using v7 of the plugin with Claude Code, all results mention are from Opus 5.5. Since I started using superpowers I have always used the brainstorming skill as the entrypoint to all work. I usually use it even when there's an existing spec file or partially completed design, with my intent being \"ensure this work is well defined, spec is accurate, up to date, and complete.\" This does seem to be what the skill has driven models to do, and this flow has worked very well. v7's changes that force model to ask questions during brainstorming lead to some",
+          "url": "https://github.com/obra/superpowers/issues/2530",
+          "score": 51,
+          "sentiment": "negative"
+        },
         {
           "id": "github-https-github-com-obra-superpowers-issues-2377-haruntekin89",
           "source": "github",
@@ -376,7 +376,7 @@
       "slug": "ai-ready",
       "ecosystem": "awesome-copilot",
       "displayName": "AI Ready",
-      "feedbackCount": 4,
+      "feedbackCount": 5,
       "comments": [
         {
           "id": "github-https-github-com-github-awesome-copilot-issues-1750-johnpapa",
@@ -387,6 +387,17 @@
           "text": "[External Plugin]: ai-ready <!-- external-plugin-submission --> ### Plugin name ai-ready ### Short description Analyze any repository and generate AI-ready configuration — AGENTS.md, copilot-instructions.md, CI workflows, issue templates, and more. Mines your PR review patterns and creates files customized to your stack. ### GitHub repository johnpapa/ai-ready ### Plugin path inside the repository .github/plugin ### Immutable ref to review b993d6512c918d8a21a61b7931726f5980c3c920 ### Version 1.0.0 ### License identifier MIT ### Author name John Papa ### Author URL https://github.com/johnpapa #",
           "url": "https://github.com/github/awesome-copilot/issues/1750",
           "score": 5,
+          "sentiment": "neutral"
+        },
+        {
+          "id": "github-https-github-com-github-awesome-copilot-issues-5320-github-actions-bot-",
+          "source": "github",
+          "sourceLabel": "GitHub",
+          "author": "github-actions[bot]",
+          "date": "2026-10-23",
+          "text": "📋 Resource Staleness Report ### Summary - **Stale (>30 days):** 791 resources - **Aging (14–30 days):** 17 resources - **Fresh (<14 days):** 45 resources (not listed below) Dates are from `git log` on the current checkout, ignoring commits whose messages indicate formatting, renaming, line-ending or bulk changes. Most files were last touched by large repo-wide commits, so the age figures are approximate. ### 🔴 Stale Resources (>30 days since last major change) <details> <summary>791 stale resources</summary> | Resource | Type | Last Major Change | Days Ago | |----------|------|----------------",
+          "url": "https://github.com/github/awesome-copilot/issues/5320",
+          "score": 1,
           "sentiment": "neutral"
         },
         {
@@ -743,7 +754,7 @@
       "slug": "skill-creator",
       "ecosystem": "anthropics-skills",
       "displayName": "Skill Creator",
-      "feedbackCount": 5,
+      "feedbackCount": 6,
       "comments": [
         {
           "id": "github-https-github-com-anthropics-skills-issues-1706-stillpimpn",
@@ -755,6 +766,17 @@
           "url": "https://github.com/anthropics/skills/issues/1706",
           "score": 3,
           "sentiment": "positive"
+        },
+        {
+          "id": "github-https-github-com-anthropics-skills-issues-1200-m9751",
+          "source": "github",
+          "sourceLabel": "GitHub",
+          "author": "m9751",
+          "date": "2026-05-25",
+          "text": "skill-creator: optimization loop spawns N parallel Claude subprocesses with no memory cap and no orphan-cleanup on crash ## Summary `scripts/run_loop.py` spawns `--num-workers` parallel Claude CLI subprocesses (default 10) per iteration to evaluate test queries. Each subprocess is an independent Claude Code session — full system prompt, hooks, skill catalog, model context. The loop has: - no aggregate-memory gate against available system RAM - no orphan-cleanup if the parent crashes or the operator Ctrl-Cs - no per-worker memory documentation in `argparse --help` Each Python worker spawns a Cl",
+          "url": "https://github.com/anthropics/skills/issues/1200",
+          "score": 1,
+          "sentiment": "negative"
         },
         {
           "id": "github-https-github-com-anthropics-skills-issues-2195-louis8408",
@@ -806,7 +828,7 @@
       "slug": "mcp-builder",
       "ecosystem": "anthropics-skills",
       "displayName": "MCP Builder",
-      "feedbackCount": 5,
+      "feedbackCount": 4,
       "comments": [
         {
           "id": "github-https-github-com-anthropics-skills-issues-1091-agentupskill",
@@ -829,17 +851,6 @@
           "url": "https://github.com/anthropics/skills/issues/1960",
           "score": 0,
           "sentiment": "positive"
-        },
-        {
-          "id": "github-https-github-com-anthropics-skills-issues-2201-siegblink",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "siegblink",
-          "date": "2026-11-13",
-          "text": "mcp-builder: evaluation.py answers only the first tool_use block, and treats max_tokens and refusal stops as final answers Two problems in the agent loop of `skills/mcp-builder/scripts/evaluation.py`. ### 1. Only the first `tool_use` block of a turn is answered Lines 109-110: ```python while response.stop_reason == \"tool_use\": tool_use = next(block for block in response.content if block.type == \"tool_use\") ``` The loop runs that one tool and appends a user message with a single `tool_result`. Parallel tool use is on by default, so a turn can contain several `tool_use` blocks. The Messages API ",
-          "url": "https://github.com/anthropics/skills/issues/2201",
-          "score": 0,
-          "sentiment": "negative"
         },
         {
           "id": "github-https-github-com-anthropics-skills-issues-2246-giri-kondisetty",
