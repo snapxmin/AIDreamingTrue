@@ -30,6 +30,21 @@
     "sourceUrl": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/"
   },
   {
+    "id": "auto-gh-decision-models-in-github-copilot",
+    "title": "Decision models in GitHub Copilot",
+    "date": "2026-12-12",
+    "category": "产品",
+    "topic": "Agent",
+    "company": "GitHub",
+    "heat": 70,
+    "growth": 6,
+    "sourceTier": "A",
+    "summary": "GitHub 官方 Changelog 更新：Decision models in GitHub Copilot",
+    "whyImportant": "GitHub Copilot 生态动态，影响企业开发者工作流。",
+    "impact": "关注 Agent 模式、CLI 和企业策略相关变更。",
+    "sourceUrl": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/"
+  },
+  {
     "id": "auto-claude-v2-1-346",
     "title": "Claude Code v2.1.346 发布",
     "date": "2026-12-11",

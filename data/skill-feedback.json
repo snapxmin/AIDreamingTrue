@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-12T15:00:33Z",
+    "lastUpdated": "2026-12-13T13:44:59Z",
     "skillCount": 20,
     "totalComments": 81,
     "sources": [
@@ -568,17 +568,6 @@
       "feedbackCount": 6,
       "comments": [
         {
-          "id": "github-https-github-com-github-awesome-copilot-issues-4746-github-actions-bot-",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "github-actions[bot]",
-          "date": "2026-10-09",
-          "text": "📋 Resource Staleness Report ### Summary - **Stale (>30 days):** 813 resources - **Aging (14–30 days):** 24 resources - **Fresh (<14 days):** 14 resources (not listed below) _Dates use the latest non-formatting/non-rename modification (or add) commit per file; folder resources use their newest file. Many dates are early because of history shape, so age alone is a weak signal._ ### 🔴 Stale Resources (>30 days since last major change) <details><summary>Show 813 stale resources</summary> | Resource | Type | Last Major Change | Days Ago | |----------|------|-------------------|----------| | `instru",
-          "url": "https://github.com/github/awesome-copilot/issues/4746",
-          "score": 1,
-          "sentiment": "negative"
-        },
-        {
           "id": "github-https-github-com-github-awesome-copilot-issues-5114-github-actions-bot-",
           "source": "github",
           "sourceLabel": "GitHub",
@@ -632,6 +621,17 @@
           "url": "https://github.com/github/awesome-copilot/issues/6543",
           "score": 1,
           "sentiment": "negative"
+        },
+        {
+          "id": "github-https-github-com-github-awesome-copilot-issues-7123-lilmgenius",
+          "source": "github",
+          "sourceLabel": "GitHub",
+          "author": "LilMGenius",
+          "date": "2026-12-13",
+          "text": "[External Plugin]: paperthin <!-- external-plugin-submission --> ### Plugin name paperthin ### Short description The skillbook for recursive self-improvement (RSI). NVIDIA's latest proof, unpacked with timeless engineering. Distilled from the OpenAI harness engineering hackathon winner's zero-touch method. ### GitHub repository LilMGenius/paperthin ### Plugin path inside the repository _No response_ ### Ref to review v1.9.1 ### Commit SHA to review 84b7c3f33f762b1ef9bc70a160c806296e6fdeec ### Version 1.9.1 ### License identifier MIT ### Author name Bran Lee ### Author URL https://github.com/Li",
+          "url": "https://github.com/github/awesome-copilot/issues/7123",
+          "score": 1,
+          "sentiment": "positive"
         }
       ]
     },
@@ -775,7 +775,7 @@
           "date": "2026-05-25",
           "text": "skill-creator: optimization loop spawns N parallel Claude subprocesses with no memory cap and no orphan-cleanup on crash ## Summary `scripts/run_loop.py` spawns `--num-workers` parallel Claude CLI subprocesses (default 10) per iteration to evaluate test queries. Each subprocess is an independent Claude Code session — full system prompt, hooks, skill catalog, model context. The loop has: - no aggregate-memory gate against available system RAM - no orphan-cleanup if the parent crashes or the operator Ctrl-Cs - no per-worker memory documentation in `argparse --help` Each Python worker spawns a Cl",
           "url": "https://github.com/anthropics/skills/issues/1200",
-          "score": 1,
+          "score": 2,
           "sentiment": "negative"
         },
         {
