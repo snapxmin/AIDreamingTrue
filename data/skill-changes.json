@@ -1,54 +1,5 @@
 {
-  "generatedAt": "2026-12-14T14:39:45Z",
+  "generatedAt": "2026-12-14T15:03:34Z",
   "isBaselineRun": false,
-  "changes": [
-    {
-      "type": "added",
-      "key": "awesome-copilot/d2-erd-to-entities",
-      "ecosystem": "awesome-copilot",
-      "slug": "d2-erd-to-entities",
-      "displayName": "D2 Erd To Entities",
-      "summary": "生态新增 Skill：D2 Erd To Entities",
-      "detectedAt": "2026-12-14T14:41:12Z"
-    },
-    {
-      "type": "updated",
-      "key": "awesome-copilot/adobe-illustrator-integrations",
-      "ecosystem": "awesome-copilot",
-      "slug": "adobe-illustrator-integrations",
-      "displayName": "Adobe Illustrator Integrations",
-      "changedFields": [
-        "content"
-      ],
-      "summary": "Skill 内容已更新",
-      "sourceUrl": "https://github.com/github/awesome-copilot/tree/main/skills/adobe-illustrator-integrations",
-      "detectedAt": "2026-12-14T14:41:12Z"
-    },
-    {
-      "type": "updated",
-      "key": "awesome-copilot/agent-supply-chain",
-      "ecosystem": "awesome-copilot",
-      "slug": "agent-supply-chain",
-      "displayName": "Agent Supply Chain",
-      "changedFields": [
-        "content"
-      ],
-      "summary": "Skill 内容已更新",
-      "sourceUrl": "https://github.com/github/awesome-copilot/tree/main/skills/agent-supply-chain",
-      "detectedAt": "2026-12-14T14:41:12Z"
-    },
-    {
-      "type": "updated",
-      "key": "awesome-copilot/pytest-coverage",
-      "ecosystem": "awesome-copilot",
-      "slug": "pytest-coverage",
-      "displayName": "Pytest Coverage",
-      "changedFields": [
-        "content"
-      ],
-      "summary": "Skill 内容已更新",
-      "sourceUrl": "https://github.com/github/awesome-copilot/tree/main/skills/pytest-coverage",
-      "detectedAt": "2026-12-14T14:41:12Z"
-    }
-  ]
+  "changes": []
 }
