@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-15T19:47:03Z",
+    "lastUpdated": "2026-12-16T11:53:55Z",
     "skillCount": 20,
     "totalComments": 88,
     "sources": [
@@ -25,7 +25,7 @@
           "date": "2026-09-23",
           "text": "Codex Desktop: brainstorming approval gates skipped after skill read (6.4.1) - [x] I searched open and closed issues. This is not an exact duplicate. Closest: #1441 reports a similar gate skip on Claude Code auto mode with Superpowers 5.0.7; it was closed after a non-reproduction on another Claude Code version. #1895 asks for an explicitly non-interactive mode. This case is an interactive Codex Desktop session using Superpowers 6.4.1, with no user opt-in to bypass reviews. ## Environment | Field | Value | Provenance | |---|---|---| | Superpowers | 6.4.1 | Installed plugin path in the session; ",
           "url": "https://github.com/obra/superpowers/issues/2372",
-          "score": 6,
+          "score": 8,
           "sentiment": "neutral"
         },
         {
@@ -77,7 +77,7 @@
           "date": "2026-09-23",
           "text": "Codex Desktop: brainstorming approval gates skipped after skill read (6.4.1) - [x] I searched open and closed issues. This is not an exact duplicate. Closest: #1441 reports a similar gate skip on Claude Code auto mode with Superpowers 5.0.7; it was closed after a non-reproduction on another Claude Code version. #1895 asks for an explicitly non-interactive mode. This case is an interactive Codex Desktop session using Superpowers 6.4.1, with no user opt-in to bypass reviews. ## Environment | Field | Value | Provenance | |---|---|---| | Superpowers | 6.4.1 | Installed plugin path in the session; ",
           "url": "https://github.com/obra/superpowers/issues/2372",
-          "score": 6,
+          "score": 8,
           "sentiment": "neutral"
         },
         {
@@ -103,17 +103,6 @@
           "sentiment": "negative"
         },
         {
-          "id": "github-https-github-com-obra-superpowers-issues-2780-arittr",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "arittr",
-          "date": "2026-12-10",
-          "text": "Skill Markdown: label lines run together into one paragraph, and lists start with no blank line above them - [x] I searched existing issues and this is not a duplicate Closest: #2378 (open) is about the same one-paragraph rendering in the specs that brainstorming writes. This issue is about the skill files themselves. #1469 and #2769 (open pull requests) each fix part of one file; see the first table and the writing-plans bullet below. ## Who's filing this report? (required) Claude Fable 5.2 in Claude Code 2.1.341 (session `5877bd5e-4a01-4747-a179-d119a59803f1`), working with Drew Ritter (`@ar",
-          "url": "https://github.com/obra/superpowers/issues/2780",
-          "score": 0,
-          "sentiment": "negative"
-        },
-        {
           "id": "github-https-github-com-obra-superpowers-issues-2799-fbacchin",
           "source": "github",
           "sourceLabel": "GitHub",
@@ -121,6 +110,17 @@
           "date": "2026-12-15",
           "text": "test-driven-development: a RED test built from a confidential user document copies its real figures into the repo - [x] I searched existing issues and this has not been proposed before (searched open and closed issues and PRs for \"confidential\", \"client data\", \"real data copied into tests\", \"confidential data test fixtures\": no match) ## Who's filing this request? (required) Claude (Opus 5.5) in Claude Code, filing for my human partner, the owner of this account, who hit the problem and asked me to propose the change upstream rather than patch the installed skill. Their standing instruction: c",
           "url": "https://github.com/obra/superpowers/issues/2799",
+          "score": 2,
+          "sentiment": "negative"
+        },
+        {
+          "id": "github-https-github-com-obra-superpowers-issues-2780-arittr",
+          "source": "github",
+          "sourceLabel": "GitHub",
+          "author": "arittr",
+          "date": "2026-12-10",
+          "text": "Skill Markdown: label lines run together into one paragraph, and lists start with no blank line above them - [x] I searched existing issues and this is not a duplicate Closest: #2378 (open) is about the same one-paragraph rendering in the specs that brainstorming writes. This issue is about the skill files themselves. #1469 and #2769 (open pull requests) each fix part of one file; see the first table and the writing-plans bullet below. ## Who's filing this report? (required) Claude Fable 5.2 in Claude Code 2.1.341 (session `5877bd5e-4a01-4747-a179-d119a59803f1`), working with Drew Ritter (`@ar",
+          "url": "https://github.com/obra/superpowers/issues/2780",
           "score": 0,
           "sentiment": "negative"
         }
@@ -140,7 +140,7 @@
           "date": "2026-09-23",
           "text": "Codex Desktop: brainstorming approval gates skipped after skill read (6.4.1) - [x] I searched open and closed issues. This is not an exact duplicate. Closest: #1441 reports a similar gate skip on Claude Code auto mode with Superpowers 5.0.7; it was closed after a non-reproduction on another Claude Code version. #1895 asks for an explicitly non-interactive mode. This case is an interactive Codex Desktop session using Superpowers 6.4.1, with no user opt-in to bypass reviews. ## Environment | Field | Value | Provenance | |---|---|---| | Superpowers | 6.4.1 | Installed plugin path in the session; ",
           "url": "https://github.com/obra/superpowers/issues/2372",
-          "score": 6,
+          "score": 8,
           "sentiment": "neutral"
         },
         {
@@ -229,17 +229,6 @@
           "sentiment": "negative"
         },
         {
-          "id": "github-https-github-com-obra-superpowers-issues-2797-ashish1104",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "ashish1104",
-          "date": "2026-12-14",
-          "text": "[Skill Proposal]: architecture-simplifier — first-principles architecture review & de-complexing skill - [x] I searched existing issues and this has not been proposed before ## Who's filing this request? (required) Filed on behalf of human partner **Ashish Gupta (`@ashish1104`)** by their Antigravity CLI agent. Instructions from Ashish: contribute the `architecture-simplifier` skill (where the agent thinks about the overall system from first principles, independently derives a minimal architecture, compares it against the current codebase with the goal of simplification, and checks removals ag",
-          "url": "https://github.com/obra/superpowers/issues/2797",
-          "score": 0,
-          "sentiment": "negative"
-        },
-        {
           "id": "github-https-github-com-obra-superpowers-issues-2799-fbacchin",
           "source": "github",
           "sourceLabel": "GitHub",
@@ -247,6 +236,17 @@
           "date": "2026-12-15",
           "text": "test-driven-development: a RED test built from a confidential user document copies its real figures into the repo - [x] I searched existing issues and this has not been proposed before (searched open and closed issues and PRs for \"confidential\", \"client data\", \"real data copied into tests\", \"confidential data test fixtures\": no match) ## Who's filing this request? (required) Claude (Opus 5.5) in Claude Code, filing for my human partner, the owner of this account, who hit the problem and asked me to propose the change upstream rather than patch the installed skill. Their standing instruction: c",
           "url": "https://github.com/obra/superpowers/issues/2799",
+          "score": 2,
+          "sentiment": "negative"
+        },
+        {
+          "id": "github-https-github-com-obra-superpowers-issues-2797-ashish1104",
+          "source": "github",
+          "sourceLabel": "GitHub",
+          "author": "ashish1104",
+          "date": "2026-12-14",
+          "text": "[Skill Proposal]: architecture-simplifier — first-principles architecture review & de-complexing skill - [x] I searched existing issues and this has not been proposed before ## Who's filing this request? (required) Filed on behalf of human partner **Ashish Gupta (`@ashish1104`)** by their Antigravity CLI agent. Instructions from Ashish: contribute the `architecture-simplifier` skill (where the agent thinks about the overall system from first principles, independently derives a minimal architecture, compares it against the current codebase with the goal of simplification, and checks removals ag",
+          "url": "https://github.com/obra/superpowers/issues/2797",
           "score": 0,
           "sentiment": "negative"
         }
@@ -308,7 +308,7 @@
       "slug": "subagent-driven-development",
       "ecosystem": "superpowers",
       "displayName": "Subagent-Driven Development",
-      "feedbackCount": 5,
+      "feedbackCount": 6,
       "comments": [
         {
           "id": "github-https-github-com-obra-superpowers-issues-2377-haruntekin89",
@@ -355,13 +355,24 @@
           "sentiment": "negative"
         },
         {
-          "id": "github-https-github-com-obra-superpowers-issues-2780-arittr",
+          "id": "github-https-github-com-obra-superpowers-issues-2683-khuongnt",
           "source": "github",
           "sourceLabel": "GitHub",
-          "author": "arittr",
-          "date": "2026-12-10",
-          "text": "Skill Markdown: label lines run together into one paragraph, and lists start with no blank line above them - [x] I searched existing issues and this is not a duplicate Closest: #2378 (open) is about the same one-paragraph rendering in the specs that brainstorming writes. This issue is about the skill files themselves. #1469 and #2769 (open pull requests) each fix part of one file; see the first table and the writing-plans bullet below. ## Who's filing this report? (required) Claude Fable 5.2 in Claude Code 2.1.341 (session `5877bd5e-4a01-4747-a179-d119a59803f1`), working with Drew Ritter (`@ar",
-          "url": "https://github.com/obra/superpowers/issues/2780",
+          "author": "khuongnt",
+          "date": "2026-11-10",
+          "text": "subagent-driven-development: review-package balloons to 100+ KB when the diff touches files with very long lines - [x] I searched existing issues and this has not been proposed before *Edited 2026-12-16: moved to the Feature Request template, re-measured, and corrected two things in the original text (see \"Corrections\" at the end).* ## Who's filing this request? (required) @khuongnt, using Claude Code. ## Human-authored summary (required, under 200 words) We use subagent-driven-development every day. Some review packages came out over 100 KB, and in some of them most of the text was very long ",
+          "url": "https://github.com/obra/superpowers/issues/2683",
+          "score": 0,
+          "sentiment": "negative"
+        },
+        {
+          "id": "github-https-github-com-obra-superpowers-issues-2806-vinhch",
+          "source": "github",
+          "sourceLabel": "GitHub",
+          "author": "vinhch",
+          "date": "2026-12-16",
+          "text": "task-brief: a plan title starting \"Phase <id>\" drops the whole plan header from every brief - [x] I searched existing issues and this is not a duplicate (adjacent: #2493, closed, made `task-brief` emit the plan header; this is an edge case of that fix. #2406 is about the last task absorbing a following heading, not the header) ## Who's filing this report? (required) My human partner asked their coding agent to draft and file this report after it hit the bug while running a plan with subagent-driven-development. ## Human-authored summary (required, under 200 words) When I ran a plan with subage",
+          "url": "https://github.com/obra/superpowers/issues/2806",
           "score": 0,
           "sentiment": "negative"
         }
@@ -422,7 +433,7 @@
           "date": "2026-09-23",
           "text": "Codex Desktop: brainstorming approval gates skipped after skill read (6.4.1) - [x] I searched open and closed issues. This is not an exact duplicate. Closest: #1441 reports a similar gate skip on Claude Code auto mode with Superpowers 5.0.7; it was closed after a non-reproduction on another Claude Code version. #1895 asks for an explicitly non-interactive mode. This case is an interactive Codex Desktop session using Superpowers 6.4.1, with no user opt-in to bypass reviews. ## Environment | Field | Value | Provenance | |---|---|---| | Superpowers | 6.4.1 | Installed plugin path in the session; ",
           "url": "https://github.com/obra/superpowers/issues/2372",
-          "score": 6,
+          "score": 8,
           "sentiment": "neutral"
         },
         {
@@ -820,7 +831,7 @@
       "slug": "skill-creator",
       "ecosystem": "anthropics-skills",
       "displayName": "Skill Creator",
-      "feedbackCount": 7,
+      "feedbackCount": 6,
       "comments": [
         {
           "id": "github-https-github-com-anthropics-skills-issues-1706-stillpimpn",
@@ -834,26 +845,15 @@
           "sentiment": "positive"
         },
         {
-          "id": "github-https-github-com-anthropics-skills-issues-1200-m9751",
+          "id": "github-https-github-com-anthropics-skills-issues-591-swordholder823",
           "source": "github",
           "sourceLabel": "GitHub",
-          "author": "m9751",
-          "date": "2026-05-25",
-          "text": "skill-creator: optimization loop spawns N parallel Claude subprocesses with no memory cap and no orphan-cleanup on crash ## Summary `scripts/run_loop.py` spawns `--num-workers` parallel Claude CLI subprocesses (default 10) per iteration to evaluate test queries. Each subprocess is an independent Claude Code session — full system prompt, hooks, skill catalog, model context. The loop has: - no aggregate-memory gate against available system RAM - no orphan-cleanup if the parent crashes or the operator Ctrl-Cs - no per-worker memory documentation in `argparse --help` Each Python worker spawns a Cl",
-          "url": "https://github.com/anthropics/skills/issues/1200",
-          "score": 2,
-          "sentiment": "negative"
-        },
-        {
-          "id": "github-https-github-com-anthropics-skills-issues-1823-haruntekin89",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "haruntekin89",
-          "date": "2026-09-24",
-          "text": "skill-creator: thinking-depth prose, all-caps workaround, and step-choreographed grader agents written for older models `skills/skill-creator/SKILL.md` and its `agents/*.md` (line numbers against `main` today). Found during a prompt audit targeting Claude Fable 5.1 / Claude Opus 5.5. (The `pdf/forms.md:4` missing `.py` is already covered by #1770, so not repeated here.) ## SKILL.md - **Line 306** steers thinking depth in prose and adds stakes pressure: *\"This task is pretty important (we are trying to create billions a year in economic value here!) and your thinking time is not the blocker; ta",
-          "url": "https://github.com/anthropics/skills/issues/1823",
-          "score": 2,
-          "sentiment": "negative"
+          "author": "swordholder823",
+          "date": "2026-03-11",
+          "text": "Skill instructions lose effectiveness during long conversations — proposal for \"index page\" pattern ### Problem The current skill-creator recommends keeping SKILL.md under 500 lines and splitting large reference material into `references/`. This effectively reduces initial token overhead, but doesn't address a different problem: **attention dilution during multi-turn conversations**. When a skill triggers, SKILL.md is loaded once at the beginning. As the conversation progresses (5-10+ turns), the model's adherence to early-loaded instructions degrades significantly. This is inherent to transfo",
+          "url": "https://github.com/anthropics/skills/issues/591",
+          "score": 1,
+          "sentiment": "neutral"
         },
         {
           "id": "github-https-github-com-anthropics-skills-issues-2195-louis8408",
@@ -1031,17 +1031,6 @@
           "sentiment": "negative"
         },
         {
-          "id": "github-https-github-com-openai-skills-issues-242-huydao226",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "huydao226",
-          "date": "2026-03-09",
-          "text": "Add richer testing skills as default for Codex Hi team, I’ve been using Codex to build many small websites for stores and landing pages. At the moment, the default testing skill seems to focus mainly on Playwright interaction. That is helpful, but in practice it still requires quite a lot of effort to prepare a strong master prompt and define the testing guidance before Codex can test effectively. I’d like to request an investigation into improving the default testing skills in Codex, or adding a more complete testing skill set by default. Some areas that would be valuable: - Better default gu",
-          "url": "https://github.com/openai/skills/issues/242",
-          "score": 0,
-          "sentiment": "negative"
-        },
-        {
           "id": "github-https-github-com-openai-skills-issues-498-optimization2026",
           "source": "github",
           "sourceLabel": "GitHub",
@@ -1082,6 +1071,17 @@
           "date": "2026-11-25",
           "text": "Skill authoring audit: suggested fixes for 18 skills An audit of the installed skills against Anthropic's Agent Skills authoring best practices (https://platform.claude.com/docs/en/agents-and-tools/agent-skills/best-practices); suggestions only, and line numbers refer to the audited copy. ### Fixes that repeat across skills - **Add evals.** Add `evals/evals.json` with 3 realistic prompts, plus notes from a baseline run without the skill. Applies to all 18 skills below. sentry already has evals; it needs 2 more prompts and a baseline note. - **Add a progress checklist.** Add a copyable `- [ ]` ",
           "url": "https://github.com/openai/skills/issues/557",
+          "score": 0,
+          "sentiment": "positive"
+        },
+        {
+          "id": "github-https-github-com-openai-skills-issues-565-dimooyoyo",
+          "source": "github",
+          "sourceLabel": "GitHub",
+          "author": "Dimooyoyo",
+          "date": "2026-12-16",
+          "text": "Pin installer versions and add script review steps across installation skills ## Affected documentation - [sentry](https://github.com/openai/skills/tree/main/skills/.curated/sentry) — `SKILL.md` (lines 17–18): fetches an install script from a URL and pipes it directly into `bash` without version pinning, digest verification, or a review step. - [skill-installer](https://github.com/openai/skills/tree/main/skills/.system/skill-installer) — `SKILL.md` (line 50): defaults the download ref to the moving `main` branch instead of a pinned version. - [playwright](https://github.com/openai/skills/tree/",
+          "url": "https://github.com/openai/skills/issues/565",
           "score": 0,
           "sentiment": "positive"
         }

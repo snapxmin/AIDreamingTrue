@@ -1,19 +1,15 @@
 {
-  "generatedAt": "2026-12-15T19:43:37Z",
+  "generatedAt": "2026-12-16T11:50:57Z",
   "isBaselineRun": false,
   "changes": [
     {
-      "type": "updated",
-      "key": "awesome-copilot/pester-migration",
+      "type": "added",
+      "key": "awesome-copilot/chromium-tab-visibility",
       "ecosystem": "awesome-copilot",
-      "slug": "pester-migration",
-      "displayName": "Pester Migration",
-      "changedFields": [
-        "content"
-      ],
-      "summary": "Skill 内容已更新",
-      "sourceUrl": "https://github.com/github/awesome-copilot/tree/main/skills/pester-migration",
-      "detectedAt": "2026-12-15T19:45:18Z"
+      "slug": "chromium-tab-visibility",
+      "displayName": "Chromium Tab Visibility",
+      "summary": "生态新增 Skill：Chromium Tab Visibility",
+      "detectedAt": "2026-12-16T11:52:20Z"
     }
   ]
 }

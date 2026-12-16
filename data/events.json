@@ -60,6 +60,36 @@
     "sourceUrl": "https://blog.github.com/changelog/2026-12-15-new-ways-to-build-and-test-with-copilot-in-the-cloud/"
   },
   {
+    "id": "auto-gh-github-copilot-models-deprecated-on-dece",
+    "title": "GitHub Copilot models deprecated on December 14, 2026",
+    "date": "2026-12-15",
+    "category": "产品",
+    "topic": "Agent",
+    "company": "GitHub",
+    "heat": 70,
+    "growth": 6,
+    "sourceTier": "A",
+    "summary": "GitHub 官方 Changelog 更新：GitHub Copilot models deprecated on December 14, 2026",
+    "whyImportant": "GitHub Copilot 生态动态，影响企业开发者工作流。",
+    "impact": "关注 Agent 模式、CLI 和企业策略相关变更。",
+    "sourceUrl": "https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/"
+  },
+  {
+    "id": "auto-gh-kimi-k3-1-pro-is-now-available-in-github",
+    "title": "Kimi K3.1 Pro is now available in GitHub Copilot",
+    "date": "2026-12-15",
+    "category": "产品",
+    "topic": "Agent",
+    "company": "GitHub",
+    "heat": 70,
+    "growth": 6,
+    "sourceTier": "A",
+    "summary": "GitHub 官方 Changelog 更新：Kimi K3.1 Pro is now available in GitHub Copilot",
+    "whyImportant": "GitHub Copilot 生态动态，影响企业开发者工作流。",
+    "impact": "关注 Agent 模式、CLI 和企业策略相关变更。",
+    "sourceUrl": "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/"
+  },
+  {
     "id": "auto-claude-v2-1-347",
     "title": "Claude Code v2.1.347 发布",
     "date": "2026-12-14",
