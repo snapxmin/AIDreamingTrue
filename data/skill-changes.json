@@ -1,15 +1,5 @@
 {
-  "generatedAt": "2026-12-16T11:50:57Z",
+  "generatedAt": "2026-12-17T06:19:12Z",
   "isBaselineRun": false,
-  "changes": [
-    {
-      "type": "added",
-      "key": "awesome-copilot/chromium-tab-visibility",
-      "ecosystem": "awesome-copilot",
-      "slug": "chromium-tab-visibility",
-      "displayName": "Chromium Tab Visibility",
-      "summary": "生态新增 Skill：Chromium Tab Visibility",
-      "detectedAt": "2026-12-16T11:52:20Z"
-    }
-  ]
+  "changes": []
 }

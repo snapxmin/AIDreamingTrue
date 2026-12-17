@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-16T11:53:55Z",
+    "lastUpdated": "2026-12-17T06:21:38Z",
     "skillCount": 20,
-    "totalComments": 88,
+    "totalComments": 86,
     "sources": [
       "hacker-news",
       "github",
@@ -15,7 +15,7 @@
       "slug": "brainstorming",
       "ecosystem": "superpowers",
       "displayName": "Brainstorming",
-      "feedbackCount": 4,
+      "feedbackCount": 3,
       "comments": [
         {
           "id": "github-https-github-com-obra-superpowers-issues-2372-aimansour",
@@ -36,29 +36,18 @@
           "date": "2026-09-24",
           "text": "Pressure-language bootstrap and narration suppressors degrade behavior on current Claude models Found during a prompt audit of my global Claude Code setup (target models: Claude Fable 5.1 as main model, Claude Opus 5.5 for subagents). Line numbers are against `main` today. Happy to turn any of this into a PR. ## 1. The session-start bootstrap is a pressure booster, injected into every context `hooks/session-start:27` wraps the whole `using-superpowers` skill in `<EXTREMELY_IMPORTANT>` and injects it on `startup|clear|compact`. The skill body (`skills/using-superpowers/SKILL.md:10-16`) says: > ",
           "url": "https://github.com/obra/superpowers/issues/2377",
-          "score": 6,
+          "score": 7,
           "sentiment": "negative"
         },
         {
-          "id": "github-https-github-com-obra-superpowers-issues-2725-robbiesierra",
+          "id": "github-https-github-com-obra-superpowers-issues-2797-ashish1104",
           "source": "github",
           "sourceLabel": "GitHub",
-          "author": "robbiesierra",
-          "date": "2026-11-21",
-          "text": "superpowers: visual companion drops brainstorm.choice() events and loses its screen directory after a restart ## Who's filing this report? (Filer: say who you are and that this came from reading the source, not from a session.) ## Human-authored summary (Filer: write this section yourself, in your own words, before filing.) ## What happened? Two paths in the brainstorming visual companion lose the link between what the agent does and what the server sees. **1. `brainstorm.choice()` events are dropped.** `helper.js` exposes `window.brainstorm.choice(value, metadata)`, which sends `{ type: 'choi",
-          "url": "https://github.com/obra/superpowers/issues/2725",
-          "score": 2,
-          "sentiment": "positive"
-        },
-        {
-          "id": "github-https-github-com-obra-superpowers-issues-2750-hephyrian",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "Hephyrian",
-          "date": "2026-11-25",
-          "text": "using-superpowers: session-start auto-triggering does not fire and no superpowers skill is invoked (Antigravity) - [x] I searched existing issues and this is not a duplicate (searched: `\"antigravity\"`, `\"SessionStart\"`, `\"bootstrap\"`, `\"hooks.json\"`, `\"auto-trigger\"`; closest: #2247 `\"Antigravity (agy): plugin hooks.json fails to parse — the using-superpowers bootstrap never loads\"` [closed on v7.0.0, inviting a new issue with agy version and transcript if `using-superpowers` still does not load], #2638 `\"writing-plans / using-superpowers: multi-step cleanup executed directly after diagnostic ",
-          "url": "https://github.com/obra/superpowers/issues/2750",
-          "score": 2,
+          "author": "ashish1104",
+          "date": "2026-12-14",
+          "text": "[Skill Proposal]: architecture-simplifier — first-principles architecture review & de-complexing skill - [x] I searched existing issues and this has not been proposed before ## Who's filing this request? (required) Filed on behalf of human partner **Ashish Gupta (`@ashish1104`)** by their Antigravity CLI agent. Instructions from Ashish: contribute the `architecture-simplifier` skill (where the agent thinks about the overall system from first principles, independently derives a minimal architecture, compares it against the current codebase with the goal of simplification, and checks removals ag",
+          "url": "https://github.com/obra/superpowers/issues/2797",
+          "score": 1,
           "sentiment": "negative"
         }
       ]
@@ -88,7 +77,7 @@
           "date": "2026-09-24",
           "text": "Pressure-language bootstrap and narration suppressors degrade behavior on current Claude models Found during a prompt audit of my global Claude Code setup (target models: Claude Fable 5.1 as main model, Claude Opus 5.5 for subagents). Line numbers are against `main` today. Happy to turn any of this into a PR. ## 1. The session-start bootstrap is a pressure booster, injected into every context `hooks/session-start:27` wraps the whole `using-superpowers` skill in `<EXTREMELY_IMPORTANT>` and injects it on `startup|clear|compact`. The skill body (`skills/using-superpowers/SKILL.md:10-16`) says: > ",
           "url": "https://github.com/obra/superpowers/issues/2377",
-          "score": 6,
+          "score": 7,
           "sentiment": "negative"
         },
         {
@@ -130,7 +119,7 @@
       "slug": "writing-plans",
       "ecosystem": "superpowers",
       "displayName": "Writing Plans",
-      "feedbackCount": 5,
+      "feedbackCount": 4,
       "comments": [
         {
           "id": "github-https-github-com-obra-superpowers-issues-2372-aimansour",
@@ -166,17 +155,6 @@
           "sentiment": "negative"
         },
         {
-          "id": "github-https-github-com-obra-superpowers-issues-2780-arittr",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "arittr",
-          "date": "2026-12-10",
-          "text": "Skill Markdown: label lines run together into one paragraph, and lists start with no blank line above them - [x] I searched existing issues and this is not a duplicate Closest: #2378 (open) is about the same one-paragraph rendering in the specs that brainstorming writes. This issue is about the skill files themselves. #1469 and #2769 (open pull requests) each fix part of one file; see the first table and the writing-plans bullet below. ## Who's filing this report? (required) Claude Fable 5.2 in Claude Code 2.1.341 (session `5877bd5e-4a01-4747-a179-d119a59803f1`), working with Drew Ritter (`@ar",
-          "url": "https://github.com/obra/superpowers/issues/2780",
-          "score": 0,
-          "sentiment": "negative"
-        },
-        {
           "id": "github-https-github-com-obra-superpowers-issues-2797-ashish1104",
           "source": "github",
           "sourceLabel": "GitHub",
@@ -184,7 +162,7 @@
           "date": "2026-12-14",
           "text": "[Skill Proposal]: architecture-simplifier — first-principles architecture review & de-complexing skill - [x] I searched existing issues and this has not been proposed before ## Who's filing this request? (required) Filed on behalf of human partner **Ashish Gupta (`@ashish1104`)** by their Antigravity CLI agent. Instructions from Ashish: contribute the `architecture-simplifier` skill (where the agent thinks about the overall system from first principles, independently derives a minimal architecture, compares it against the current codebase with the goal of simplification, and checks removals ag",
           "url": "https://github.com/obra/superpowers/issues/2797",
-          "score": 0,
+          "score": 1,
           "sentiment": "negative"
         }
       ]
@@ -203,7 +181,7 @@
           "date": "2026-09-24",
           "text": "Pressure-language bootstrap and narration suppressors degrade behavior on current Claude models Found during a prompt audit of my global Claude Code setup (target models: Claude Fable 5.1 as main model, Claude Opus 5.5 for subagents). Line numbers are against `main` today. Happy to turn any of this into a PR. ## 1. The session-start bootstrap is a pressure booster, injected into every context `hooks/session-start:27` wraps the whole `using-superpowers` skill in `<EXTREMELY_IMPORTANT>` and injects it on `startup|clear|compact`. The skill body (`skills/using-superpowers/SKILL.md:10-16`) says: > ",
           "url": "https://github.com/obra/superpowers/issues/2377",
-          "score": 6,
+          "score": 7,
           "sentiment": "negative"
         },
         {
@@ -214,7 +192,7 @@
           "date": "2026-11-14",
           "text": "using-superpowers: pressure wording over-triggers skills on current Claude models The `using-superpowers` skill (7.0.2, `skills/using-superpowers/SKILL.md`) relies on high-pressure wording to make the model reach for skills: - `<EXTREMELY-IMPORTANT>` blocks - \"If you think there is even a 1% chance a skill might apply … you ABSOLUTELY MUST invoke the skill.\" - \"IF A SKILL APPLIES TO YOUR TASK, YOU DO NOT HAVE A CHOICE.\" - a 12-row \"Red Flags\" table that treats any judgment about skipping a skill as rationalizing The same wording appears in `writing-skills` (\"you MUST STOP\", \"MANDATORY for EACH",
           "url": "https://github.com/obra/superpowers/issues/2699",
-          "score": 3,
+          "score": 4,
           "sentiment": "negative"
         },
         {
@@ -247,7 +225,7 @@
           "date": "2026-12-14",
           "text": "[Skill Proposal]: architecture-simplifier — first-principles architecture review & de-complexing skill - [x] I searched existing issues and this has not been proposed before ## Who's filing this request? (required) Filed on behalf of human partner **Ashish Gupta (`@ashish1104`)** by their Antigravity CLI agent. Instructions from Ashish: contribute the `architecture-simplifier` skill (where the agent thinks about the overall system from first principles, independently derives a minimal architecture, compares it against the current codebase with the goal of simplification, and checks removals ag",
           "url": "https://github.com/obra/superpowers/issues/2797",
-          "score": 0,
+          "score": 1,
           "sentiment": "negative"
         }
       ]
@@ -266,7 +244,7 @@
           "date": "2026-09-24",
           "text": "Pressure-language bootstrap and narration suppressors degrade behavior on current Claude models Found during a prompt audit of my global Claude Code setup (target models: Claude Fable 5.1 as main model, Claude Opus 5.5 for subagents). Line numbers are against `main` today. Happy to turn any of this into a PR. ## 1. The session-start bootstrap is a pressure booster, injected into every context `hooks/session-start:27` wraps the whole `using-superpowers` skill in `<EXTREMELY_IMPORTANT>` and injects it on `startup|clear|compact`. The skill body (`skills/using-superpowers/SKILL.md:10-16`) says: > ",
           "url": "https://github.com/obra/superpowers/issues/2377",
-          "score": 6,
+          "score": 7,
           "sentiment": "negative"
         },
         {
@@ -318,7 +296,7 @@
           "date": "2026-09-24",
           "text": "Pressure-language bootstrap and narration suppressors degrade behavior on current Claude models Found during a prompt audit of my global Claude Code setup (target models: Claude Fable 5.1 as main model, Claude Opus 5.5 for subagents). Line numbers are against `main` today. Happy to turn any of this into a PR. ## 1. The session-start bootstrap is a pressure booster, injected into every context `hooks/session-start:27` wraps the whole `using-superpowers` skill in `<EXTREMELY_IMPORTANT>` and injects it on `startup|clear|compact`. The skill body (`skills/using-superpowers/SKILL.md:10-16`) says: > ",
           "url": "https://github.com/obra/superpowers/issues/2377",
-          "score": 6,
+          "score": 7,
           "sentiment": "negative"
         },
         {
@@ -396,17 +374,6 @@
           "sentiment": "negative"
         },
         {
-          "id": "github-https-github-com-obra-superpowers-issues-2780-arittr",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "arittr",
-          "date": "2026-12-10",
-          "text": "Skill Markdown: label lines run together into one paragraph, and lists start with no blank line above them - [x] I searched existing issues and this is not a duplicate Closest: #2378 (open) is about the same one-paragraph rendering in the specs that brainstorming writes. This issue is about the skill files themselves. #1469 and #2769 (open pull requests) each fix part of one file; see the first table and the writing-plans bullet below. ## Who's filing this report? (required) Claude Fable 5.2 in Claude Code 2.1.341 (session `5877bd5e-4a01-4747-a179-d119a59803f1`), working with Drew Ritter (`@ar",
-          "url": "https://github.com/obra/superpowers/issues/2780",
-          "score": 0,
-          "sentiment": "negative"
-        },
-        {
           "id": "github-https-github-com-obra-superpowers-issues-2797-ashish1104",
           "source": "github",
           "sourceLabel": "GitHub",
@@ -414,6 +381,17 @@
           "date": "2026-12-14",
           "text": "[Skill Proposal]: architecture-simplifier — first-principles architecture review & de-complexing skill - [x] I searched existing issues and this has not been proposed before ## Who's filing this request? (required) Filed on behalf of human partner **Ashish Gupta (`@ashish1104`)** by their Antigravity CLI agent. Instructions from Ashish: contribute the `architecture-simplifier` skill (where the agent thinks about the overall system from first principles, independently derives a minimal architecture, compares it against the current codebase with the goal of simplification, and checks removals ag",
           "url": "https://github.com/obra/superpowers/issues/2797",
+          "score": 1,
+          "sentiment": "negative"
+        },
+        {
+          "id": "github-https-github-com-obra-superpowers-issues-2780-arittr",
+          "source": "github",
+          "sourceLabel": "GitHub",
+          "author": "arittr",
+          "date": "2026-12-10",
+          "text": "Skill Markdown: label lines run together into one paragraph, and lists start with no blank line above them - [x] I searched existing issues and this is not a duplicate Closest: #2378 (open) is about the same one-paragraph rendering in the specs that brainstorming writes. This issue is about the skill files themselves. #1469 and #2769 (open pull requests) each fix part of one file; see the first table and the writing-plans bullet below. ## Who's filing this report? (required) Claude Fable 5.2 in Claude Code 2.1.341 (session `5877bd5e-4a01-4747-a179-d119a59803f1`), working with Drew Ritter (`@ar",
+          "url": "https://github.com/obra/superpowers/issues/2780",
           "score": 0,
           "sentiment": "negative"
         }
@@ -444,7 +422,7 @@
           "date": "2026-09-24",
           "text": "Pressure-language bootstrap and narration suppressors degrade behavior on current Claude models Found during a prompt audit of my global Claude Code setup (target models: Claude Fable 5.1 as main model, Claude Opus 5.5 for subagents). Line numbers are against `main` today. Happy to turn any of this into a PR. ## 1. The session-start bootstrap is a pressure booster, injected into every context `hooks/session-start:27` wraps the whole `using-superpowers` skill in `<EXTREMELY_IMPORTANT>` and injects it on `startup|clear|compact`. The skill body (`skills/using-superpowers/SKILL.md:10-16`) says: > ",
           "url": "https://github.com/obra/superpowers/issues/2377",
-          "score": 6,
+          "score": 7,
           "sentiment": "negative"
         },
         {
@@ -455,19 +433,19 @@
           "date": "2026-11-14",
           "text": "using-superpowers: pressure wording over-triggers skills on current Claude models The `using-superpowers` skill (7.0.2, `skills/using-superpowers/SKILL.md`) relies on high-pressure wording to make the model reach for skills: - `<EXTREMELY-IMPORTANT>` blocks - \"If you think there is even a 1% chance a skill might apply … you ABSOLUTELY MUST invoke the skill.\" - \"IF A SKILL APPLIES TO YOUR TASK, YOU DO NOT HAVE A CHOICE.\" - a 12-row \"Red Flags\" table that treats any judgment about skipping a skill as rationalizing The same wording appears in `writing-skills` (\"you MUST STOP\", \"MANDATORY for EACH",
           "url": "https://github.com/obra/superpowers/issues/2699",
-          "score": 3,
+          "score": 4,
           "sentiment": "negative"
         },
         {
-          "id": "github-https-github-com-obra-superpowers-issues-2750-hephyrian",
+          "id": "github-https-github-com-obra-superpowers-issues-2809-skytyphon",
           "source": "github",
           "sourceLabel": "GitHub",
-          "author": "Hephyrian",
-          "date": "2026-11-25",
-          "text": "using-superpowers: session-start auto-triggering does not fire and no superpowers skill is invoked (Antigravity) - [x] I searched existing issues and this is not a duplicate (searched: `\"antigravity\"`, `\"SessionStart\"`, `\"bootstrap\"`, `\"hooks.json\"`, `\"auto-trigger\"`; closest: #2247 `\"Antigravity (agy): plugin hooks.json fails to parse — the using-superpowers bootstrap never loads\"` [closed on v7.0.0, inviting a new issue with agy version and transcript if `using-superpowers` still does not load], #2638 `\"writing-plans / using-superpowers: multi-step cleanup executed directly after diagnostic ",
-          "url": "https://github.com/obra/superpowers/issues/2750",
-          "score": 2,
-          "sentiment": "negative"
+          "author": "SkyTyphon",
+          "date": "2026-12-16",
+          "text": "SessionStart hook ignores skillOverrides \"name-only\", always injects full using-superpowers SKILL.md content `hooks/session-start` reads `skills/using-superpowers/SKILL.md` directly and always injects its full content as `additionalContext` on every session start (startup/clear/compact), regardless of the user's `settings.json`. Setting: ```json \"skillOverrides\": { \"superpowers:using-superpowers\": \"name-only\" } ``` correctly makes `using-superpowers` show as name + description only in the normal skill listing, but has no effect on this hook: the hook doesn't read `settings.json` at all, so the",
+          "url": "https://github.com/obra/superpowers/issues/2809",
+          "score": 0,
+          "sentiment": "positive"
         }
       ]
     },
