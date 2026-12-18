@@ -1,5 +1,15 @@
 {
-  "generatedAt": "2026-12-17T06:19:12Z",
+  "generatedAt": "2026-12-18T05:42:47Z",
   "isBaselineRun": false,
-  "changes": []
+  "changes": [
+    {
+      "type": "added",
+      "key": "awesome-copilot/receipts",
+      "ecosystem": "awesome-copilot",
+      "slug": "receipts",
+      "displayName": "Receipts",
+      "summary": "生态新增 Skill：Receipts",
+      "detectedAt": "2026-12-18T05:44:05Z"
+    }
+  ]
 }

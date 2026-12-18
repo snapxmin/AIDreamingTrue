@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-17T06:21:38Z",
+    "lastUpdated": "2026-12-18T05:45:48Z",
     "skillCount": 20,
-    "totalComments": 86,
+    "totalComments": 88,
     "sources": [
       "hacker-news",
       "github",
@@ -18,17 +18,6 @@
       "feedbackCount": 3,
       "comments": [
         {
-          "id": "github-https-github-com-obra-superpowers-issues-2372-aimansour",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "aimansour",
-          "date": "2026-09-23",
-          "text": "Codex Desktop: brainstorming approval gates skipped after skill read (6.4.1) - [x] I searched open and closed issues. This is not an exact duplicate. Closest: #1441 reports a similar gate skip on Claude Code auto mode with Superpowers 5.0.7; it was closed after a non-reproduction on another Claude Code version. #1895 asks for an explicitly non-interactive mode. This case is an interactive Codex Desktop session using Superpowers 6.4.1, with no user opt-in to bypass reviews. ## Environment | Field | Value | Provenance | |---|---|---| | Superpowers | 6.4.1 | Installed plugin path in the session; ",
-          "url": "https://github.com/obra/superpowers/issues/2372",
-          "score": 8,
-          "sentiment": "neutral"
-        },
-        {
           "id": "github-https-github-com-obra-superpowers-issues-2377-haruntekin89",
           "source": "github",
           "sourceLabel": "GitHub",
@@ -36,8 +25,19 @@
           "date": "2026-09-24",
           "text": "Pressure-language bootstrap and narration suppressors degrade behavior on current Claude models Found during a prompt audit of my global Claude Code setup (target models: Claude Fable 5.1 as main model, Claude Opus 5.5 for subagents). Line numbers are against `main` today. Happy to turn any of this into a PR. ## 1. The session-start bootstrap is a pressure booster, injected into every context `hooks/session-start:27` wraps the whole `using-superpowers` skill in `<EXTREMELY_IMPORTANT>` and injects it on `startup|clear|compact`. The skill body (`skills/using-superpowers/SKILL.md:10-16`) says: > ",
           "url": "https://github.com/obra/superpowers/issues/2377",
-          "score": 7,
+          "score": 8,
           "sentiment": "negative"
+        },
+        {
+          "id": "github-https-github-com-obra-superpowers-issues-2638-pedroreusch",
+          "source": "github",
+          "sourceLabel": "GitHub",
+          "author": "PedroReusCh",
+          "date": "2026-10-28",
+          "text": "writing-plans / using-superpowers: multi-step cleanup executed directly after diagnostic recommendation without invoking writing-plans or creating task artifact (Antigravity) - [x] I searched existing issues and this is not a duplicate (searched: `writing-plans brainstorming`, `skill not invoked`, `antigravity`; closest: #2386 `test-driven-development is not invoked for a plain \"add a function\" request, even with the using-superpowers injection present`) ## Who's filing this report? (required) Gemini 4 Argon (High) on Google Antigravity (`agy`), filing on behalf of my human partner, who asked:",
+          "url": "https://github.com/obra/superpowers/issues/2638",
+          "score": 3,
+          "sentiment": "neutral"
         },
         {
           "id": "github-https-github-com-obra-superpowers-issues-2797-ashish1104",
@@ -77,8 +77,19 @@
           "date": "2026-09-24",
           "text": "Pressure-language bootstrap and narration suppressors degrade behavior on current Claude models Found during a prompt audit of my global Claude Code setup (target models: Claude Fable 5.1 as main model, Claude Opus 5.5 for subagents). Line numbers are against `main` today. Happy to turn any of this into a PR. ## 1. The session-start bootstrap is a pressure booster, injected into every context `hooks/session-start:27` wraps the whole `using-superpowers` skill in `<EXTREMELY_IMPORTANT>` and injects it on `startup|clear|compact`. The skill body (`skills/using-superpowers/SKILL.md:10-16`) says: > ",
           "url": "https://github.com/obra/superpowers/issues/2377",
-          "score": 7,
+          "score": 8,
           "sentiment": "negative"
+        },
+        {
+          "id": "github-https-github-com-obra-superpowers-issues-2638-pedroreusch",
+          "source": "github",
+          "sourceLabel": "GitHub",
+          "author": "PedroReusCh",
+          "date": "2026-10-28",
+          "text": "writing-plans / using-superpowers: multi-step cleanup executed directly after diagnostic recommendation without invoking writing-plans or creating task artifact (Antigravity) - [x] I searched existing issues and this is not a duplicate (searched: `writing-plans brainstorming`, `skill not invoked`, `antigravity`; closest: #2386 `test-driven-development is not invoked for a plain \"add a function\" request, even with the using-superpowers injection present`) ## Who's filing this report? (required) Gemini 4 Argon (High) on Google Antigravity (`agy`), filing on behalf of my human partner, who asked:",
+          "url": "https://github.com/obra/superpowers/issues/2638",
+          "score": 3,
+          "sentiment": "neutral"
         },
         {
           "id": "github-https-github-com-obra-superpowers-issues-2750-hephyrian",
@@ -101,17 +112,6 @@
           "url": "https://github.com/obra/superpowers/issues/2799",
           "score": 2,
           "sentiment": "negative"
-        },
-        {
-          "id": "github-https-github-com-obra-superpowers-issues-2780-arittr",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "arittr",
-          "date": "2026-12-10",
-          "text": "Skill Markdown: label lines run together into one paragraph, and lists start with no blank line above them - [x] I searched existing issues and this is not a duplicate Closest: #2378 (open) is about the same one-paragraph rendering in the specs that brainstorming writes. This issue is about the skill files themselves. #1469 and #2769 (open pull requests) each fix part of one file; see the first table and the writing-plans bullet below. ## Who's filing this report? (required) Claude Fable 5.2 in Claude Code 2.1.341 (session `5877bd5e-4a01-4747-a179-d119a59803f1`), working with Drew Ritter (`@ar",
-          "url": "https://github.com/obra/superpowers/issues/2780",
-          "score": 0,
-          "sentiment": "negative"
         }
       ]
     },
@@ -119,7 +119,7 @@
       "slug": "writing-plans",
       "ecosystem": "superpowers",
       "displayName": "Writing Plans",
-      "feedbackCount": 4,
+      "feedbackCount": 5,
       "comments": [
         {
           "id": "github-https-github-com-obra-superpowers-issues-2372-aimansour",
@@ -130,6 +130,17 @@
           "text": "Codex Desktop: brainstorming approval gates skipped after skill read (6.4.1) - [x] I searched open and closed issues. This is not an exact duplicate. Closest: #1441 reports a similar gate skip on Claude Code auto mode with Superpowers 5.0.7; it was closed after a non-reproduction on another Claude Code version. #1895 asks for an explicitly non-interactive mode. This case is an interactive Codex Desktop session using Superpowers 6.4.1, with no user opt-in to bypass reviews. ## Environment | Field | Value | Provenance | |---|---|---| | Superpowers | 6.4.1 | Installed plugin path in the session; ",
           "url": "https://github.com/obra/superpowers/issues/2372",
           "score": 8,
+          "sentiment": "neutral"
+        },
+        {
+          "id": "github-https-github-com-obra-superpowers-issues-2638-pedroreusch",
+          "source": "github",
+          "sourceLabel": "GitHub",
+          "author": "PedroReusCh",
+          "date": "2026-10-28",
+          "text": "writing-plans / using-superpowers: multi-step cleanup executed directly after diagnostic recommendation without invoking writing-plans or creating task artifact (Antigravity) - [x] I searched existing issues and this is not a duplicate (searched: `writing-plans brainstorming`, `skill not invoked`, `antigravity`; closest: #2386 `test-driven-development is not invoked for a plain \"add a function\" request, even with the using-superpowers injection present`) ## Who's filing this report? (required) Gemini 4 Argon (High) on Google Antigravity (`agy`), filing on behalf of my human partner, who asked:",
+          "url": "https://github.com/obra/superpowers/issues/2638",
+          "score": 3,
           "sentiment": "neutral"
         },
         {
@@ -181,7 +192,7 @@
           "date": "2026-09-24",
           "text": "Pressure-language bootstrap and narration suppressors degrade behavior on current Claude models Found during a prompt audit of my global Claude Code setup (target models: Claude Fable 5.1 as main model, Claude Opus 5.5 for subagents). Line numbers are against `main` today. Happy to turn any of this into a PR. ## 1. The session-start bootstrap is a pressure booster, injected into every context `hooks/session-start:27` wraps the whole `using-superpowers` skill in `<EXTREMELY_IMPORTANT>` and injects it on `startup|clear|compact`. The skill body (`skills/using-superpowers/SKILL.md:10-16`) says: > ",
           "url": "https://github.com/obra/superpowers/issues/2377",
-          "score": 7,
+          "score": 8,
           "sentiment": "negative"
         },
         {
@@ -234,7 +245,7 @@
       "slug": "verification-before-completion",
       "ecosystem": "superpowers",
       "displayName": "Verification Before Completion",
-      "feedbackCount": 4,
+      "feedbackCount": 5,
       "comments": [
         {
           "id": "github-https-github-com-obra-superpowers-issues-2377-haruntekin89",
@@ -244,19 +255,30 @@
           "date": "2026-09-24",
           "text": "Pressure-language bootstrap and narration suppressors degrade behavior on current Claude models Found during a prompt audit of my global Claude Code setup (target models: Claude Fable 5.1 as main model, Claude Opus 5.5 for subagents). Line numbers are against `main` today. Happy to turn any of this into a PR. ## 1. The session-start bootstrap is a pressure booster, injected into every context `hooks/session-start:27` wraps the whole `using-superpowers` skill in `<EXTREMELY_IMPORTANT>` and injects it on `startup|clear|compact`. The skill body (`skills/using-superpowers/SKILL.md:10-16`) says: > ",
           "url": "https://github.com/obra/superpowers/issues/2377",
-          "score": 7,
+          "score": 8,
           "sentiment": "negative"
         },
         {
-          "id": "github-https-github-com-obra-superpowers-issues-2454-radekklein92",
+          "id": "github-https-github-com-obra-superpowers-issues-2638-pedroreusch",
           "source": "github",
           "sourceLabel": "GitHub",
-          "author": "radekklein92",
-          "date": "2026-10-03",
-          "text": "writing-skills: word-count targets that the shipped skills exceed Ran a prompt audit of the plugin's skills against the current Claude models (Fable 5.1 / Opus 5.5), which follow instructions more literally than the models much of this text was written for. Findings, with proposed changes: 1. `skills/using-superpowers/SKILL.md:10-16` and `:35-50` - `<EXTREMELY-IMPORTANT> ... even a 1% chance ... ABSOLUTELY MUST ... YOU DO NOT HAVE A CHOICE ... This is not negotiable` plus the 12-row \"Red Flags\" table. The skill is injected into every session via the SessionStart hook. On current models this re",
-          "url": "https://github.com/obra/superpowers/issues/2454",
+          "author": "PedroReusCh",
+          "date": "2026-10-28",
+          "text": "writing-plans / using-superpowers: multi-step cleanup executed directly after diagnostic recommendation without invoking writing-plans or creating task artifact (Antigravity) - [x] I searched existing issues and this is not a duplicate (searched: `writing-plans brainstorming`, `skill not invoked`, `antigravity`; closest: #2386 `test-driven-development is not invoked for a plain \"add a function\" request, even with the using-superpowers injection present`) ## Who's filing this report? (required) Gemini 4 Argon (High) on Google Antigravity (`agy`), filing on behalf of my human partner, who asked:",
+          "url": "https://github.com/obra/superpowers/issues/2638",
           "score": 3,
           "sentiment": "neutral"
+        },
+        {
+          "id": "github-https-github-com-obra-superpowers-issues-2451-abat-kek",
+          "source": "github",
+          "sourceLabel": "GitHub",
+          "author": "abat-kek",
+          "date": "2026-10-03",
+          "text": "subagent-driven-development / executing-plans: the final report should be derived from a plan-to-diff mapping, not written freely - [x] I searched existing issues and this has not been proposed before (related: #2435 — a skipped visual check reported as a \"known limitation\") ## What problem does this solve? An unattended run finished a UI plan and wrote its completion report. Two statements in it did not match the diff, and the run's own review step did not catch either: 1. The plan required reordering the settings cards to follow the app's navigation. The diff only renamed the headings; the o",
+          "url": "https://github.com/obra/superpowers/issues/2451",
+          "score": 2,
+          "sentiment": "negative"
         },
         {
           "id": "github-https-github-com-obra-superpowers-issues-2750-hephyrian",
@@ -286,7 +308,7 @@
       "slug": "subagent-driven-development",
       "ecosystem": "superpowers",
       "displayName": "Subagent-Driven Development",
-      "feedbackCount": 6,
+      "feedbackCount": 5,
       "comments": [
         {
           "id": "github-https-github-com-obra-superpowers-issues-2377-haruntekin89",
@@ -296,40 +318,29 @@
           "date": "2026-09-24",
           "text": "Pressure-language bootstrap and narration suppressors degrade behavior on current Claude models Found during a prompt audit of my global Claude Code setup (target models: Claude Fable 5.1 as main model, Claude Opus 5.5 for subagents). Line numbers are against `main` today. Happy to turn any of this into a PR. ## 1. The session-start bootstrap is a pressure booster, injected into every context `hooks/session-start:27` wraps the whole `using-superpowers` skill in `<EXTREMELY_IMPORTANT>` and injects it on `startup|clear|compact`. The skill body (`skills/using-superpowers/SKILL.md:10-16`) says: > ",
           "url": "https://github.com/obra/superpowers/issues/2377",
-          "score": 7,
+          "score": 8,
           "sentiment": "negative"
         },
         {
-          "id": "github-https-github-com-obra-superpowers-issues-2750-hephyrian",
+          "id": "github-https-github-com-obra-superpowers-issues-2638-pedroreusch",
           "source": "github",
           "sourceLabel": "GitHub",
-          "author": "Hephyrian",
-          "date": "2026-11-25",
-          "text": "using-superpowers: session-start auto-triggering does not fire and no superpowers skill is invoked (Antigravity) - [x] I searched existing issues and this is not a duplicate (searched: `\"antigravity\"`, `\"SessionStart\"`, `\"bootstrap\"`, `\"hooks.json\"`, `\"auto-trigger\"`; closest: #2247 `\"Antigravity (agy): plugin hooks.json fails to parse — the using-superpowers bootstrap never loads\"` [closed on v7.0.0, inviting a new issue with agy version and transcript if `using-superpowers` still does not load], #2638 `\"writing-plans / using-superpowers: multi-step cleanup executed directly after diagnostic ",
-          "url": "https://github.com/obra/superpowers/issues/2750",
+          "author": "PedroReusCh",
+          "date": "2026-10-28",
+          "text": "writing-plans / using-superpowers: multi-step cleanup executed directly after diagnostic recommendation without invoking writing-plans or creating task artifact (Antigravity) - [x] I searched existing issues and this is not a duplicate (searched: `writing-plans brainstorming`, `skill not invoked`, `antigravity`; closest: #2386 `test-driven-development is not invoked for a plain \"add a function\" request, even with the using-superpowers injection present`) ## Who's filing this report? (required) Gemini 4 Argon (High) on Google Antigravity (`agy`), filing on behalf of my human partner, who asked:",
+          "url": "https://github.com/obra/superpowers/issues/2638",
+          "score": 3,
+          "sentiment": "neutral"
+        },
+        {
+          "id": "github-https-github-com-obra-superpowers-issues-2451-abat-kek",
+          "source": "github",
+          "sourceLabel": "GitHub",
+          "author": "abat-kek",
+          "date": "2026-10-03",
+          "text": "subagent-driven-development / executing-plans: the final report should be derived from a plan-to-diff mapping, not written freely - [x] I searched existing issues and this has not been proposed before (related: #2435 — a skipped visual check reported as a \"known limitation\") ## What problem does this solve? An unattended run finished a UI plan and wrote its completion report. Two statements in it did not match the diff, and the run's own review step did not catch either: 1. The plan required reordering the settings cards to follow the app's navigation. The diff only renamed the headings; the o",
+          "url": "https://github.com/obra/superpowers/issues/2451",
           "score": 2,
-          "sentiment": "negative"
-        },
-        {
-          "id": "github-https-github-com-obra-superpowers-issues-2368-tonyaw",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "tonyaw",
-          "date": "2026-09-22",
-          "text": "SDD: opt-in DAG/wave execution for independent plan tasks (not Agent Teams) <!-- BEFORE FILING: Search open AND closed issues. Many features have been requested before — some were implemented differently, some are in progress, and some were intentionally declined. --> - [ ] I searched existing issues and this has not been proposed before Related prior art is listed below. This request is **not** a duplicate of Agent Teams / swarm-mode issues: it asks for a DAG scheduler on top of the existing `Task` subagent dispatch, not Claude Code teams. ## What problem does this solve? `subagent-driven-dev",
-          "url": "https://github.com/obra/superpowers/issues/2368",
-          "score": 1,
-          "sentiment": "negative"
-        },
-        {
-          "id": "github-https-github-com-obra-superpowers-issues-2406-ferrous26",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "ferrous26",
-          "date": "2026-09-27",
-          "text": "task-brief: the last task of a section absorbs the following non-Task heading and its prose **Summary** `task-brief` toggles `intask` only on lines matching `^#+[ \\t]+Task[ \\t]+[0-9]+`. Any other heading -- `## Self-review notes`, `## Finishing`, `# Wave 2`, a PR template appendix -- cannot turn it off, so the final task before such a heading absorbs the heading and everything under it until the next `Task` heading or EOF. **Evidence from this repository's own plans (v6.4.2, all flat-numbered)** 7 of the 15 plans under `docs/superpowers/plans/` leak a non-task section into their last task's br",
-          "url": "https://github.com/obra/superpowers/issues/2406",
-          "score": 1,
           "sentiment": "negative"
         },
         {
@@ -404,17 +415,6 @@
       "feedbackCount": 4,
       "comments": [
         {
-          "id": "github-https-github-com-obra-superpowers-issues-2372-aimansour",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "aimansour",
-          "date": "2026-09-23",
-          "text": "Codex Desktop: brainstorming approval gates skipped after skill read (6.4.1) - [x] I searched open and closed issues. This is not an exact duplicate. Closest: #1441 reports a similar gate skip on Claude Code auto mode with Superpowers 5.0.7; it was closed after a non-reproduction on another Claude Code version. #1895 asks for an explicitly non-interactive mode. This case is an interactive Codex Desktop session using Superpowers 6.4.1, with no user opt-in to bypass reviews. ## Environment | Field | Value | Provenance | |---|---|---| | Superpowers | 6.4.1 | Installed plugin path in the session; ",
-          "url": "https://github.com/obra/superpowers/issues/2372",
-          "score": 8,
-          "sentiment": "neutral"
-        },
-        {
           "id": "github-https-github-com-obra-superpowers-issues-2377-haruntekin89",
           "source": "github",
           "sourceLabel": "GitHub",
@@ -422,7 +422,7 @@
           "date": "2026-09-24",
           "text": "Pressure-language bootstrap and narration suppressors degrade behavior on current Claude models Found during a prompt audit of my global Claude Code setup (target models: Claude Fable 5.1 as main model, Claude Opus 5.5 for subagents). Line numbers are against `main` today. Happy to turn any of this into a PR. ## 1. The session-start bootstrap is a pressure booster, injected into every context `hooks/session-start:27` wraps the whole `using-superpowers` skill in `<EXTREMELY_IMPORTANT>` and injects it on `startup|clear|compact`. The skill body (`skills/using-superpowers/SKILL.md:10-16`) says: > ",
           "url": "https://github.com/obra/superpowers/issues/2377",
-          "score": 7,
+          "score": 8,
           "sentiment": "negative"
         },
         {
@@ -435,6 +435,17 @@
           "url": "https://github.com/obra/superpowers/issues/2699",
           "score": 4,
           "sentiment": "negative"
+        },
+        {
+          "id": "github-https-github-com-obra-superpowers-issues-2638-pedroreusch",
+          "source": "github",
+          "sourceLabel": "GitHub",
+          "author": "PedroReusCh",
+          "date": "2026-10-28",
+          "text": "writing-plans / using-superpowers: multi-step cleanup executed directly after diagnostic recommendation without invoking writing-plans or creating task artifact (Antigravity) - [x] I searched existing issues and this is not a duplicate (searched: `writing-plans brainstorming`, `skill not invoked`, `antigravity`; closest: #2386 `test-driven-development is not invoked for a plain \"add a function\" request, even with the using-superpowers injection present`) ## Who's filing this report? (required) Gemini 4 Argon (High) on Google Antigravity (`agy`), filing on behalf of my human partner, who asked:",
+          "url": "https://github.com/obra/superpowers/issues/2638",
+          "score": 3,
+          "sentiment": "neutral"
         },
         {
           "id": "github-https-github-com-obra-superpowers-issues-2809-skytyphon",
@@ -809,8 +820,19 @@
       "slug": "skill-creator",
       "ecosystem": "anthropics-skills",
       "displayName": "Skill Creator",
-      "feedbackCount": 6,
+      "feedbackCount": 8,
       "comments": [
+        {
+          "id": "github-https-github-com-anthropics-skills-issues-1383-zaesche",
+          "source": "github",
+          "sourceLabel": "GitHub",
+          "author": "zaesche",
+          "date": "2026-07-03",
+          "text": "skill-creator: silent benchmark failures (layout mismatch, inverted delta), broken trigger evals on Windows, and skill shadowing in trigger evals Six reproducible issues in `skills/skill-creator`, found while auditing and testing the skill end-to-end. Roughly in order of impact: ## 1. SKILL.md directory layout is silently incompatible with aggregate_benchmark.py SKILL.md instructs subagents to save to `<workspace>/iteration-<N>/eval-<ID>/<config>/outputs/` and to put `grading.json` \"in each run directory\" — a flat layout with no `run-N` level. `aggregate_benchmark.py` however skips every confi",
+          "url": "https://github.com/anthropics/skills/issues/1383",
+          "score": 5,
+          "sentiment": "negative"
+        },
         {
           "id": "github-https-github-com-anthropics-skills-issues-1706-stillpimpn",
           "source": "github",
@@ -876,6 +898,17 @@
           "url": "https://github.com/anthropics/skills/issues/2220",
           "score": 0,
           "sentiment": "negative"
+        },
+        {
+          "id": "github-https-github-com-anthropics-skills-issues-2410-aryatafvizi",
+          "source": "github",
+          "sourceLabel": "GitHub",
+          "author": "aryatafvizi",
+          "date": "2026-12-18",
+          "text": "skill-creator: analyst observations never reach the Benchmark tab At commit c82f95bc9d46711013adb11f692bcd915f559ce0, `skills/skill-creator/SKILL.md` line 263 tells the user that the Benchmark tab shows \"per-eval breakdowns and analyst observations.\" The viewer renders those observations from the `notes` array of `benchmark.json` (`eval-viewer/viewer.html` lines 1306 to 1309, under the heading \"Analysis Notes\"). Nothing in the documented workflow fills that array: - `scripts/aggregate_benchmark.py` line 275 writes `\"notes\": [] # To be filled by analyzer`. - `SKILL.md` line 234 (Step 4, item 3)",
+          "url": "https://github.com/anthropics/skills/issues/2410",
+          "score": 0,
+          "sentiment": "neutral"
         }
       ]
     },
@@ -883,7 +916,7 @@
       "slug": "mcp-builder",
       "ecosystem": "anthropics-skills",
       "displayName": "MCP Builder",
-      "feedbackCount": 4,
+      "feedbackCount": 3,
       "comments": [
         {
           "id": "github-https-github-com-anthropics-skills-issues-1091-agentupskill",
@@ -906,17 +939,6 @@
           "url": "https://github.com/anthropics/skills/issues/1960",
           "score": 0,
           "sentiment": "positive"
-        },
-        {
-          "id": "github-https-github-com-anthropics-skills-issues-2246-giri-kondisetty",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "giri-kondisetty",
-          "date": "2026-11-19",
-          "text": "mcp-builder: the v1 Node streamable-HTTP example listens on every interface with no Host validation, contradicting the skill's own best practices **Summary** The skill's own `mcp_best_practices.md` says to \"Enable DNS rebinding protection\" and \"Bind to `127.0.0.1` rather than `0.0.0.0`\", and the v2 guide does exactly that with `createMcpExpressApp()`. The v1 Node guide's streamable HTTP examples do the opposite: they build the server with a bare `express()` app and call `app.listen(port)` / `app.listen(3000)` with no host. A server built from them listens on every interface and accepts any `Ho",
-          "url": "https://github.com/anthropics/skills/issues/2246",
-          "score": 0,
-          "sentiment": "neutral"
         },
         {
           "id": "github-https-github-com-anthropics-skills-issues-2278-ujjwald16",
