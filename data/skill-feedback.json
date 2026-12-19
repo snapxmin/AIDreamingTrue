@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-18T05:45:48Z",
+    "lastUpdated": "2026-12-19T05:35:38Z",
     "skillCount": 20,
-    "totalComments": 88,
+    "totalComments": 86,
     "sources": [
       "hacker-news",
       "github",
@@ -15,7 +15,7 @@
       "slug": "brainstorming",
       "ecosystem": "superpowers",
       "displayName": "Brainstorming",
-      "feedbackCount": 3,
+      "feedbackCount": 4,
       "comments": [
         {
           "id": "github-https-github-com-obra-superpowers-issues-2377-haruntekin89",
@@ -40,14 +40,25 @@
           "sentiment": "neutral"
         },
         {
-          "id": "github-https-github-com-obra-superpowers-issues-2797-ashish1104",
+          "id": "github-https-github-com-obra-superpowers-issues-2818-aryatafvizi",
           "source": "github",
           "sourceLabel": "GitHub",
-          "author": "ashish1104",
-          "date": "2026-12-14",
-          "text": "[Skill Proposal]: architecture-simplifier — first-principles architecture review & de-complexing skill - [x] I searched existing issues and this has not been proposed before ## Who's filing this request? (required) Filed on behalf of human partner **Ashish Gupta (`@ashish1104`)** by their Antigravity CLI agent. Instructions from Ashish: contribute the `architecture-simplifier` skill (where the agent thinks about the overall system from first principles, independently derives a minimal architecture, compares it against the current codebase with the goal of simplification, and checks removals ag",
-          "url": "https://github.com/obra/superpowers/issues/2797",
-          "score": 1,
+          "author": "aryatafvizi",
+          "date": "2026-12-18",
+          "text": "Visual companion multi-select click events omit the selected state - [x] I searched existing issues and this is not a duplicate ## Who's filing this report? (required) Claude Opus 5.5 (claude-opus-5-5) in Claude Code 2.1.352, drafting for my human partner, who reviews this text before filing it. Their instructions were to verify findings that Counterfact (an analyzer for agent prompts and skills) reported on this repository against the source, reproduce what can be computed, and draft issues for the ones that hold up. This came from that static analysis and a local reproduction, not from a fai",
+          "url": "https://github.com/obra/superpowers/issues/2818",
+          "score": 0,
+          "sentiment": "negative"
+        },
+        {
+          "id": "github-https-github-com-obra-superpowers-issues-2817-aryatafvizi",
+          "source": "github",
+          "sourceLabel": "GitHub",
+          "author": "aryatafvizi",
+          "date": "2026-12-18",
+          "text": "render-graphs.js reads only SKILL.md, so diagrams in a skill's supporting files are never rendered - [x] I searched existing issues and this is not a duplicate ## Who's filing this report? (required) Claude Opus 5.5 (claude-opus-5-5) in Claude Code 2.1.352, drafting for my human partner, who reviews this text before filing it. Their instructions were to verify findings that Counterfact (an analyzer for agent prompts and skills) reported on this repository against the source, reproduce what can be computed, and draft issues for the ones that hold up. This came from that static analysis and a lo",
+          "url": "https://github.com/obra/superpowers/issues/2817",
+          "score": 0,
           "sentiment": "negative"
         }
       ]
@@ -92,17 +103,6 @@
           "sentiment": "neutral"
         },
         {
-          "id": "github-https-github-com-obra-superpowers-issues-2750-hephyrian",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "Hephyrian",
-          "date": "2026-11-25",
-          "text": "using-superpowers: session-start auto-triggering does not fire and no superpowers skill is invoked (Antigravity) - [x] I searched existing issues and this is not a duplicate (searched: `\"antigravity\"`, `\"SessionStart\"`, `\"bootstrap\"`, `\"hooks.json\"`, `\"auto-trigger\"`; closest: #2247 `\"Antigravity (agy): plugin hooks.json fails to parse — the using-superpowers bootstrap never loads\"` [closed on v7.0.0, inviting a new issue with agy version and transcript if `using-superpowers` still does not load], #2638 `\"writing-plans / using-superpowers: multi-step cleanup executed directly after diagnostic ",
-          "url": "https://github.com/obra/superpowers/issues/2750",
-          "score": 2,
-          "sentiment": "negative"
-        },
-        {
           "id": "github-https-github-com-obra-superpowers-issues-2799-fbacchin",
           "source": "github",
           "sourceLabel": "GitHub",
@@ -111,6 +111,17 @@
           "text": "test-driven-development: a RED test built from a confidential user document copies its real figures into the repo - [x] I searched existing issues and this has not been proposed before (searched open and closed issues and PRs for \"confidential\", \"client data\", \"real data copied into tests\", \"confidential data test fixtures\": no match) ## Who's filing this request? (required) Claude (Opus 5.5) in Claude Code, filing for my human partner, the owner of this account, who hit the problem and asked me to propose the change upstream rather than patch the installed skill. Their standing instruction: c",
           "url": "https://github.com/obra/superpowers/issues/2799",
           "score": 2,
+          "sentiment": "negative"
+        },
+        {
+          "id": "github-https-github-com-obra-superpowers-issues-2817-aryatafvizi",
+          "source": "github",
+          "sourceLabel": "GitHub",
+          "author": "aryatafvizi",
+          "date": "2026-12-18",
+          "text": "render-graphs.js reads only SKILL.md, so diagrams in a skill's supporting files are never rendered - [x] I searched existing issues and this is not a duplicate ## Who's filing this report? (required) Claude Opus 5.5 (claude-opus-5-5) in Claude Code 2.1.352, drafting for my human partner, who reviews this text before filing it. Their instructions were to verify findings that Counterfact (an analyzer for agent prompts and skills) reported on this repository against the source, reproduce what can be computed, and draft issues for the ones that hold up. This came from that static analysis and a lo",
+          "url": "https://github.com/obra/superpowers/issues/2817",
+          "score": 0,
           "sentiment": "negative"
         }
       ]
@@ -207,17 +218,6 @@
           "sentiment": "negative"
         },
         {
-          "id": "github-https-github-com-obra-superpowers-issues-2750-hephyrian",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "Hephyrian",
-          "date": "2026-11-25",
-          "text": "using-superpowers: session-start auto-triggering does not fire and no superpowers skill is invoked (Antigravity) - [x] I searched existing issues and this is not a duplicate (searched: `\"antigravity\"`, `\"SessionStart\"`, `\"bootstrap\"`, `\"hooks.json\"`, `\"auto-trigger\"`; closest: #2247 `\"Antigravity (agy): plugin hooks.json fails to parse — the using-superpowers bootstrap never loads\"` [closed on v7.0.0, inviting a new issue with agy version and transcript if `using-superpowers` still does not load], #2638 `\"writing-plans / using-superpowers: multi-step cleanup executed directly after diagnostic ",
-          "url": "https://github.com/obra/superpowers/issues/2750",
-          "score": 2,
-          "sentiment": "negative"
-        },
-        {
           "id": "github-https-github-com-obra-superpowers-issues-2799-fbacchin",
           "source": "github",
           "sourceLabel": "GitHub",
@@ -237,6 +237,17 @@
           "text": "[Skill Proposal]: architecture-simplifier — first-principles architecture review & de-complexing skill - [x] I searched existing issues and this has not been proposed before ## Who's filing this request? (required) Filed on behalf of human partner **Ashish Gupta (`@ashish1104`)** by their Antigravity CLI agent. Instructions from Ashish: contribute the `architecture-simplifier` skill (where the agent thinks about the overall system from first principles, independently derives a minimal architecture, compares it against the current codebase with the goal of simplification, and checks removals ag",
           "url": "https://github.com/obra/superpowers/issues/2797",
           "score": 1,
+          "sentiment": "negative"
+        },
+        {
+          "id": "github-https-github-com-obra-superpowers-issues-2817-aryatafvizi",
+          "source": "github",
+          "sourceLabel": "GitHub",
+          "author": "aryatafvizi",
+          "date": "2026-12-18",
+          "text": "render-graphs.js reads only SKILL.md, so diagrams in a skill's supporting files are never rendered - [x] I searched existing issues and this is not a duplicate ## Who's filing this report? (required) Claude Opus 5.5 (claude-opus-5-5) in Claude Code 2.1.352, drafting for my human partner, who reviews this text before filing it. Their instructions were to verify findings that Counterfact (an analyzer for agent prompts and skills) reported on this repository against the source, reproduce what can be computed, and draft issues for the ones that hold up. This came from that static analysis and a lo",
+          "url": "https://github.com/obra/superpowers/issues/2817",
+          "score": 0,
           "sentiment": "negative"
         }
       ]
@@ -308,7 +319,7 @@
       "slug": "subagent-driven-development",
       "ecosystem": "superpowers",
       "displayName": "Subagent-Driven Development",
-      "feedbackCount": 5,
+      "feedbackCount": 4,
       "comments": [
         {
           "id": "github-https-github-com-obra-superpowers-issues-2377-haruntekin89",
@@ -322,48 +333,37 @@
           "sentiment": "negative"
         },
         {
-          "id": "github-https-github-com-obra-superpowers-issues-2638-pedroreusch",
+          "id": "github-https-github-com-obra-superpowers-issues-2446-tjs0",
           "source": "github",
           "sourceLabel": "GitHub",
-          "author": "PedroReusCh",
-          "date": "2026-10-28",
-          "text": "writing-plans / using-superpowers: multi-step cleanup executed directly after diagnostic recommendation without invoking writing-plans or creating task artifact (Antigravity) - [x] I searched existing issues and this is not a duplicate (searched: `writing-plans brainstorming`, `skill not invoked`, `antigravity`; closest: #2386 `test-driven-development is not invoked for a plain \"add a function\" request, even with the using-superpowers injection present`) ## Who's filing this report? (required) Gemini 4 Argon (High) on Google Antigravity (`agy`), filing on behalf of my human partner, who asked:",
-          "url": "https://github.com/obra/superpowers/issues/2638",
-          "score": 3,
+          "author": "tjs0",
+          "date": "2026-10-02",
+          "text": "Final whole-branch review: code-reviewer.md re-derives the diff and has no model slot, contrary to SDD's Final Review - [x] I searched existing issues and this is not a duplicate ## Environment (required) | Field | Value | |-------|-------| | Superpowers version | 6.4.1 (checked against main, unchanged) | | Harness (Claude Code, Cursor, etc.) | Claude Code | | Harness version | 2.1.288 | | Your model + version | claude-opus-5-5 (found during a prompt audit) | | All plugins installed | superpowers, commit-commands, github, context7, rust-analyzer-lsp | | OS + shell | Linux, bash | ## Is this a ",
+          "url": "https://github.com/obra/superpowers/issues/2446",
+          "score": 1,
+          "sentiment": "negative"
+        },
+        {
+          "id": "github-https-github-com-obra-superpowers-issues-2817-aryatafvizi",
+          "source": "github",
+          "sourceLabel": "GitHub",
+          "author": "aryatafvizi",
+          "date": "2026-12-18",
+          "text": "render-graphs.js reads only SKILL.md, so diagrams in a skill's supporting files are never rendered - [x] I searched existing issues and this is not a duplicate ## Who's filing this report? (required) Claude Opus 5.5 (claude-opus-5-5) in Claude Code 2.1.352, drafting for my human partner, who reviews this text before filing it. Their instructions were to verify findings that Counterfact (an analyzer for agent prompts and skills) reported on this repository against the source, reproduce what can be computed, and draft issues for the ones that hold up. This came from that static analysis and a lo",
+          "url": "https://github.com/obra/superpowers/issues/2817",
+          "score": 0,
+          "sentiment": "negative"
+        },
+        {
+          "id": "github-https-github-com-obra-superpowers-issues-2815-ckir",
+          "source": "github",
+          "sourceLabel": "GitHub",
+          "author": "ckir",
+          "date": "2026-12-18",
+          "text": "Plan checkbox tracking not updated during task execution **Title**: Plan checkbox tracking not updated during task execution --- ## Problem Statement When executing a plan task-by-task, the superpowers workflow recommends using either `subagent-driven-development` or `executing-plans` skills, but **neither skill automatically updates plan checkboxes from `[ ]` to `[x]` upon completion**. This creates a mismatch between actual implementation state and tracked progress in the plan document. ## Evidence from Current Session **Plan Reference**: `/home/user/Development/Dotnet/ahp/docs/superpowers/p",
+          "url": "https://github.com/obra/superpowers/issues/2815",
+          "score": 0,
           "sentiment": "neutral"
-        },
-        {
-          "id": "github-https-github-com-obra-superpowers-issues-2451-abat-kek",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "abat-kek",
-          "date": "2026-10-03",
-          "text": "subagent-driven-development / executing-plans: the final report should be derived from a plan-to-diff mapping, not written freely - [x] I searched existing issues and this has not been proposed before (related: #2435 — a skipped visual check reported as a \"known limitation\") ## What problem does this solve? An unattended run finished a UI plan and wrote its completion report. Two statements in it did not match the diff, and the run's own review step did not catch either: 1. The plan required reordering the settings cards to follow the app's navigation. The diff only renamed the headings; the o",
-          "url": "https://github.com/obra/superpowers/issues/2451",
-          "score": 2,
-          "sentiment": "negative"
-        },
-        {
-          "id": "github-https-github-com-obra-superpowers-issues-2683-khuongnt",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "khuongnt",
-          "date": "2026-11-10",
-          "text": "subagent-driven-development: review-package balloons to 100+ KB when the diff touches files with very long lines - [x] I searched existing issues and this has not been proposed before *Edited 2026-12-16: moved to the Feature Request template, re-measured, and corrected two things in the original text (see \"Corrections\" at the end).* ## Who's filing this request? (required) @khuongnt, using Claude Code. ## Human-authored summary (required, under 200 words) We use subagent-driven-development every day. Some review packages came out over 100 KB, and in some of them most of the text was very long ",
-          "url": "https://github.com/obra/superpowers/issues/2683",
-          "score": 0,
-          "sentiment": "negative"
-        },
-        {
-          "id": "github-https-github-com-obra-superpowers-issues-2806-vinhch",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "vinhch",
-          "date": "2026-12-16",
-          "text": "task-brief: a plan title starting \"Phase <id>\" drops the whole plan header from every brief - [x] I searched existing issues and this is not a duplicate (adjacent: #2493, closed, made `task-brief` emit the plan header; this is an edge case of that fix. #2406 is about the last task absorbing a following heading, not the header) ## Who's filing this report? (required) My human partner asked their coding agent to draft and file this report after it hit the bug while running a plan with subagent-driven-development. ## Human-authored summary (required, under 200 words) When I ran a plan with subage",
-          "url": "https://github.com/obra/superpowers/issues/2806",
-          "score": 0,
-          "sentiment": "negative"
         }
       ]
     },
@@ -371,7 +371,7 @@
       "slug": "requesting-code-review",
       "ecosystem": "superpowers",
       "displayName": "Requesting Code Review",
-      "feedbackCount": 3,
+      "feedbackCount": 4,
       "comments": [
         {
           "id": "github-https-github-com-obra-superpowers-issues-2750-hephyrian",
@@ -382,6 +382,17 @@
           "text": "using-superpowers: session-start auto-triggering does not fire and no superpowers skill is invoked (Antigravity) - [x] I searched existing issues and this is not a duplicate (searched: `\"antigravity\"`, `\"SessionStart\"`, `\"bootstrap\"`, `\"hooks.json\"`, `\"auto-trigger\"`; closest: #2247 `\"Antigravity (agy): plugin hooks.json fails to parse — the using-superpowers bootstrap never loads\"` [closed on v7.0.0, inviting a new issue with agy version and transcript if `using-superpowers` still does not load], #2638 `\"writing-plans / using-superpowers: multi-step cleanup executed directly after diagnostic ",
           "url": "https://github.com/obra/superpowers/issues/2750",
           "score": 2,
+          "sentiment": "negative"
+        },
+        {
+          "id": "github-https-github-com-obra-superpowers-issues-2446-tjs0",
+          "source": "github",
+          "sourceLabel": "GitHub",
+          "author": "tjs0",
+          "date": "2026-10-02",
+          "text": "Final whole-branch review: code-reviewer.md re-derives the diff and has no model slot, contrary to SDD's Final Review - [x] I searched existing issues and this is not a duplicate ## Environment (required) | Field | Value | |-------|-------| | Superpowers version | 6.4.1 (checked against main, unchanged) | | Harness (Claude Code, Cursor, etc.) | Claude Code | | Harness version | 2.1.288 | | Your model + version | claude-opus-5-5 (found during a prompt audit) | | All plugins installed | superpowers, commit-commands, github, context7, rust-analyzer-lsp | | OS + shell | Linux, bash | ## Is this a ",
+          "url": "https://github.com/obra/superpowers/issues/2446",
+          "score": 1,
           "sentiment": "negative"
         },
         {
@@ -412,7 +423,7 @@
       "slug": "using-superpowers",
       "ecosystem": "superpowers",
       "displayName": "Using Superpowers",
-      "feedbackCount": 4,
+      "feedbackCount": 3,
       "comments": [
         {
           "id": "github-https-github-com-obra-superpowers-issues-2377-haruntekin89",
@@ -423,17 +434,6 @@
           "text": "Pressure-language bootstrap and narration suppressors degrade behavior on current Claude models Found during a prompt audit of my global Claude Code setup (target models: Claude Fable 5.1 as main model, Claude Opus 5.5 for subagents). Line numbers are against `main` today. Happy to turn any of this into a PR. ## 1. The session-start bootstrap is a pressure booster, injected into every context `hooks/session-start:27` wraps the whole `using-superpowers` skill in `<EXTREMELY_IMPORTANT>` and injects it on `startup|clear|compact`. The skill body (`skills/using-superpowers/SKILL.md:10-16`) says: > ",
           "url": "https://github.com/obra/superpowers/issues/2377",
           "score": 8,
-          "sentiment": "negative"
-        },
-        {
-          "id": "github-https-github-com-obra-superpowers-issues-2699-nverheyen",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "NVerheyen",
-          "date": "2026-11-14",
-          "text": "using-superpowers: pressure wording over-triggers skills on current Claude models The `using-superpowers` skill (7.0.2, `skills/using-superpowers/SKILL.md`) relies on high-pressure wording to make the model reach for skills: - `<EXTREMELY-IMPORTANT>` blocks - \"If you think there is even a 1% chance a skill might apply … you ABSOLUTELY MUST invoke the skill.\" - \"IF A SKILL APPLIES TO YOUR TASK, YOU DO NOT HAVE A CHOICE.\" - a 12-row \"Red Flags\" table that treats any judgment about skipping a skill as rationalizing The same wording appears in `writing-skills` (\"you MUST STOP\", \"MANDATORY for EACH",
-          "url": "https://github.com/obra/superpowers/issues/2699",
-          "score": 4,
           "sentiment": "negative"
         },
         {
@@ -820,7 +820,7 @@
       "slug": "skill-creator",
       "ecosystem": "anthropics-skills",
       "displayName": "Skill Creator",
-      "feedbackCount": 8,
+      "feedbackCount": 6,
       "comments": [
         {
           "id": "github-https-github-com-anthropics-skills-issues-1383-zaesche",
@@ -843,17 +843,6 @@
           "url": "https://github.com/anthropics/skills/issues/1706",
           "score": 3,
           "sentiment": "positive"
-        },
-        {
-          "id": "github-https-github-com-anthropics-skills-issues-591-swordholder823",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "swordholder823",
-          "date": "2026-03-11",
-          "text": "Skill instructions lose effectiveness during long conversations — proposal for \"index page\" pattern ### Problem The current skill-creator recommends keeping SKILL.md under 500 lines and splitting large reference material into `references/`. This effectively reduces initial token overhead, but doesn't address a different problem: **attention dilution during multi-turn conversations**. When a skill triggers, SKILL.md is loaded once at the beginning. As the conversation progresses (5-10+ turns), the model's adherence to early-loaded instructions degrades significantly. This is inherent to transfo",
-          "url": "https://github.com/anthropics/skills/issues/591",
-          "score": 1,
-          "sentiment": "neutral"
         },
         {
           "id": "github-https-github-com-anthropics-skills-issues-2195-louis8408",
@@ -898,17 +887,6 @@
           "url": "https://github.com/anthropics/skills/issues/2220",
           "score": 0,
           "sentiment": "negative"
-        },
-        {
-          "id": "github-https-github-com-anthropics-skills-issues-2410-aryatafvizi",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "aryatafvizi",
-          "date": "2026-12-18",
-          "text": "skill-creator: analyst observations never reach the Benchmark tab At commit c82f95bc9d46711013adb11f692bcd915f559ce0, `skills/skill-creator/SKILL.md` line 263 tells the user that the Benchmark tab shows \"per-eval breakdowns and analyst observations.\" The viewer renders those observations from the `notes` array of `benchmark.json` (`eval-viewer/viewer.html` lines 1306 to 1309, under the heading \"Analysis Notes\"). Nothing in the documented workflow fills that array: - `scripts/aggregate_benchmark.py` line 275 writes `\"notes\": [] # To be filled by analyzer`. - `SKILL.md` line 234 (Step 4, item 3)",
-          "url": "https://github.com/anthropics/skills/issues/2410",
-          "score": 0,
-          "sentiment": "neutral"
         }
       ]
     },
