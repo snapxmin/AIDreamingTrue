@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-19T05:35:38Z",
+    "lastUpdated": "2026-12-20T05:30:20Z",
     "skillCount": 20,
-    "totalComments": 86,
+    "totalComments": 84,
     "sources": [
       "hacker-news",
       "github",
@@ -15,7 +15,7 @@
       "slug": "brainstorming",
       "ecosystem": "superpowers",
       "displayName": "Brainstorming",
-      "feedbackCount": 4,
+      "feedbackCount": 3,
       "comments": [
         {
           "id": "github-https-github-com-obra-superpowers-issues-2377-haruntekin89",
@@ -25,19 +25,8 @@
           "date": "2026-09-24",
           "text": "Pressure-language bootstrap and narration suppressors degrade behavior on current Claude models Found during a prompt audit of my global Claude Code setup (target models: Claude Fable 5.1 as main model, Claude Opus 5.5 for subagents). Line numbers are against `main` today. Happy to turn any of this into a PR. ## 1. The session-start bootstrap is a pressure booster, injected into every context `hooks/session-start:27` wraps the whole `using-superpowers` skill in `<EXTREMELY_IMPORTANT>` and injects it on `startup|clear|compact`. The skill body (`skills/using-superpowers/SKILL.md:10-16`) says: > ",
           "url": "https://github.com/obra/superpowers/issues/2377",
-          "score": 8,
+          "score": 9,
           "sentiment": "negative"
-        },
-        {
-          "id": "github-https-github-com-obra-superpowers-issues-2638-pedroreusch",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "PedroReusCh",
-          "date": "2026-10-28",
-          "text": "writing-plans / using-superpowers: multi-step cleanup executed directly after diagnostic recommendation without invoking writing-plans or creating task artifact (Antigravity) - [x] I searched existing issues and this is not a duplicate (searched: `writing-plans brainstorming`, `skill not invoked`, `antigravity`; closest: #2386 `test-driven-development is not invoked for a plain \"add a function\" request, even with the using-superpowers injection present`) ## Who's filing this report? (required) Gemini 4 Argon (High) on Google Antigravity (`agy`), filing on behalf of my human partner, who asked:",
-          "url": "https://github.com/obra/superpowers/issues/2638",
-          "score": 3,
-          "sentiment": "neutral"
         },
         {
           "id": "github-https-github-com-obra-superpowers-issues-2818-aryatafvizi",
@@ -70,6 +59,17 @@
       "feedbackCount": 5,
       "comments": [
         {
+          "id": "github-https-github-com-obra-superpowers-issues-2377-haruntekin89",
+          "source": "github",
+          "sourceLabel": "GitHub",
+          "author": "haruntekin89",
+          "date": "2026-09-24",
+          "text": "Pressure-language bootstrap and narration suppressors degrade behavior on current Claude models Found during a prompt audit of my global Claude Code setup (target models: Claude Fable 5.1 as main model, Claude Opus 5.5 for subagents). Line numbers are against `main` today. Happy to turn any of this into a PR. ## 1. The session-start bootstrap is a pressure booster, injected into every context `hooks/session-start:27` wraps the whole `using-superpowers` skill in `<EXTREMELY_IMPORTANT>` and injects it on `startup|clear|compact`. The skill body (`skills/using-superpowers/SKILL.md:10-16`) says: > ",
+          "url": "https://github.com/obra/superpowers/issues/2377",
+          "score": 9,
+          "sentiment": "negative"
+        },
+        {
           "id": "github-https-github-com-obra-superpowers-issues-2372-aimansour",
           "source": "github",
           "sourceLabel": "GitHub",
@@ -79,17 +79,6 @@
           "url": "https://github.com/obra/superpowers/issues/2372",
           "score": 8,
           "sentiment": "neutral"
-        },
-        {
-          "id": "github-https-github-com-obra-superpowers-issues-2377-haruntekin89",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "haruntekin89",
-          "date": "2026-09-24",
-          "text": "Pressure-language bootstrap and narration suppressors degrade behavior on current Claude models Found during a prompt audit of my global Claude Code setup (target models: Claude Fable 5.1 as main model, Claude Opus 5.5 for subagents). Line numbers are against `main` today. Happy to turn any of this into a PR. ## 1. The session-start bootstrap is a pressure booster, injected into every context `hooks/session-start:27` wraps the whole `using-superpowers` skill in `<EXTREMELY_IMPORTANT>` and injects it on `startup|clear|compact`. The skill body (`skills/using-superpowers/SKILL.md:10-16`) says: > ",
-          "url": "https://github.com/obra/superpowers/issues/2377",
-          "score": 8,
-          "sentiment": "negative"
         },
         {
           "id": "github-https-github-com-obra-superpowers-issues-2638-pedroreusch",
@@ -130,7 +119,7 @@
       "slug": "writing-plans",
       "ecosystem": "superpowers",
       "displayName": "Writing Plans",
-      "feedbackCount": 5,
+      "feedbackCount": 4,
       "comments": [
         {
           "id": "github-https-github-com-obra-superpowers-issues-2372-aimansour",
@@ -166,17 +155,6 @@
           "sentiment": "negative"
         },
         {
-          "id": "github-https-github-com-obra-superpowers-issues-2368-tonyaw",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "tonyaw",
-          "date": "2026-09-22",
-          "text": "SDD: opt-in DAG/wave execution for independent plan tasks (not Agent Teams) <!-- BEFORE FILING: Search open AND closed issues. Many features have been requested before — some were implemented differently, some are in progress, and some were intentionally declined. --> - [ ] I searched existing issues and this has not been proposed before Related prior art is listed below. This request is **not** a duplicate of Agent Teams / swarm-mode issues: it asks for a DAG scheduler on top of the existing `Task` subagent dispatch, not Claude Code teams. ## What problem does this solve? `subagent-driven-dev",
-          "url": "https://github.com/obra/superpowers/issues/2368",
-          "score": 1,
-          "sentiment": "negative"
-        },
-        {
           "id": "github-https-github-com-obra-superpowers-issues-2797-ashish1104",
           "source": "github",
           "sourceLabel": "GitHub",
@@ -203,7 +181,7 @@
           "date": "2026-09-24",
           "text": "Pressure-language bootstrap and narration suppressors degrade behavior on current Claude models Found during a prompt audit of my global Claude Code setup (target models: Claude Fable 5.1 as main model, Claude Opus 5.5 for subagents). Line numbers are against `main` today. Happy to turn any of this into a PR. ## 1. The session-start bootstrap is a pressure booster, injected into every context `hooks/session-start:27` wraps the whole `using-superpowers` skill in `<EXTREMELY_IMPORTANT>` and injects it on `startup|clear|compact`. The skill body (`skills/using-superpowers/SKILL.md:10-16`) says: > ",
           "url": "https://github.com/obra/superpowers/issues/2377",
-          "score": 8,
+          "score": 9,
           "sentiment": "negative"
         },
         {
@@ -266,7 +244,7 @@
           "date": "2026-09-24",
           "text": "Pressure-language bootstrap and narration suppressors degrade behavior on current Claude models Found during a prompt audit of my global Claude Code setup (target models: Claude Fable 5.1 as main model, Claude Opus 5.5 for subagents). Line numbers are against `main` today. Happy to turn any of this into a PR. ## 1. The session-start bootstrap is a pressure booster, injected into every context `hooks/session-start:27` wraps the whole `using-superpowers` skill in `<EXTREMELY_IMPORTANT>` and injects it on `startup|clear|compact`. The skill body (`skills/using-superpowers/SKILL.md:10-16`) says: > ",
           "url": "https://github.com/obra/superpowers/issues/2377",
-          "score": 8,
+          "score": 9,
           "sentiment": "negative"
         },
         {
@@ -319,7 +297,7 @@
       "slug": "subagent-driven-development",
       "ecosystem": "superpowers",
       "displayName": "Subagent-Driven Development",
-      "feedbackCount": 4,
+      "feedbackCount": 3,
       "comments": [
         {
           "id": "github-https-github-com-obra-superpowers-issues-2377-haruntekin89",
@@ -329,7 +307,7 @@
           "date": "2026-09-24",
           "text": "Pressure-language bootstrap and narration suppressors degrade behavior on current Claude models Found during a prompt audit of my global Claude Code setup (target models: Claude Fable 5.1 as main model, Claude Opus 5.5 for subagents). Line numbers are against `main` today. Happy to turn any of this into a PR. ## 1. The session-start bootstrap is a pressure booster, injected into every context `hooks/session-start:27` wraps the whole `using-superpowers` skill in `<EXTREMELY_IMPORTANT>` and injects it on `startup|clear|compact`. The skill body (`skills/using-superpowers/SKILL.md:10-16`) says: > ",
           "url": "https://github.com/obra/superpowers/issues/2377",
-          "score": 8,
+          "score": 9,
           "sentiment": "negative"
         },
         {
@@ -353,17 +331,6 @@
           "url": "https://github.com/obra/superpowers/issues/2817",
           "score": 0,
           "sentiment": "negative"
-        },
-        {
-          "id": "github-https-github-com-obra-superpowers-issues-2815-ckir",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "ckir",
-          "date": "2026-12-18",
-          "text": "Plan checkbox tracking not updated during task execution **Title**: Plan checkbox tracking not updated during task execution --- ## Problem Statement When executing a plan task-by-task, the superpowers workflow recommends using either `subagent-driven-development` or `executing-plans` skills, but **neither skill automatically updates plan checkboxes from `[ ]` to `[x]` upon completion**. This creates a mismatch between actual implementation state and tracked progress in the plan document. ## Evidence from Current Session **Plan Reference**: `/home/user/Development/Dotnet/ahp/docs/superpowers/p",
-          "url": "https://github.com/obra/superpowers/issues/2815",
-          "score": 0,
-          "sentiment": "neutral"
         }
       ]
     },
@@ -433,7 +400,7 @@
           "date": "2026-09-24",
           "text": "Pressure-language bootstrap and narration suppressors degrade behavior on current Claude models Found during a prompt audit of my global Claude Code setup (target models: Claude Fable 5.1 as main model, Claude Opus 5.5 for subagents). Line numbers are against `main` today. Happy to turn any of this into a PR. ## 1. The session-start bootstrap is a pressure booster, injected into every context `hooks/session-start:27` wraps the whole `using-superpowers` skill in `<EXTREMELY_IMPORTANT>` and injects it on `startup|clear|compact`. The skill body (`skills/using-superpowers/SKILL.md:10-16`) says: > ",
           "url": "https://github.com/obra/superpowers/issues/2377",
-          "score": 8,
+          "score": 9,
           "sentiment": "negative"
         },
         {
@@ -820,19 +787,8 @@
       "slug": "skill-creator",
       "ecosystem": "anthropics-skills",
       "displayName": "Skill Creator",
-      "feedbackCount": 6,
+      "feedbackCount": 7,
       "comments": [
-        {
-          "id": "github-https-github-com-anthropics-skills-issues-1383-zaesche",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "zaesche",
-          "date": "2026-07-03",
-          "text": "skill-creator: silent benchmark failures (layout mismatch, inverted delta), broken trigger evals on Windows, and skill shadowing in trigger evals Six reproducible issues in `skills/skill-creator`, found while auditing and testing the skill end-to-end. Roughly in order of impact: ## 1. SKILL.md directory layout is silently incompatible with aggregate_benchmark.py SKILL.md instructs subagents to save to `<workspace>/iteration-<N>/eval-<ID>/<config>/outputs/` and to put `grading.json` \"in each run directory\" — a flat layout with no `run-N` level. `aggregate_benchmark.py` however skips every confi",
-          "url": "https://github.com/anthropics/skills/issues/1383",
-          "score": 5,
-          "sentiment": "negative"
-        },
         {
           "id": "github-https-github-com-anthropics-skills-issues-1706-stillpimpn",
           "source": "github",
@@ -887,6 +843,28 @@
           "url": "https://github.com/anthropics/skills/issues/2220",
           "score": 0,
           "sentiment": "negative"
+        },
+        {
+          "id": "github-https-github-com-anthropics-skills-issues-2422-a-tokyo",
+          "source": "github",
+          "sourceLabel": "GitHub",
+          "author": "a-tokyo",
+          "date": "2026-12-19",
+          "text": "skill-creator eval viewer: embedded eval output can break out of the <script> tag `skills/skill-creator/eval-viewer/generate_review.py` embeds the eval data into the review page with ```python data_json = json.dumps(embedded) return template.replace(\"/*__EMBEDDED_DATA__*/\", f\"const EMBEDDED_DATA = {data_json};\") ``` `json.dumps()` leaves `</script>` (and `<!--`) intact, so an eval output containing `</script><script>…</script>` ends the script element and runs as page JavaScript when the review page is opened. Eval outputs are model-generated, so they should be treated as untrusted. Suggested ",
+          "url": "https://github.com/anthropics/skills/issues/2422",
+          "score": 0,
+          "sentiment": "neutral"
+        },
+        {
+          "id": "github-https-github-com-anthropics-skills-issues-2429-blex2011",
+          "source": "github",
+          "sourceLabel": "GitHub",
+          "author": "blex2011",
+          "date": "2026-12-20",
+          "text": "skill-creator run_eval.py leaves orphan Bash tool shells after it sends SIGKILL to claude -p run_single_query() in skills/skill-creator/scripts/run_eval.py stops each claude -p child with process.kill() (SIGKILL). Claude Code has no chance to stop its Bash tool shells. Each shell has its own process group, so the shell survives the kill. Launchd, which is pid 1, adopts it. A find or grep in that shell keeps running. The runner returns early after it sees the first tool call that is not Skill or Read, so a kill while a command is running is common. Incident A description-optimization run with r",
+          "url": "https://github.com/anthropics/skills/issues/2429",
+          "score": 0,
+          "sentiment": "neutral"
         }
       ]
     },
