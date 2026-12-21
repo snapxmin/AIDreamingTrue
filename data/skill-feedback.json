@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-20T05:30:20Z",
+    "lastUpdated": "2026-12-21T06:08:56Z",
     "skillCount": 20,
     "totalComments": 84,
     "sources": [
@@ -29,6 +29,17 @@
           "sentiment": "negative"
         },
         {
+          "id": "github-https-github-com-obra-superpowers-issues-2034-vida994",
+          "source": "github",
+          "sourceLabel": "GitHub",
+          "author": "vida994",
+          "date": "2026-07-24",
+          "text": "Subagent dispatches outside SDD have no model guidance, so they inherit the session model ### Summary `subagent-driven-development` treats the subagent model as a required, explicit choice. Every other skill that dispatches a subagent omits it entirely, so those dispatches silently inherit the session model — the exact failure SDD's own guidance calls out. ### The inconsistency SDD's prompt templates make it a required field: ``` Subagent (general-purpose): model: [MODEL — REQUIRED: choose per SKILL.md Model Selection; an omitted model silently inherits the session's most expensive one] ``` an",
+          "url": "https://github.com/obra/superpowers/issues/2034",
+          "score": 4,
+          "sentiment": "positive"
+        },
+        {
           "id": "github-https-github-com-obra-superpowers-issues-2818-aryatafvizi",
           "source": "github",
           "sourceLabel": "GitHub",
@@ -36,17 +47,6 @@
           "date": "2026-12-18",
           "text": "Visual companion multi-select click events omit the selected state - [x] I searched existing issues and this is not a duplicate ## Who's filing this report? (required) Claude Opus 5.5 (claude-opus-5-5) in Claude Code 2.1.352, drafting for my human partner, who reviews this text before filing it. Their instructions were to verify findings that Counterfact (an analyzer for agent prompts and skills) reported on this repository against the source, reproduce what can be computed, and draft issues for the ones that hold up. This came from that static analysis and a local reproduction, not from a fai",
           "url": "https://github.com/obra/superpowers/issues/2818",
-          "score": 0,
-          "sentiment": "negative"
-        },
-        {
-          "id": "github-https-github-com-obra-superpowers-issues-2817-aryatafvizi",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "aryatafvizi",
-          "date": "2026-12-18",
-          "text": "render-graphs.js reads only SKILL.md, so diagrams in a skill's supporting files are never rendered - [x] I searched existing issues and this is not a duplicate ## Who's filing this report? (required) Claude Opus 5.5 (claude-opus-5-5) in Claude Code 2.1.352, drafting for my human partner, who reviews this text before filing it. Their instructions were to verify findings that Counterfact (an analyzer for agent prompts and skills) reported on this repository against the source, reproduce what can be computed, and draft issues for the ones that hold up. This came from that static analysis and a lo",
-          "url": "https://github.com/obra/superpowers/issues/2817",
           "score": 0,
           "sentiment": "negative"
         }
@@ -119,18 +119,18 @@
       "slug": "writing-plans",
       "ecosystem": "superpowers",
       "displayName": "Writing Plans",
-      "feedbackCount": 4,
+      "feedbackCount": 3,
       "comments": [
         {
-          "id": "github-https-github-com-obra-superpowers-issues-2372-aimansour",
+          "id": "github-https-github-com-obra-superpowers-issues-2034-vida994",
           "source": "github",
           "sourceLabel": "GitHub",
-          "author": "aimansour",
-          "date": "2026-09-23",
-          "text": "Codex Desktop: brainstorming approval gates skipped after skill read (6.4.1) - [x] I searched open and closed issues. This is not an exact duplicate. Closest: #1441 reports a similar gate skip on Claude Code auto mode with Superpowers 5.0.7; it was closed after a non-reproduction on another Claude Code version. #1895 asks for an explicitly non-interactive mode. This case is an interactive Codex Desktop session using Superpowers 6.4.1, with no user opt-in to bypass reviews. ## Environment | Field | Value | Provenance | |---|---|---| | Superpowers | 6.4.1 | Installed plugin path in the session; ",
-          "url": "https://github.com/obra/superpowers/issues/2372",
-          "score": 8,
-          "sentiment": "neutral"
+          "author": "vida994",
+          "date": "2026-07-24",
+          "text": "Subagent dispatches outside SDD have no model guidance, so they inherit the session model ### Summary `subagent-driven-development` treats the subagent model as a required, explicit choice. Every other skill that dispatches a subagent omits it entirely, so those dispatches silently inherit the session model — the exact failure SDD's own guidance calls out. ### The inconsistency SDD's prompt templates make it a required field: ``` Subagent (general-purpose): model: [MODEL — REQUIRED: choose per SKILL.md Model Selection; an omitted model silently inherits the session's most expensive one] ``` an",
+          "url": "https://github.com/obra/superpowers/issues/2034",
+          "score": 4,
+          "sentiment": "positive"
         },
         {
           "id": "github-https-github-com-obra-superpowers-issues-2638-pedroreusch",
@@ -142,17 +142,6 @@
           "url": "https://github.com/obra/superpowers/issues/2638",
           "score": 3,
           "sentiment": "neutral"
-        },
-        {
-          "id": "github-https-github-com-obra-superpowers-issues-2750-hephyrian",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "Hephyrian",
-          "date": "2026-11-25",
-          "text": "using-superpowers: session-start auto-triggering does not fire and no superpowers skill is invoked (Antigravity) - [x] I searched existing issues and this is not a duplicate (searched: `\"antigravity\"`, `\"SessionStart\"`, `\"bootstrap\"`, `\"hooks.json\"`, `\"auto-trigger\"`; closest: #2247 `\"Antigravity (agy): plugin hooks.json fails to parse — the using-superpowers bootstrap never loads\"` [closed on v7.0.0, inviting a new issue with agy version and transcript if `using-superpowers` still does not load], #2638 `\"writing-plans / using-superpowers: multi-step cleanup executed directly after diagnostic ",
-          "url": "https://github.com/obra/superpowers/issues/2750",
-          "score": 2,
-          "sentiment": "negative"
         },
         {
           "id": "github-https-github-com-obra-superpowers-issues-2797-ashish1104",
@@ -311,6 +300,17 @@
           "sentiment": "negative"
         },
         {
+          "id": "github-https-github-com-obra-superpowers-issues-2034-vida994",
+          "source": "github",
+          "sourceLabel": "GitHub",
+          "author": "vida994",
+          "date": "2026-07-24",
+          "text": "Subagent dispatches outside SDD have no model guidance, so they inherit the session model ### Summary `subagent-driven-development` treats the subagent model as a required, explicit choice. Every other skill that dispatches a subagent omits it entirely, so those dispatches silently inherit the session model — the exact failure SDD's own guidance calls out. ### The inconsistency SDD's prompt templates make it a required field: ``` Subagent (general-purpose): model: [MODEL — REQUIRED: choose per SKILL.md Model Selection; an omitted model silently inherits the session's most expensive one] ``` an",
+          "url": "https://github.com/obra/superpowers/issues/2034",
+          "score": 4,
+          "sentiment": "positive"
+        },
+        {
           "id": "github-https-github-com-obra-superpowers-issues-2446-tjs0",
           "source": "github",
           "sourceLabel": "GitHub",
@@ -320,17 +320,6 @@
           "url": "https://github.com/obra/superpowers/issues/2446",
           "score": 1,
           "sentiment": "negative"
-        },
-        {
-          "id": "github-https-github-com-obra-superpowers-issues-2817-aryatafvizi",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "aryatafvizi",
-          "date": "2026-12-18",
-          "text": "render-graphs.js reads only SKILL.md, so diagrams in a skill's supporting files are never rendered - [x] I searched existing issues and this is not a duplicate ## Who's filing this report? (required) Claude Opus 5.5 (claude-opus-5-5) in Claude Code 2.1.352, drafting for my human partner, who reviews this text before filing it. Their instructions were to verify findings that Counterfact (an analyzer for agent prompts and skills) reported on this repository against the source, reproduce what can be computed, and draft issues for the ones that hold up. This came from that static analysis and a lo",
-          "url": "https://github.com/obra/superpowers/issues/2817",
-          "score": 0,
-          "sentiment": "negative"
         }
       ]
     },
@@ -338,8 +327,19 @@
       "slug": "requesting-code-review",
       "ecosystem": "superpowers",
       "displayName": "Requesting Code Review",
-      "feedbackCount": 4,
+      "feedbackCount": 5,
       "comments": [
+        {
+          "id": "github-https-github-com-obra-superpowers-issues-2034-vida994",
+          "source": "github",
+          "sourceLabel": "GitHub",
+          "author": "vida994",
+          "date": "2026-07-24",
+          "text": "Subagent dispatches outside SDD have no model guidance, so they inherit the session model ### Summary `subagent-driven-development` treats the subagent model as a required, explicit choice. Every other skill that dispatches a subagent omits it entirely, so those dispatches silently inherit the session model — the exact failure SDD's own guidance calls out. ### The inconsistency SDD's prompt templates make it a required field: ``` Subagent (general-purpose): model: [MODEL — REQUIRED: choose per SKILL.md Model Selection; an omitted model silently inherits the session's most expensive one] ``` an",
+          "url": "https://github.com/obra/superpowers/issues/2034",
+          "score": 4,
+          "sentiment": "positive"
+        },
         {
           "id": "github-https-github-com-obra-superpowers-issues-2750-hephyrian",
           "source": "github",
