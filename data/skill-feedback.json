@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-21T06:42:55Z",
+    "lastUpdated": "2026-12-22T06:56:42Z",
     "skillCount": 20,
     "totalComments": 84,
     "sources": [
@@ -18,17 +18,6 @@
       "feedbackCount": 3,
       "comments": [
         {
-          "id": "github-https-github-com-obra-superpowers-issues-2377-haruntekin89",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "haruntekin89",
-          "date": "2026-09-24",
-          "text": "Pressure-language bootstrap and narration suppressors degrade behavior on current Claude models Found during a prompt audit of my global Claude Code setup (target models: Claude Fable 5.1 as main model, Claude Opus 5.5 for subagents). Line numbers are against `main` today. Happy to turn any of this into a PR. ## 1. The session-start bootstrap is a pressure booster, injected into every context `hooks/session-start:27` wraps the whole `using-superpowers` skill in `<EXTREMELY_IMPORTANT>` and injects it on `startup|clear|compact`. The skill body (`skills/using-superpowers/SKILL.md:10-16`) says: > ",
-          "url": "https://github.com/obra/superpowers/issues/2377",
-          "score": 9,
-          "sentiment": "negative"
-        },
-        {
           "id": "github-https-github-com-obra-superpowers-issues-2034-vida994",
           "source": "github",
           "sourceLabel": "GitHub",
@@ -45,9 +34,20 @@
           "sourceLabel": "GitHub",
           "author": "aryatafvizi",
           "date": "2026-12-18",
-          "text": "Visual companion multi-select click events omit the selected state - [x] I searched existing issues and this is not a duplicate ## Who's filing this report? (required) Claude Opus 5.5 (claude-opus-5-5) in Claude Code 2.1.352, drafting for my human partner, who reviews this text before filing it. Their instructions were to verify findings that Counterfact (an analyzer for agent prompts and skills) reported on this repository against the source, reproduce what can be computed, and draft issues for the ones that hold up. This came from that static analysis and a local reproduction, not from a fai",
+          "text": "Multi-select events can identify a deselected option as the final choice The click events in `skills/brainstorming/scripts/helper.js` omit the resulting selection state, while the guidance says the last choice is typically the final selection. If left: A user may have a deselected option treated as their final choice. Suggested fix: Include the selected choices after each multi-select click and document that the last event’s selected list is the final set. <details><summary>Details</summary> - [x] I searched existing issues and this is not a duplicate ## Who's filing this report? (required) Cl",
           "url": "https://github.com/obra/superpowers/issues/2818",
-          "score": 0,
+          "score": 1,
+          "sentiment": "negative"
+        },
+        {
+          "id": "github-https-github-com-obra-superpowers-issues-2817-aryatafvizi",
+          "source": "github",
+          "sourceLabel": "GitHub",
+          "author": "aryatafvizi",
+          "date": "2026-12-18",
+          "text": "Flowcharts in skill supporting files are skipped during rendering The renderer in `skills/writing-skills/render-graphs.js` reads only the main skill file, although the flowchart guidance covers a skill’s diagrams in supporting files too. If left: A user may get no diagrams or an incomplete set without an error. Suggested fix: Read the main skill file first and then other Markdown files under the skill directory, excluding generated diagrams and dependencies. Prefix supporting-file output names with their relative paths and add numeric suffixes for collisions. <details><summary>Details</summary",
+          "url": "https://github.com/obra/superpowers/issues/2817",
+          "score": 1,
           "sentiment": "negative"
         }
       ]
@@ -108,9 +108,9 @@
           "sourceLabel": "GitHub",
           "author": "aryatafvizi",
           "date": "2026-12-18",
-          "text": "render-graphs.js reads only SKILL.md, so diagrams in a skill's supporting files are never rendered - [x] I searched existing issues and this is not a duplicate ## Who's filing this report? (required) Claude Opus 5.5 (claude-opus-5-5) in Claude Code 2.1.352, drafting for my human partner, who reviews this text before filing it. Their instructions were to verify findings that Counterfact (an analyzer for agent prompts and skills) reported on this repository against the source, reproduce what can be computed, and draft issues for the ones that hold up. This came from that static analysis and a lo",
+          "text": "Flowcharts in skill supporting files are skipped during rendering The renderer in `skills/writing-skills/render-graphs.js` reads only the main skill file, although the flowchart guidance covers a skill’s diagrams in supporting files too. If left: A user may get no diagrams or an incomplete set without an error. Suggested fix: Read the main skill file first and then other Markdown files under the skill directory, excluding generated diagrams and dependencies. Prefix supporting-file output names with their relative paths and add numeric suffixes for collisions. <details><summary>Details</summary",
           "url": "https://github.com/obra/superpowers/issues/2817",
-          "score": 0,
+          "score": 1,
           "sentiment": "negative"
         }
       ]
@@ -119,7 +119,7 @@
       "slug": "writing-plans",
       "ecosystem": "superpowers",
       "displayName": "Writing Plans",
-      "feedbackCount": 3,
+      "feedbackCount": 2,
       "comments": [
         {
           "id": "github-https-github-com-obra-superpowers-issues-2034-vida994",
@@ -142,17 +142,6 @@
           "url": "https://github.com/obra/superpowers/issues/2638",
           "score": 3,
           "sentiment": "neutral"
-        },
-        {
-          "id": "github-https-github-com-obra-superpowers-issues-2797-ashish1104",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "ashish1104",
-          "date": "2026-12-14",
-          "text": "[Skill Proposal]: architecture-simplifier — first-principles architecture review & de-complexing skill - [x] I searched existing issues and this has not been proposed before ## Who's filing this request? (required) Filed on behalf of human partner **Ashish Gupta (`@ashish1104`)** by their Antigravity CLI agent. Instructions from Ashish: contribute the `architecture-simplifier` skill (where the agent thinks about the overall system from first principles, independently derives a minimal architecture, compares it against the current codebase with the goal of simplification, and checks removals ag",
-          "url": "https://github.com/obra/superpowers/issues/2797",
-          "score": 1,
-          "sentiment": "negative"
         }
       ]
     },
@@ -212,9 +201,9 @@
           "sourceLabel": "GitHub",
           "author": "aryatafvizi",
           "date": "2026-12-18",
-          "text": "render-graphs.js reads only SKILL.md, so diagrams in a skill's supporting files are never rendered - [x] I searched existing issues and this is not a duplicate ## Who's filing this report? (required) Claude Opus 5.5 (claude-opus-5-5) in Claude Code 2.1.352, drafting for my human partner, who reviews this text before filing it. Their instructions were to verify findings that Counterfact (an analyzer for agent prompts and skills) reported on this repository against the source, reproduce what can be computed, and draft issues for the ones that hold up. This came from that static analysis and a lo",
+          "text": "Flowcharts in skill supporting files are skipped during rendering The renderer in `skills/writing-skills/render-graphs.js` reads only the main skill file, although the flowchart guidance covers a skill’s diagrams in supporting files too. If left: A user may get no diagrams or an incomplete set without an error. Suggested fix: Read the main skill file first and then other Markdown files under the skill directory, excluding generated diagrams and dependencies. Prefix supporting-file output names with their relative paths and add numeric suffixes for collisions. <details><summary>Details</summary",
           "url": "https://github.com/obra/superpowers/issues/2817",
-          "score": 0,
+          "score": 1,
           "sentiment": "negative"
         }
       ]
@@ -286,7 +275,7 @@
       "slug": "subagent-driven-development",
       "ecosystem": "superpowers",
       "displayName": "Subagent-Driven Development",
-      "feedbackCount": 3,
+      "feedbackCount": 4,
       "comments": [
         {
           "id": "github-https-github-com-obra-superpowers-issues-2377-haruntekin89",
@@ -311,13 +300,24 @@
           "sentiment": "positive"
         },
         {
-          "id": "github-https-github-com-obra-superpowers-issues-2446-tjs0",
+          "id": "github-https-github-com-obra-superpowers-issues-2817-aryatafvizi",
           "source": "github",
           "sourceLabel": "GitHub",
-          "author": "tjs0",
-          "date": "2026-10-02",
-          "text": "Final whole-branch review: code-reviewer.md re-derives the diff and has no model slot, contrary to SDD's Final Review - [x] I searched existing issues and this is not a duplicate ## Environment (required) | Field | Value | |-------|-------| | Superpowers version | 6.4.1 (checked against main, unchanged) | | Harness (Claude Code, Cursor, etc.) | Claude Code | | Harness version | 2.1.288 | | Your model + version | claude-opus-5-5 (found during a prompt audit) | | All plugins installed | superpowers, commit-commands, github, context7, rust-analyzer-lsp | | OS + shell | Linux, bash | ## Is this a ",
-          "url": "https://github.com/obra/superpowers/issues/2446",
+          "author": "aryatafvizi",
+          "date": "2026-12-18",
+          "text": "Flowcharts in skill supporting files are skipped during rendering The renderer in `skills/writing-skills/render-graphs.js` reads only the main skill file, although the flowchart guidance covers a skill’s diagrams in supporting files too. If left: A user may get no diagrams or an incomplete set without an error. Suggested fix: Read the main skill file first and then other Markdown files under the skill directory, excluding generated diagrams and dependencies. Prefix supporting-file output names with their relative paths and add numeric suffixes for collisions. <details><summary>Details</summary",
+          "url": "https://github.com/obra/superpowers/issues/2817",
+          "score": 1,
+          "sentiment": "negative"
+        },
+        {
+          "id": "github-https-github-com-obra-superpowers-issues-2821-32i",
+          "source": "github",
+          "sourceLabel": "GitHub",
+          "author": "32i",
+          "date": "2026-12-21",
+          "text": "subagent-driven-development: every dispatch names a model, so a configured CLAUDE_CODE_SUBAGENT_MODEL=sonnet never applies and \"standard\"-tier implementers ran on Opus overnight (Claude Code) - [x] I searched existing issues and this is not a duplicate (searched: \"subagent model selection\", \"standard model tier\", \"specify the model explicitly\", \"CLAUDE_CODE_SUBAGENT_MODEL\", \"subagent-driven-development opus cost\", \"model tier cheap capable\", \"standard model\", \"mid-tier\", \"default subagent model\", \"subagent model env\"; closest: #2096 \"subagent-driven-development: 'most capable available model' ",
+          "url": "https://github.com/obra/superpowers/issues/2821",
           "score": 1,
           "sentiment": "negative"
         }
@@ -390,7 +390,7 @@
       "slug": "using-superpowers",
       "ecosystem": "superpowers",
       "displayName": "Using Superpowers",
-      "feedbackCount": 3,
+      "feedbackCount": 2,
       "comments": [
         {
           "id": "github-https-github-com-obra-superpowers-issues-2377-haruntekin89",
@@ -413,17 +413,6 @@
           "url": "https://github.com/obra/superpowers/issues/2638",
           "score": 3,
           "sentiment": "neutral"
-        },
-        {
-          "id": "github-https-github-com-obra-superpowers-issues-2809-skytyphon",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "SkyTyphon",
-          "date": "2026-12-16",
-          "text": "SessionStart hook ignores skillOverrides \"name-only\", always injects full using-superpowers SKILL.md content `hooks/session-start` reads `skills/using-superpowers/SKILL.md` directly and always injects its full content as `additionalContext` on every session start (startup/clear/compact), regardless of the user's `settings.json`. Setting: ```json \"skillOverrides\": { \"superpowers:using-superpowers\": \"name-only\" } ``` correctly makes `using-superpowers` show as name + description only in the normal skill listing, but has no effect on this hook: the hook doesn't read `settings.json` at all, so the",
-          "url": "https://github.com/obra/superpowers/issues/2809",
-          "score": 0,
-          "sentiment": "positive"
         }
       ]
     },
@@ -790,17 +779,6 @@
       "feedbackCount": 7,
       "comments": [
         {
-          "id": "github-https-github-com-anthropics-skills-issues-1706-stillpimpn",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "stillpimpn",
-          "date": "2026-09-02",
-          "text": "skill-creator: parallel trigger-eval workers share one commands dir, collapsing measured trigger rate to ~1/num_workers ## Summary `skill-creator`'s trigger-eval harness writes every worker's temp command file into a **single shared directory**, so parallel workers see each other's files. Each `claude -p` process is presented with N identical skills differing only by UUID, picks one, and is scored as \"triggered\" only if it happens to pick its own. The measured trigger rate therefore collapses toward `1/num_workers` **independently of the description being tested**. Since `--num-workers` defaul",
-          "url": "https://github.com/anthropics/skills/issues/1706",
-          "score": 3,
-          "sentiment": "positive"
-        },
-        {
           "id": "github-https-github-com-anthropics-skills-issues-2195-louis8408",
           "source": "github",
           "sourceLabel": "GitHub",
@@ -810,6 +788,28 @@
           "url": "https://github.com/anthropics/skills/issues/2195",
           "score": 1,
           "sentiment": "negative"
+        },
+        {
+          "id": "github-https-github-com-anthropics-skills-issues-2410-aryatafvizi",
+          "source": "github",
+          "sourceLabel": "GitHub",
+          "author": "aryatafvizi",
+          "date": "2026-12-18",
+          "text": "skill-creator: Analyst observations do not reach the Benchmark tab `skills/skill-creator/SKILL.md` promises analyst observations in the Benchmark tab but never instructs the workflow to copy them into the benchmark notes field. If left: A user may open the Benchmark tab after the analyst pass and see no Analysis Notes section. Suggested fix: Tell the analyst pass to write its JSON array of observations into `notes` in `<workspace>/iteration-N/benchmark.json` before launching the viewer. When using an analyzer subagent, pass that file as `benchmark_data_path` and copy its `output_path` array in",
+          "url": "https://github.com/anthropics/skills/issues/2410",
+          "score": 1,
+          "sentiment": "neutral"
+        },
+        {
+          "id": "github-https-github-com-anthropics-skills-issues-2422-a-tokyo",
+          "source": "github",
+          "sourceLabel": "GitHub",
+          "author": "a-tokyo",
+          "date": "2026-12-19",
+          "text": "skill-creator eval viewer: embedded eval output can break out of the <script> tag `skills/skill-creator/eval-viewer/generate_review.py` embeds the eval data into the review page with ```python data_json = json.dumps(embedded) return template.replace(\"/*__EMBEDDED_DATA__*/\", f\"const EMBEDDED_DATA = {data_json};\") ``` `json.dumps()` leaves `</script>` (and `<!--`) intact, so an eval output containing `</script><script>…</script>` ends the script element and runs as page JavaScript when the review page is opened. Eval outputs are model-generated, so they should be treated as untrusted. Suggested ",
+          "url": "https://github.com/anthropics/skills/issues/2422",
+          "score": 1,
+          "sentiment": "neutral"
         },
         {
           "id": "github-https-github-com-anthropics-skills-issues-2084-benharvey-bis",
@@ -845,17 +845,6 @@
           "sentiment": "negative"
         },
         {
-          "id": "github-https-github-com-anthropics-skills-issues-2422-a-tokyo",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "a-tokyo",
-          "date": "2026-12-19",
-          "text": "skill-creator eval viewer: embedded eval output can break out of the <script> tag `skills/skill-creator/eval-viewer/generate_review.py` embeds the eval data into the review page with ```python data_json = json.dumps(embedded) return template.replace(\"/*__EMBEDDED_DATA__*/\", f\"const EMBEDDED_DATA = {data_json};\") ``` `json.dumps()` leaves `</script>` (and `<!--`) intact, so an eval output containing `</script><script>…</script>` ends the script element and runs as page JavaScript when the review page is opened. Eval outputs are model-generated, so they should be treated as untrusted. Suggested ",
-          "url": "https://github.com/anthropics/skills/issues/2422",
-          "score": 0,
-          "sentiment": "neutral"
-        },
-        {
           "id": "github-https-github-com-anthropics-skills-issues-2429-blex2011",
           "source": "github",
           "sourceLabel": "GitHub",
@@ -872,7 +861,7 @@
       "slug": "mcp-builder",
       "ecosystem": "anthropics-skills",
       "displayName": "MCP Builder",
-      "feedbackCount": 3,
+      "feedbackCount": 4,
       "comments": [
         {
           "id": "github-https-github-com-anthropics-skills-issues-1091-agentupskill",
@@ -906,6 +895,17 @@
           "url": "https://github.com/anthropics/skills/issues/2278",
           "score": 0,
           "sentiment": "negative"
+        },
+        {
+          "id": "github-https-github-com-anthropics-skills-issues-2440-ascendvent",
+          "source": "github",
+          "sourceLabel": "GitHub",
+          "author": "ascendvent",
+          "date": "2026-12-21",
+          "text": "mcp-builder: synced skill is flagged by Sage for httpx2 as a suspected typosquat The `mcp-builder` skill, as synced to a Claude account and shown as \"By Anthropic\", is flagged at Claude Code session start by the Sage security plugin (v0.16.0). Sage describes `httpx2` in `scripts/requirements.txt` as an apparent typosquat and a supply chain risk. It also cites the evaluation harness's local command and network capabilities. **Assessment:** the typosquat claim looks like a false positive. `httpx2` on PyPI links to https://github.com/pydantic/httpx2. **Version note:** the synced copy's requiremen",
+          "url": "https://github.com/anthropics/skills/issues/2440",
+          "score": 0,
+          "sentiment": "neutral"
         }
       ]
     },
