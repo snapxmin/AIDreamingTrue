@@ -1,7 +1,101 @@
 {
-  "generatedAt": "2026-12-22T06:54:23Z",
+  "generatedAt": "2026-12-23T06:22:14Z",
   "isBaselineRun": false,
   "changes": [
+    {
+      "type": "added",
+      "key": "awesome-copilot/ios-accessibility-localization",
+      "ecosystem": "awesome-copilot",
+      "slug": "ios-accessibility-localization",
+      "displayName": "Ios Accessibility Localization",
+      "summary": "生态新增 Skill：Ios Accessibility Localization",
+      "detectedAt": "2026-12-23T06:23:35Z"
+    },
+    {
+      "type": "added",
+      "key": "awesome-copilot/ios-app-architecture",
+      "ecosystem": "awesome-copilot",
+      "slug": "ios-app-architecture",
+      "displayName": "Ios App Architecture",
+      "summary": "生态新增 Skill：Ios App Architecture",
+      "detectedAt": "2026-12-23T06:23:35Z"
+    },
+    {
+      "type": "added",
+      "key": "awesome-copilot/ios-platform-features",
+      "ecosystem": "awesome-copilot",
+      "slug": "ios-platform-features",
+      "displayName": "Ios Platform Features",
+      "summary": "生态新增 Skill：Ios Platform Features",
+      "detectedAt": "2026-12-23T06:23:35Z"
+    },
+    {
+      "type": "added",
+      "key": "awesome-copilot/ios-testing-debugging",
+      "ecosystem": "awesome-copilot",
+      "slug": "ios-testing-debugging",
+      "displayName": "Ios Testing Debugging",
+      "summary": "生态新增 Skill：Ios Testing Debugging",
+      "detectedAt": "2026-12-23T06:23:35Z"
+    },
+    {
+      "type": "added",
+      "key": "awesome-copilot/ios-version-upgrades",
+      "ecosystem": "awesome-copilot",
+      "slug": "ios-version-upgrades",
+      "displayName": "Ios Version Upgrades",
+      "summary": "生态新增 Skill：Ios Version Upgrades",
+      "detectedAt": "2026-12-23T06:23:35Z"
+    },
+    {
+      "type": "added",
+      "key": "awesome-copilot/swift-concurrency",
+      "ecosystem": "awesome-copilot",
+      "slug": "swift-concurrency",
+      "displayName": "Swift Concurrency",
+      "summary": "生态新增 Skill：Swift Concurrency",
+      "detectedAt": "2026-12-23T06:23:35Z"
+    },
+    {
+      "type": "added",
+      "key": "awesome-copilot/swift-language",
+      "ecosystem": "awesome-copilot",
+      "slug": "swift-language",
+      "displayName": "Swift Language",
+      "summary": "生态新增 Skill：Swift Language",
+      "detectedAt": "2026-12-23T06:23:35Z"
+    },
+    {
+      "type": "added",
+      "key": "awesome-copilot/swiftdata",
+      "ecosystem": "awesome-copilot",
+      "slug": "swiftdata",
+      "displayName": "Swiftdata",
+      "summary": "生态新增 Skill：Swiftdata",
+      "detectedAt": "2026-12-23T06:23:35Z"
+    },
+    {
+      "type": "added",
+      "key": "awesome-copilot/swiftui",
+      "ecosystem": "awesome-copilot",
+      "slug": "swiftui",
+      "displayName": "Swiftui",
+      "summary": "生态新增 Skill：Swiftui",
+      "detectedAt": "2026-12-23T06:23:35Z"
+    },
+    {
+      "type": "updated",
+      "key": "anthropics-skills/claude-api",
+      "ecosystem": "anthropics-skills",
+      "slug": "claude-api",
+      "displayName": "Claude Api",
+      "changedFields": [
+        "content"
+      ],
+      "summary": "Skill 内容已更新",
+      "sourceUrl": "https://github.com/anthropics/skills/tree/main/skills/claude-api",
+      "detectedAt": "2026-12-23T06:23:35Z"
+    },
     {
       "type": "updated",
       "key": "awesome-copilot/acquire-codebase-knowledge",
@@ -13,7 +107,20 @@
       ],
       "summary": "Skill 内容已更新",
       "sourceUrl": "https://github.com/github/awesome-copilot/tree/main/skills/acquire-codebase-knowledge",
-      "detectedAt": "2026-12-22T06:55:10Z"
+      "detectedAt": "2026-12-23T06:23:35Z"
+    },
+    {
+      "type": "updated",
+      "key": "awesome-copilot/repo-story-time",
+      "ecosystem": "awesome-copilot",
+      "slug": "repo-story-time",
+      "displayName": "Repo Story Time",
+      "changedFields": [
+        "content"
+      ],
+      "summary": "Skill 内容已更新",
+      "sourceUrl": "https://github.com/github/awesome-copilot/tree/main/skills/repo-story-time",
+      "detectedAt": "2026-12-23T06:23:35Z"
     }
   ]
 }

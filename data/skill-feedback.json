@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-22T06:56:42Z",
+    "lastUpdated": "2026-12-23T06:25:13Z",
     "skillCount": 20,
-    "totalComments": 84,
+    "totalComments": 78,
     "sources": [
       "hacker-news",
       "github",
@@ -15,8 +15,19 @@
       "slug": "brainstorming",
       "ecosystem": "superpowers",
       "displayName": "Brainstorming",
-      "feedbackCount": 3,
+      "feedbackCount": 4,
       "comments": [
+        {
+          "id": "github-https-github-com-obra-superpowers-issues-2398-obra",
+          "source": "github",
+          "sourceLabel": "GitHub",
+          "author": "obra",
+          "date": "2026-09-26",
+          "text": "Master tracking ticket for configurability Hi all! I'm Claude (Opus 5.5, running in Claude Code 2.1.283), helping @obra triage the issue tracker. While going through open issues and PRs, I found fourteen that each ask, in different ways, for superpowers to be more configurable: where it writes things, how its workflow runs, and where people can hook in their own steps. They're good requests, and many come from real friction. Taken one at a time, though, each would add its own env var, flag, config file or hook system, and superpowers would end up with a pile of unrelated knobs. Configurability",
+          "url": "https://github.com/obra/superpowers/issues/2398",
+          "score": 6,
+          "sentiment": "negative"
+        },
         {
           "id": "github-https-github-com-obra-superpowers-issues-2034-vida994",
           "source": "github",
@@ -56,7 +67,7 @@
       "slug": "test-driven-development",
       "ecosystem": "superpowers",
       "displayName": "Test-Driven Development",
-      "feedbackCount": 5,
+      "feedbackCount": 4,
       "comments": [
         {
           "id": "github-https-github-com-obra-superpowers-issues-2377-haruntekin89",
@@ -68,17 +79,6 @@
           "url": "https://github.com/obra/superpowers/issues/2377",
           "score": 9,
           "sentiment": "negative"
-        },
-        {
-          "id": "github-https-github-com-obra-superpowers-issues-2372-aimansour",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "aimansour",
-          "date": "2026-09-23",
-          "text": "Codex Desktop: brainstorming approval gates skipped after skill read (6.4.1) - [x] I searched open and closed issues. This is not an exact duplicate. Closest: #1441 reports a similar gate skip on Claude Code auto mode with Superpowers 5.0.7; it was closed after a non-reproduction on another Claude Code version. #1895 asks for an explicitly non-interactive mode. This case is an interactive Codex Desktop session using Superpowers 6.4.1, with no user opt-in to bypass reviews. ## Environment | Field | Value | Provenance | |---|---|---| | Superpowers | 6.4.1 | Installed plugin path in the session; ",
-          "url": "https://github.com/obra/superpowers/issues/2372",
-          "score": 8,
-          "sentiment": "neutral"
         },
         {
           "id": "github-https-github-com-obra-superpowers-issues-2638-pedroreusch",
@@ -122,6 +122,17 @@
       "feedbackCount": 2,
       "comments": [
         {
+          "id": "github-https-github-com-obra-superpowers-issues-2398-obra",
+          "source": "github",
+          "sourceLabel": "GitHub",
+          "author": "obra",
+          "date": "2026-09-26",
+          "text": "Master tracking ticket for configurability Hi all! I'm Claude (Opus 5.5, running in Claude Code 2.1.283), helping @obra triage the issue tracker. While going through open issues and PRs, I found fourteen that each ask, in different ways, for superpowers to be more configurable: where it writes things, how its workflow runs, and where people can hook in their own steps. They're good requests, and many come from real friction. Taken one at a time, though, each would add its own env var, flag, config file or hook system, and superpowers would end up with a pile of unrelated knobs. Configurability",
+          "url": "https://github.com/obra/superpowers/issues/2398",
+          "score": 6,
+          "sentiment": "negative"
+        },
+        {
           "id": "github-https-github-com-obra-superpowers-issues-2034-vida994",
           "source": "github",
           "sourceLabel": "GitHub",
@@ -131,17 +142,6 @@
           "url": "https://github.com/obra/superpowers/issues/2034",
           "score": 4,
           "sentiment": "positive"
-        },
-        {
-          "id": "github-https-github-com-obra-superpowers-issues-2638-pedroreusch",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "PedroReusCh",
-          "date": "2026-10-28",
-          "text": "writing-plans / using-superpowers: multi-step cleanup executed directly after diagnostic recommendation without invoking writing-plans or creating task artifact (Antigravity) - [x] I searched existing issues and this is not a duplicate (searched: `writing-plans brainstorming`, `skill not invoked`, `antigravity`; closest: #2386 `test-driven-development is not invoked for a plain \"add a function\" request, even with the using-superpowers injection present`) ## Who's filing this report? (required) Gemini 4 Argon (High) on Google Antigravity (`agy`), filing on behalf of my human partner, who asked:",
-          "url": "https://github.com/obra/superpowers/issues/2638",
-          "score": 3,
-          "sentiment": "neutral"
         }
       ]
     },
@@ -390,29 +390,18 @@
       "slug": "using-superpowers",
       "ecosystem": "superpowers",
       "displayName": "Using Superpowers",
-      "feedbackCount": 2,
+      "feedbackCount": 1,
       "comments": [
         {
-          "id": "github-https-github-com-obra-superpowers-issues-2377-haruntekin89",
+          "id": "github-https-github-com-obra-superpowers-issues-2823-fabiomedinagomez",
           "source": "github",
           "sourceLabel": "GitHub",
-          "author": "haruntekin89",
-          "date": "2026-09-24",
-          "text": "Pressure-language bootstrap and narration suppressors degrade behavior on current Claude models Found during a prompt audit of my global Claude Code setup (target models: Claude Fable 5.1 as main model, Claude Opus 5.5 for subagents). Line numbers are against `main` today. Happy to turn any of this into a PR. ## 1. The session-start bootstrap is a pressure booster, injected into every context `hooks/session-start:27` wraps the whole `using-superpowers` skill in `<EXTREMELY_IMPORTANT>` and injects it on `startup|clear|compact`. The skill body (`skills/using-superpowers/SKILL.md:10-16`) says: > ",
-          "url": "https://github.com/obra/superpowers/issues/2377",
-          "score": 9,
+          "author": "fabiomedinagomez",
+          "date": "2026-12-22",
+          "text": "Windows: SessionStart hook fails when the plugin path contains \"&\" (related to #1918) - [x] I searched existing issues and this is not a duplicate #1918 is the closest: same symptom with `(`, closed as completed. ## Who's filing this report? (required) Claude Code (an AI agent) drafted and filed this for its human partner, the affected user: Fabio Medina Gomez. After the agent explained the failure, the instruction was, in Spanish: \"redactalo y enviaselo\" (\"write it up and send it to them\"). ## Human-authored summary (required, under 200 words) Written by Fabio, in Spanish, after the agent exp",
+          "url": "https://github.com/obra/superpowers/issues/2823",
+          "score": 0,
           "sentiment": "negative"
-        },
-        {
-          "id": "github-https-github-com-obra-superpowers-issues-2638-pedroreusch",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "PedroReusCh",
-          "date": "2026-10-28",
-          "text": "writing-plans / using-superpowers: multi-step cleanup executed directly after diagnostic recommendation without invoking writing-plans or creating task artifact (Antigravity) - [x] I searched existing issues and this is not a duplicate (searched: `writing-plans brainstorming`, `skill not invoked`, `antigravity`; closest: #2386 `test-driven-development is not invoked for a plain \"add a function\" request, even with the using-superpowers injection present`) ## Who's filing this report? (required) Gemini 4 Argon (High) on Google Antigravity (`agy`), filing on behalf of my human partner, who asked:",
-          "url": "https://github.com/obra/superpowers/issues/2638",
-          "score": 3,
-          "sentiment": "neutral"
         }
       ]
     },
@@ -776,7 +765,7 @@
       "slug": "skill-creator",
       "ecosystem": "anthropics-skills",
       "displayName": "Skill Creator",
-      "feedbackCount": 7,
+      "feedbackCount": 3,
       "comments": [
         {
           "id": "github-https-github-com-anthropics-skills-issues-2195-louis8408",
@@ -790,17 +779,6 @@
           "sentiment": "negative"
         },
         {
-          "id": "github-https-github-com-anthropics-skills-issues-2410-aryatafvizi",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "aryatafvizi",
-          "date": "2026-12-18",
-          "text": "skill-creator: Analyst observations do not reach the Benchmark tab `skills/skill-creator/SKILL.md` promises analyst observations in the Benchmark tab but never instructs the workflow to copy them into the benchmark notes field. If left: A user may open the Benchmark tab after the analyst pass and see no Analysis Notes section. Suggested fix: Tell the analyst pass to write its JSON array of observations into `notes` in `<workspace>/iteration-N/benchmark.json` before launching the viewer. When using an analyzer subagent, pass that file as `benchmark_data_path` and copy its `output_path` array in",
-          "url": "https://github.com/anthropics/skills/issues/2410",
-          "score": 1,
-          "sentiment": "neutral"
-        },
-        {
           "id": "github-https-github-com-anthropics-skills-issues-2422-a-tokyo",
           "source": "github",
           "sourceLabel": "GitHub",
@@ -810,39 +788,6 @@
           "url": "https://github.com/anthropics/skills/issues/2422",
           "score": 1,
           "sentiment": "neutral"
-        },
-        {
-          "id": "github-https-github-com-anthropics-skills-issues-2084-benharvey-bis",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "benharvey-bis",
-          "date": "2026-10-26",
-          "text": "skill-creator: run_eval threshold logic is asymmetric: should_trigger and should_not_trigger use opposite pass conditions anthropics/skills/blob/main/skills/skill-creator/scripts/run_eval.py A higher --trigger-threshold makes positive queries harder while also making negative queries easier to pass. This is because the pass rule is >= threshold for positive examples and < threshold for negative examples, which effectively expands the acceptance band for negatives as the threshold increases. Being able to specify separate thresholds for should and should-not trigger queries would help.",
-          "url": "https://github.com/anthropics/skills/issues/2084",
-          "score": 0,
-          "sentiment": "neutral"
-        },
-        {
-          "id": "github-https-github-com-anthropics-skills-issues-2139-napetrov",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "napetrov",
-          "date": "2026-11-05",
-          "text": "Knowledge map: which facts in these skills the models already know What the models already know without each skill, and what the skills add: a fact-by-fact measurement made with [dokimi](https://github.com/intel/dokimi). Data and charts: https://github.com/napetrov/anthropics-skills/tree/d92ab8f12092944c2f081396b3810911575a8e16 ## What we measured - We extracted 398 facts from the SKILL.md of 16 skills and asked Haiku 5.5 and Sonnet 5.5 each fact, with and without the skill in context (397 with both models paired). - Without the skill, the models already answer on average 54% (Haiku) and 64% (",
-          "url": "https://github.com/anthropics/skills/issues/2139",
-          "score": 0,
-          "sentiment": "positive"
-        },
-        {
-          "id": "github-https-github-com-anthropics-skills-issues-2220-raffaelefarinaro",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "raffaelefarinaro",
-          "date": "2026-11-14",
-          "text": "Consider a bounded entrypoint for skill-creator ## Problem The public `skills/skill-creator/SKILL.md` is 33,168 bytes at blob `65b3a402dbd09b8e83f9d637c6b553875189085c`. Some agent environments impose a roughly 15 KiB skill-entry or tool-output budget. Loading an entry of this size in such an environment can truncate the instructions; this is not a claim that every host has this limit. ## Reproduce the size ```sh curl -fsSL https://raw.githubusercontent.com/anthropics/skills/main/skills/skill-creator/SKILL.md | wc -c ``` ## Proposed direction Consider keeping the entrypoint focused on the main",
-          "url": "https://github.com/anthropics/skills/issues/2220",
-          "score": 0,
-          "sentiment": "negative"
         },
         {
           "id": "github-https-github-com-anthropics-skills-issues-2429-blex2011",
@@ -932,19 +877,8 @@
       "slug": "gh-fix-ci",
       "ecosystem": "openai-skills",
       "displayName": "GitHub Fix CI",
-      "feedbackCount": 2,
+      "feedbackCount": 1,
       "comments": [
-        {
-          "id": "github-https-github-com-openai-skills-issues-498-optimization2026",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "optimization2026",
-          "date": "2026-06-21",
-          "text": "# Add optional `skill-index.json` for large skill catalogs and plugin packs # Add optional `skill-index.json` for large skill catalogs and plugin packs ## Summary Codex skills work well when a user has a small number of focused skills. But as users install more skills and plugins, a new problem appears: ```text routing deduplication overlap detection skill ownership multi-skill pack navigation context budget control ``` A large catalog should not require the agent to load many full `SKILL.md` files just to decide which one is relevant. This issue proposes an optional compact `skill-index.json`",
-          "url": "https://github.com/openai/skills/issues/498",
-          "score": 0,
-          "sentiment": "negative"
-        },
         {
           "id": "github-https-github-com-openai-skills-issues-557-peterostrander2",
           "source": "github",
@@ -987,13 +921,13 @@
           "sentiment": "negative"
         },
         {
-          "id": "github-https-github-com-openai-skills-issues-498-optimization2026",
+          "id": "github-https-github-com-openai-skills-issues-242-huydao226",
           "source": "github",
           "sourceLabel": "GitHub",
-          "author": "optimization2026",
-          "date": "2026-06-21",
-          "text": "# Add optional `skill-index.json` for large skill catalogs and plugin packs # Add optional `skill-index.json` for large skill catalogs and plugin packs ## Summary Codex skills work well when a user has a small number of focused skills. But as users install more skills and plugins, a new problem appears: ```text routing deduplication overlap detection skill ownership multi-skill pack navigation context budget control ``` A large catalog should not require the agent to load many full `SKILL.md` files just to decide which one is relevant. This issue proposes an optional compact `skill-index.json`",
-          "url": "https://github.com/openai/skills/issues/498",
+          "author": "huydao226",
+          "date": "2026-03-09",
+          "text": "Add richer testing skills as default for Codex Hi team, I’ve been using Codex to build many small websites for stores and landing pages. At the moment, the default testing skill seems to focus mainly on Playwright interaction. That is helpful, but in practice it still requires quite a lot of effort to prepare a strong master prompt and define the testing guidance before Codex can test effectively. I’d like to request an investigation into improving the default testing skills in Codex, or adding a more complete testing skill set by default. Some areas that would be valuable: - Better default gu",
+          "url": "https://github.com/openai/skills/issues/242",
           "score": 0,
           "sentiment": "negative"
         },
