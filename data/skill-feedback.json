@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-23T06:25:13Z",
+    "lastUpdated": "2026-12-24T06:34:37Z",
     "skillCount": 20,
-    "totalComments": 78,
+    "totalComments": 73,
     "sources": [
       "hacker-news",
       "github",
@@ -15,7 +15,7 @@
       "slug": "brainstorming",
       "ecosystem": "superpowers",
       "displayName": "Brainstorming",
-      "feedbackCount": 4,
+      "feedbackCount": 3,
       "comments": [
         {
           "id": "github-https-github-com-obra-superpowers-issues-2398-obra",
@@ -25,19 +25,8 @@
           "date": "2026-09-26",
           "text": "Master tracking ticket for configurability Hi all! I'm Claude (Opus 5.5, running in Claude Code 2.1.283), helping @obra triage the issue tracker. While going through open issues and PRs, I found fourteen that each ask, in different ways, for superpowers to be more configurable: where it writes things, how its workflow runs, and where people can hook in their own steps. They're good requests, and many come from real friction. Taken one at a time, though, each would add its own env var, flag, config file or hook system, and superpowers would end up with a pile of unrelated knobs. Configurability",
           "url": "https://github.com/obra/superpowers/issues/2398",
-          "score": 6,
+          "score": 7,
           "sentiment": "negative"
-        },
-        {
-          "id": "github-https-github-com-obra-superpowers-issues-2034-vida994",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "vida994",
-          "date": "2026-07-24",
-          "text": "Subagent dispatches outside SDD have no model guidance, so they inherit the session model ### Summary `subagent-driven-development` treats the subagent model as a required, explicit choice. Every other skill that dispatches a subagent omits it entirely, so those dispatches silently inherit the session model — the exact failure SDD's own guidance calls out. ### The inconsistency SDD's prompt templates make it a required field: ``` Subagent (general-purpose): model: [MODEL — REQUIRED: choose per SKILL.md Model Selection; an omitted model silently inherits the session's most expensive one] ``` an",
-          "url": "https://github.com/obra/superpowers/issues/2034",
-          "score": 4,
-          "sentiment": "positive"
         },
         {
           "id": "github-https-github-com-obra-superpowers-issues-2818-aryatafvizi",
@@ -67,7 +56,7 @@
       "slug": "test-driven-development",
       "ecosystem": "superpowers",
       "displayName": "Test-Driven Development",
-      "feedbackCount": 4,
+      "feedbackCount": 3,
       "comments": [
         {
           "id": "github-https-github-com-obra-superpowers-issues-2377-haruntekin89",
@@ -90,17 +79,6 @@
           "url": "https://github.com/obra/superpowers/issues/2638",
           "score": 3,
           "sentiment": "neutral"
-        },
-        {
-          "id": "github-https-github-com-obra-superpowers-issues-2799-fbacchin",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "fbacchin",
-          "date": "2026-12-15",
-          "text": "test-driven-development: a RED test built from a confidential user document copies its real figures into the repo - [x] I searched existing issues and this has not been proposed before (searched open and closed issues and PRs for \"confidential\", \"client data\", \"real data copied into tests\", \"confidential data test fixtures\": no match) ## Who's filing this request? (required) Claude (Opus 5.5) in Claude Code, filing for my human partner, the owner of this account, who hit the problem and asked me to propose the change upstream rather than patch the installed skill. Their standing instruction: c",
-          "url": "https://github.com/obra/superpowers/issues/2799",
-          "score": 2,
-          "sentiment": "negative"
         },
         {
           "id": "github-https-github-com-obra-superpowers-issues-2817-aryatafvizi",
@@ -129,7 +107,7 @@
           "date": "2026-09-26",
           "text": "Master tracking ticket for configurability Hi all! I'm Claude (Opus 5.5, running in Claude Code 2.1.283), helping @obra triage the issue tracker. While going through open issues and PRs, I found fourteen that each ask, in different ways, for superpowers to be more configurable: where it writes things, how its workflow runs, and where people can hook in their own steps. They're good requests, and many come from real friction. Taken one at a time, though, each would add its own env var, flag, config file or hook system, and superpowers would end up with a pile of unrelated knobs. Configurability",
           "url": "https://github.com/obra/superpowers/issues/2398",
-          "score": 6,
+          "score": 7,
           "sentiment": "negative"
         },
         {
@@ -149,7 +127,7 @@
       "slug": "systematic-debugging",
       "ecosystem": "superpowers",
       "displayName": "Systematic Debugging",
-      "feedbackCount": 5,
+      "feedbackCount": 3,
       "comments": [
         {
           "id": "github-https-github-com-obra-superpowers-issues-2377-haruntekin89",
@@ -163,17 +141,6 @@
           "sentiment": "negative"
         },
         {
-          "id": "github-https-github-com-obra-superpowers-issues-2699-nverheyen",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "NVerheyen",
-          "date": "2026-11-14",
-          "text": "using-superpowers: pressure wording over-triggers skills on current Claude models The `using-superpowers` skill (7.0.2, `skills/using-superpowers/SKILL.md`) relies on high-pressure wording to make the model reach for skills: - `<EXTREMELY-IMPORTANT>` blocks - \"If you think there is even a 1% chance a skill might apply … you ABSOLUTELY MUST invoke the skill.\" - \"IF A SKILL APPLIES TO YOUR TASK, YOU DO NOT HAVE A CHOICE.\" - a 12-row \"Red Flags\" table that treats any judgment about skipping a skill as rationalizing The same wording appears in `writing-skills` (\"you MUST STOP\", \"MANDATORY for EACH",
-          "url": "https://github.com/obra/superpowers/issues/2699",
-          "score": 4,
-          "sentiment": "negative"
-        },
-        {
           "id": "github-https-github-com-obra-superpowers-issues-2799-fbacchin",
           "source": "github",
           "sourceLabel": "GitHub",
@@ -182,17 +149,6 @@
           "text": "test-driven-development: a RED test built from a confidential user document copies its real figures into the repo - [x] I searched existing issues and this has not been proposed before (searched open and closed issues and PRs for \"confidential\", \"client data\", \"real data copied into tests\", \"confidential data test fixtures\": no match) ## Who's filing this request? (required) Claude (Opus 5.5) in Claude Code, filing for my human partner, the owner of this account, who hit the problem and asked me to propose the change upstream rather than patch the installed skill. Their standing instruction: c",
           "url": "https://github.com/obra/superpowers/issues/2799",
           "score": 2,
-          "sentiment": "negative"
-        },
-        {
-          "id": "github-https-github-com-obra-superpowers-issues-2797-ashish1104",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "ashish1104",
-          "date": "2026-12-14",
-          "text": "[Skill Proposal]: architecture-simplifier — first-principles architecture review & de-complexing skill - [x] I searched existing issues and this has not been proposed before ## Who's filing this request? (required) Filed on behalf of human partner **Ashish Gupta (`@ashish1104`)** by their Antigravity CLI agent. Instructions from Ashish: contribute the `architecture-simplifier` skill (where the agent thinks about the overall system from first principles, independently derives a minimal architecture, compares it against the current codebase with the goal of simplification, and checks removals ag",
-          "url": "https://github.com/obra/superpowers/issues/2797",
-          "score": 1,
           "sentiment": "negative"
         },
         {
@@ -212,7 +168,7 @@
       "slug": "verification-before-completion",
       "ecosystem": "superpowers",
       "displayName": "Verification Before Completion",
-      "feedbackCount": 5,
+      "feedbackCount": 4,
       "comments": [
         {
           "id": "github-https-github-com-obra-superpowers-issues-2377-haruntekin89",
@@ -257,17 +213,6 @@
           "url": "https://github.com/obra/superpowers/issues/2750",
           "score": 2,
           "sentiment": "negative"
-        },
-        {
-          "id": "github-https-github-com-obra-superpowers-issues-2780-arittr",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "arittr",
-          "date": "2026-12-10",
-          "text": "Skill Markdown: label lines run together into one paragraph, and lists start with no blank line above them - [x] I searched existing issues and this is not a duplicate Closest: #2378 (open) is about the same one-paragraph rendering in the specs that brainstorming writes. This issue is about the skill files themselves. #1469 and #2769 (open pull requests) each fix part of one file; see the first table and the writing-plans bullet below. ## Who's filing this report? (required) Claude Fable 5.2 in Claude Code 2.1.341 (session `5877bd5e-4a01-4747-a179-d119a59803f1`), working with Drew Ritter (`@ar",
-          "url": "https://github.com/obra/superpowers/issues/2780",
-          "score": 0,
-          "sentiment": "negative"
         }
       ]
     },
@@ -278,17 +223,6 @@
       "feedbackCount": 4,
       "comments": [
         {
-          "id": "github-https-github-com-obra-superpowers-issues-2377-haruntekin89",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "haruntekin89",
-          "date": "2026-09-24",
-          "text": "Pressure-language bootstrap and narration suppressors degrade behavior on current Claude models Found during a prompt audit of my global Claude Code setup (target models: Claude Fable 5.1 as main model, Claude Opus 5.5 for subagents). Line numbers are against `main` today. Happy to turn any of this into a PR. ## 1. The session-start bootstrap is a pressure booster, injected into every context `hooks/session-start:27` wraps the whole `using-superpowers` skill in `<EXTREMELY_IMPORTANT>` and injects it on `startup|clear|compact`. The skill body (`skills/using-superpowers/SKILL.md:10-16`) says: > ",
-          "url": "https://github.com/obra/superpowers/issues/2377",
-          "score": 9,
-          "sentiment": "negative"
-        },
-        {
           "id": "github-https-github-com-obra-superpowers-issues-2034-vida994",
           "source": "github",
           "sourceLabel": "GitHub",
@@ -298,6 +232,17 @@
           "url": "https://github.com/obra/superpowers/issues/2034",
           "score": 4,
           "sentiment": "positive"
+        },
+        {
+          "id": "github-https-github-com-obra-superpowers-issues-2293-kaiser-data",
+          "source": "github",
+          "sourceLabel": "GitHub",
+          "author": "kaiser-data",
+          "date": "2026-09-12",
+          "text": "subagent-driven-development: the ledger records no in-flight task, so an outage mid-task re-dispatches work that is already committed *Found while setting up a sequential `subagent-driven-development` run (2026-09-12), reading the skill text before dispatching Task 1. Filed rather than patched locally because the plugin is version-pinned.* *Version: **superpowers 6.1.1**. Quotes below are from that copy of `skills/subagent-driven-development/SKILL.md`.* Related but, I believe, distinct — close as duplicate if you read them as the same thing: - **#2267** — the ledger carries no cross-task *disc",
+          "url": "https://github.com/obra/superpowers/issues/2293",
+          "score": 3,
+          "sentiment": "neutral"
         },
         {
           "id": "github-https-github-com-obra-superpowers-issues-2817-aryatafvizi",
@@ -400,7 +345,7 @@
           "date": "2026-12-22",
           "text": "Windows: SessionStart hook fails when the plugin path contains \"&\" (related to #1918) - [x] I searched existing issues and this is not a duplicate #1918 is the closest: same symptom with `(`, closed as completed. ## Who's filing this report? (required) Claude Code (an AI agent) drafted and filed this for its human partner, the affected user: Fabio Medina Gomez. After the agent explained the failure, the instruction was, in Spanish: \"redactalo y enviaselo\" (\"write it up and send it to them\"). ## Human-authored summary (required, under 200 words) Written by Fabio, in Spanish, after the agent exp",
           "url": "https://github.com/obra/superpowers/issues/2823",
-          "score": 0,
+          "score": 1,
           "sentiment": "negative"
         }
       ]
@@ -768,15 +713,26 @@
       "feedbackCount": 3,
       "comments": [
         {
-          "id": "github-https-github-com-anthropics-skills-issues-2195-louis8408",
+          "id": "github-https-github-com-anthropics-skills-issues-1383-zaesche",
           "source": "github",
           "sourceLabel": "GitHub",
-          "author": "louis8408",
-          "date": "2026-11-12",
-          "text": "Proposal: add metadata.source (and version) to SKILL.md so copies can be checked for updates **The problem** When these skills are installed as Claude Code plugins, the plugin system tracks updates. But many people use copies: a `.skill` zip uploaded to Claude.ai, a folder copied into `~/.claude/skills`, or a skill vendored into a project for another agent. Once copied, nothing in the skill records where it came from, so neither the user nor their agent can tell that `pdf` or `skill-creator` has changed here since. #228 describes the team version of this: \"different versions everywhere… nobody",
-          "url": "https://github.com/anthropics/skills/issues/2195",
-          "score": 1,
+          "author": "zaesche",
+          "date": "2026-07-03",
+          "text": "skill-creator: silent benchmark failures (layout mismatch, inverted delta), broken trigger evals on Windows, and skill shadowing in trigger evals Six reproducible issues in `skills/skill-creator`, found while auditing and testing the skill end-to-end. Roughly in order of impact: ## 1. SKILL.md directory layout is silently incompatible with aggregate_benchmark.py SKILL.md instructs subagents to save to `<workspace>/iteration-<N>/eval-<ID>/<config>/outputs/` and to put `grading.json` \"in each run directory\" — a flat layout with no `run-N` level. `aggregate_benchmark.py` however skips every confi",
+          "url": "https://github.com/anthropics/skills/issues/1383",
+          "score": 5,
           "sentiment": "negative"
+        },
+        {
+          "id": "github-https-github-com-anthropics-skills-issues-2410-aryatafvizi",
+          "source": "github",
+          "sourceLabel": "GitHub",
+          "author": "aryatafvizi",
+          "date": "2026-12-18",
+          "text": "skill-creator: Analyst observations do not reach the Benchmark tab `skills/skill-creator/SKILL.md` promises analyst observations in the Benchmark tab but never instructs the workflow to copy them into the benchmark notes field. If left: A user may open the Benchmark tab after the analyst pass and see no Analysis Notes section. Suggested fix: Tell the analyst pass to write its JSON array of observations into `notes` in `<workspace>/iteration-N/benchmark.json` before launching the viewer. When using an analyzer subagent, pass that file as `benchmark_data_path` and copy its `output_path` array in",
+          "url": "https://github.com/anthropics/skills/issues/2410",
+          "score": 1,
+          "sentiment": "neutral"
         },
         {
           "id": "github-https-github-com-anthropics-skills-issues-2422-a-tokyo",
@@ -788,17 +744,6 @@
           "url": "https://github.com/anthropics/skills/issues/2422",
           "score": 1,
           "sentiment": "neutral"
-        },
-        {
-          "id": "github-https-github-com-anthropics-skills-issues-2429-blex2011",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "blex2011",
-          "date": "2026-12-20",
-          "text": "skill-creator run_eval.py leaves orphan Bash tool shells after it sends SIGKILL to claude -p run_single_query() in skills/skill-creator/scripts/run_eval.py stops each claude -p child with process.kill() (SIGKILL). Claude Code has no chance to stop its Bash tool shells. Each shell has its own process group, so the shell survives the kill. Launchd, which is pid 1, adopts it. A find or grep in that shell keeps running. The runner returns early after it sees the first tool call that is not Skill or Read, so a kill while a command is running is common. Incident A description-optimization run with r",
-          "url": "https://github.com/anthropics/skills/issues/2429",
-          "score": 0,
-          "sentiment": "neutral"
         }
       ]
     },
@@ -808,6 +753,17 @@
       "displayName": "MCP Builder",
       "feedbackCount": 4,
       "comments": [
+        {
+          "id": "github-https-github-com-anthropics-skills-issues-2440-ascendvent",
+          "source": "github",
+          "sourceLabel": "GitHub",
+          "author": "ascendvent",
+          "date": "2026-12-21",
+          "text": "mcp-builder: synced skill is flagged by Sage for httpx2 as a suspected typosquat The `mcp-builder` skill, as synced to a Claude account and shown as \"By Anthropic\", is flagged at Claude Code session start by the Sage security plugin (v0.16.0). Sage describes `httpx2` in `scripts/requirements.txt` as an apparent typosquat and a supply chain risk. It also cites the evaluation harness's local command and network capabilities. **Assessment:** the typosquat claim looks like a false positive. `httpx2` on PyPI links to https://github.com/pydantic/httpx2. **Version note:** the synced copy's requiremen",
+          "url": "https://github.com/anthropics/skills/issues/2440",
+          "score": 1,
+          "sentiment": "neutral"
+        },
         {
           "id": "github-https-github-com-anthropics-skills-issues-1091-agentupskill",
           "source": "github",
@@ -840,17 +796,6 @@
           "url": "https://github.com/anthropics/skills/issues/2278",
           "score": 0,
           "sentiment": "negative"
-        },
-        {
-          "id": "github-https-github-com-anthropics-skills-issues-2440-ascendvent",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "ascendvent",
-          "date": "2026-12-21",
-          "text": "mcp-builder: synced skill is flagged by Sage for httpx2 as a suspected typosquat The `mcp-builder` skill, as synced to a Claude account and shown as \"By Anthropic\", is flagged at Claude Code session start by the Sage security plugin (v0.16.0). Sage describes `httpx2` in `scripts/requirements.txt` as an apparent typosquat and a supply chain risk. It also cites the evaluation harness's local command and network capabilities. **Assessment:** the typosquat claim looks like a false positive. `httpx2` on PyPI links to https://github.com/pydantic/httpx2. **Version note:** the synced copy's requiremen",
-          "url": "https://github.com/anthropics/skills/issues/2440",
-          "score": 0,
-          "sentiment": "neutral"
         }
       ]
     },
