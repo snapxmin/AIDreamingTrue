@@ -15,6 +15,21 @@
     "sourceUrl": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358"
   },
   {
+    "id": "auto-gh-automations-cron-trigger-and-more-in-cop",
+    "title": "Automations cron trigger and more in Copilot for JetBrains",
+    "date": "2026-12-24",
+    "category": "产品",
+    "topic": "Agent",
+    "company": "GitHub",
+    "heat": 70,
+    "growth": 6,
+    "sourceTier": "A",
+    "summary": "GitHub 官方 Changelog 更新：Automations cron trigger and more in Copilot for JetBrains",
+    "whyImportant": "GitHub Copilot 生态动态，影响企业开发者工作流。",
+    "impact": "关注 Agent 模式、CLI 和企业策略相关变更。",
+    "sourceUrl": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/"
+  },
+  {
     "id": "auto-claude-v2-1-357",
     "title": "Claude Code v2.1.357 发布",
     "date": "2026-12-23",
