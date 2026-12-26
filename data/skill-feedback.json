@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-25T06:43:15Z",
+    "lastUpdated": "2026-12-26T06:26:58Z",
     "skillCount": 20,
-    "totalComments": 70,
+    "totalComments": 67,
     "sources": [
       "hacker-news",
       "github",
@@ -15,7 +15,7 @@
       "slug": "brainstorming",
       "ecosystem": "superpowers",
       "displayName": "Brainstorming",
-      "feedbackCount": 3,
+      "feedbackCount": 2,
       "comments": [
         {
           "id": "github-https-github-com-obra-superpowers-issues-2398-obra",
@@ -25,18 +25,7 @@
           "date": "2026-09-26",
           "text": "Master tracking ticket for configurability Hi all! I'm Claude (Opus 5.5, running in Claude Code 2.1.283), helping @obra triage the issue tracker. While going through open issues and PRs, I found fourteen that each ask, in different ways, for superpowers to be more configurable: where it writes things, how its workflow runs, and where people can hook in their own steps. They're good requests, and many come from real friction. Taken one at a time, though, each would add its own env var, flag, config file or hook system, and superpowers would end up with a pile of unrelated knobs. Configurability",
           "url": "https://github.com/obra/superpowers/issues/2398",
-          "score": 8,
-          "sentiment": "negative"
-        },
-        {
-          "id": "github-https-github-com-obra-superpowers-issues-2818-aryatafvizi",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "aryatafvizi",
-          "date": "2026-12-18",
-          "text": "Multi-select events can identify a deselected option as the final choice The click events in `skills/brainstorming/scripts/helper.js` omit the resulting selection state, while the guidance says the last choice is typically the final selection. If left: A user may have a deselected option treated as their final choice. Suggested fix: Include the selected choices after each multi-select click and document that the last event’s selected list is the final set. <details><summary>Details</summary> - [x] I searched existing issues and this is not a duplicate ## Who's filing this report? (required) Cl",
-          "url": "https://github.com/obra/superpowers/issues/2818",
-          "score": 1,
+          "score": 10,
           "sentiment": "negative"
         },
         {
@@ -107,7 +96,7 @@
           "date": "2026-09-26",
           "text": "Master tracking ticket for configurability Hi all! I'm Claude (Opus 5.5, running in Claude Code 2.1.283), helping @obra triage the issue tracker. While going through open issues and PRs, I found fourteen that each ask, in different ways, for superpowers to be more configurable: where it writes things, how its workflow runs, and where people can hook in their own steps. They're good requests, and many come from real friction. Taken one at a time, though, each would add its own env var, flag, config file or hook system, and superpowers would end up with a pile of unrelated knobs. Configurability",
           "url": "https://github.com/obra/superpowers/issues/2398",
-          "score": 8,
+          "score": 10,
           "sentiment": "negative"
         },
         {
@@ -127,7 +116,7 @@
       "slug": "systematic-debugging",
       "ecosystem": "superpowers",
       "displayName": "Systematic Debugging",
-      "feedbackCount": 3,
+      "feedbackCount": 2,
       "comments": [
         {
           "id": "github-https-github-com-obra-superpowers-issues-2377-haruntekin89",
@@ -138,17 +127,6 @@
           "text": "Pressure-language bootstrap and narration suppressors degrade behavior on current Claude models Found during a prompt audit of my global Claude Code setup (target models: Claude Fable 5.1 as main model, Claude Opus 5.5 for subagents). Line numbers are against `main` today. Happy to turn any of this into a PR. ## 1. The session-start bootstrap is a pressure booster, injected into every context `hooks/session-start:27` wraps the whole `using-superpowers` skill in `<EXTREMELY_IMPORTANT>` and injects it on `startup|clear|compact`. The skill body (`skills/using-superpowers/SKILL.md:10-16`) says: > ",
           "url": "https://github.com/obra/superpowers/issues/2377",
           "score": 9,
-          "sentiment": "negative"
-        },
-        {
-          "id": "github-https-github-com-obra-superpowers-issues-2799-fbacchin",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "fbacchin",
-          "date": "2026-12-15",
-          "text": "test-driven-development: a RED test built from a confidential user document copies its real figures into the repo - [x] I searched existing issues and this has not been proposed before (searched open and closed issues and PRs for \"confidential\", \"client data\", \"real data copied into tests\", \"confidential data test fixtures\": no match) ## Who's filing this request? (required) Claude (Opus 5.5) in Claude Code, filing for my human partner, the owner of this account, who hit the problem and asked me to propose the change upstream rather than patch the installed skill. Their standing instruction: c",
-          "url": "https://github.com/obra/superpowers/issues/2799",
-          "score": 2,
           "sentiment": "negative"
         },
         {
@@ -688,20 +666,8 @@
       "slug": "skill-creator",
       "ecosystem": "anthropics-skills",
       "displayName": "Skill Creator",
-      "feedbackCount": 1,
-      "comments": [
-        {
-          "id": "github-https-github-com-anthropics-skills-issues-2422-a-tokyo",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "a-tokyo",
-          "date": "2026-12-19",
-          "text": "skill-creator eval viewer: embedded eval output can break out of the <script> tag `skills/skill-creator/eval-viewer/generate_review.py` embeds the eval data into the review page with ```python data_json = json.dumps(embedded) return template.replace(\"/*__EMBEDDED_DATA__*/\", f\"const EMBEDDED_DATA = {data_json};\") ``` `json.dumps()` leaves `</script>` (and `<!--`) intact, so an eval output containing `</script><script>…</script>` ends the script element and runs as page JavaScript when the review page is opened. Eval outputs are model-generated, so they should be treated as untrusted. Suggested ",
-          "url": "https://github.com/anthropics/skills/issues/2422",
-          "score": 1,
-          "sentiment": "neutral"
-        }
-      ]
+      "feedbackCount": 0,
+      "comments": []
     },
     "anthropics-skills/mcp-builder": {
       "slug": "mcp-builder",
