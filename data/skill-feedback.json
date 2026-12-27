@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-26T06:26:58Z",
+    "lastUpdated": "2026-12-27T06:17:54Z",
     "skillCount": 20,
     "totalComments": 67,
     "sources": [
@@ -15,7 +15,7 @@
       "slug": "brainstorming",
       "ecosystem": "superpowers",
       "displayName": "Brainstorming",
-      "feedbackCount": 2,
+      "feedbackCount": 1,
       "comments": [
         {
           "id": "github-https-github-com-obra-superpowers-issues-2398-obra",
@@ -26,17 +26,6 @@
           "text": "Master tracking ticket for configurability Hi all! I'm Claude (Opus 5.5, running in Claude Code 2.1.283), helping @obra triage the issue tracker. While going through open issues and PRs, I found fourteen that each ask, in different ways, for superpowers to be more configurable: where it writes things, how its workflow runs, and where people can hook in their own steps. They're good requests, and many come from real friction. Taken one at a time, though, each would add its own env var, flag, config file or hook system, and superpowers would end up with a pile of unrelated knobs. Configurability",
           "url": "https://github.com/obra/superpowers/issues/2398",
           "score": 10,
-          "sentiment": "negative"
-        },
-        {
-          "id": "github-https-github-com-obra-superpowers-issues-2835-kshitiz305",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "kshitiz305",
-          "date": "2026-12-24",
-          "text": "[bot] Automated code health review — 2026-12-24 ## Automated code health review for [obra/superpowers](https://github.com/obra/superpowers) This issue was opened automatically by a cron-driven review bot after a shallow clone and lightweight static analysis of the repository. It is intended as a starting point for maintainer triage, not as a definitive audit. ### Repository metrics - Approximate lines of code: 40,922 - Total files: 239 - Python files: 6 - JS/TS files: 13 - Go files: 0 - Rust files: 0 ### Structural checks - README present: yes - LICENSE present: yes - .gitignore present: yes -",
-          "url": "https://github.com/obra/superpowers/issues/2835",
-          "score": 0,
           "sentiment": "negative"
         }
       ]
@@ -666,8 +655,20 @@
       "slug": "skill-creator",
       "ecosystem": "anthropics-skills",
       "displayName": "Skill Creator",
-      "feedbackCount": 0,
-      "comments": []
+      "feedbackCount": 1,
+      "comments": [
+        {
+          "id": "github-https-github-com-anthropics-skills-issues-2429-blex2011",
+          "source": "github",
+          "sourceLabel": "GitHub",
+          "author": "blex2011",
+          "date": "2026-12-20",
+          "text": "skill-creator run_eval.py leaves orphan Bash tool shells after it sends SIGKILL to claude -p run_single_query() in skills/skill-creator/scripts/run_eval.py stops each claude -p child with process.kill() (SIGKILL). Claude Code has no chance to stop its Bash tool shells. Each shell has its own process group, so the shell survives the kill. Launchd, which is pid 1, adopts it. A find or grep in that shell keeps running. The runner returns early after it sees the first tool call that is not Skill or Read, so a kill while a command is running is common. Incident A description-optimization run with r",
+          "url": "https://github.com/anthropics/skills/issues/2429",
+          "score": 3,
+          "sentiment": "neutral"
+        }
+      ]
     },
     "anthropics-skills/mcp-builder": {
       "slug": "mcp-builder",
@@ -709,13 +710,13 @@
           "sentiment": "positive"
         },
         {
-          "id": "github-https-github-com-anthropics-skills-issues-2278-ujjwald16",
+          "id": "github-https-github-com-anthropics-skills-issues-2504-kshitiz305",
           "source": "github",
           "sourceLabel": "GitHub",
-          "author": "ujjwalD16",
-          "date": "2026-11-25",
-          "text": "Stale dependency floors in mcp-builder + slack-gif-creator (mcp 1.1.0, pillow 10.0.0) Hi — I scanned the skills repo at `e4bb5d96` and your own code came out clean: 166 scanner findings across two runs, every one a false positive on firsthand review (docs prose, example code, hardened eval-report builders). The issue is two stale `>=` floors in the requirements files — they're not pins, so a fresh install today resolves to the clean latest versions, but anyone installing at the floors gets old vulnerable versions: - `skills/mcp-builder/scripts/requirements.txt`: `mcp>=1.1.0` — the 1.1.0 floor ",
-          "url": "https://github.com/anthropics/skills/issues/2278",
+          "author": "kshitiz305",
+          "date": "2026-12-26",
+          "text": "[bot] Automated code health review — 2026-12-26 ## Automated code health review for [anthropics/skills](https://github.com/anthropics/skills) This issue was opened automatically by a cron-driven review bot after a shallow clone and lightweight static analysis of the repository. It is intended as a starting point for maintainer triage, not as a definitive audit. ### Repository metrics - Approximate lines of code: 187,837 - Total files: 484 - Python files: 75 - JS/TS files: 2 - Go files: 0 - Rust files: 0 ### Structural checks - README present: yes - LICENSE present: yes - .gitignore present: ye",
+          "url": "https://github.com/anthropics/skills/issues/2504",
           "score": 0,
           "sentiment": "negative"
         }
