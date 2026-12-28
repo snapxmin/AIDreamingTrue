@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-27T06:17:54Z",
+    "lastUpdated": "2026-12-28T07:13:28Z",
     "skillCount": 20,
-    "totalComments": 67,
+    "totalComments": 68,
     "sources": [
       "hacker-news",
       "github",
@@ -674,8 +674,19 @@
       "slug": "mcp-builder",
       "ecosystem": "anthropics-skills",
       "displayName": "MCP Builder",
-      "feedbackCount": 4,
+      "feedbackCount": 5,
       "comments": [
+        {
+          "id": "github-https-github-com-anthropics-skills-issues-1895-sxh313",
+          "source": "github",
+          "sourceLabel": "GitHub",
+          "author": "sxh313",
+          "date": "2026-09-27",
+          "text": "mcp-builder: repeated -e/--env and -H/--header flags in evaluation.py silently drop all but the last value ## Summary `skills/mcp-builder/scripts/evaluation.py` declares `-e/--env` and `-H/--header` as `nargs=\"+\"` options with argparse's default `store` action, so when a user repeats the flag — which the skill's own guide tells them to do — the later occurrence **replaces** the earlier one. The first value is discarded silently: no warning, no error, non-zero exit. The guide documents the repeated form twice: - `skills/mcp-builder/reference/evaluation.md:440-446` ```bash python scripts/evaluat",
+          "url": "https://github.com/anthropics/skills/issues/1895",
+          "score": 2,
+          "sentiment": "negative"
+        },
         {
           "id": "github-https-github-com-anthropics-skills-issues-2440-ascendvent",
           "source": "github",
