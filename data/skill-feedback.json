@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-28T07:39:21Z",
+    "lastUpdated": "2026-12-29T07:35:21Z",
     "skillCount": 20,
     "totalComments": 68,
     "sources": [
@@ -665,7 +665,7 @@
           "date": "2026-12-20",
           "text": "skill-creator run_eval.py leaves orphan Bash tool shells after it sends SIGKILL to claude -p run_single_query() in skills/skill-creator/scripts/run_eval.py stops each claude -p child with process.kill() (SIGKILL). Claude Code has no chance to stop its Bash tool shells. Each shell has its own process group, so the shell survives the kill. Launchd, which is pid 1, adopts it. A find or grep in that shell keeps running. The runner returns early after it sees the first tool call that is not Skill or Read, so a kill while a command is running is common. Incident A description-optimization run with r",
           "url": "https://github.com/anthropics/skills/issues/2429",
-          "score": 3,
+          "score": 4,
           "sentiment": "neutral"
         }
       ]
