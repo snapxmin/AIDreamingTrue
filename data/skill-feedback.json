@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-29T07:35:21Z",
+    "lastUpdated": "2026-12-30T06:59:58Z",
     "skillCount": 20,
-    "totalComments": 68,
+    "totalComments": 64,
     "sources": [
       "hacker-news",
       "github",
@@ -34,7 +34,7 @@
       "slug": "test-driven-development",
       "ecosystem": "superpowers",
       "displayName": "Test-Driven Development",
-      "feedbackCount": 3,
+      "feedbackCount": 2,
       "comments": [
         {
           "id": "github-https-github-com-obra-superpowers-issues-2377-haruntekin89",
@@ -46,17 +46,6 @@
           "url": "https://github.com/obra/superpowers/issues/2377",
           "score": 9,
           "sentiment": "negative"
-        },
-        {
-          "id": "github-https-github-com-obra-superpowers-issues-2638-pedroreusch",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "PedroReusCh",
-          "date": "2026-10-28",
-          "text": "writing-plans / using-superpowers: multi-step cleanup executed directly after diagnostic recommendation without invoking writing-plans or creating task artifact (Antigravity) - [x] I searched existing issues and this is not a duplicate (searched: `writing-plans brainstorming`, `skill not invoked`, `antigravity`; closest: #2386 `test-driven-development is not invoked for a plain \"add a function\" request, even with the using-superpowers injection present`) ## Who's filing this report? (required) Gemini 4 Argon (High) on Google Antigravity (`agy`), filing on behalf of my human partner, who asked:",
-          "url": "https://github.com/obra/superpowers/issues/2638",
-          "score": 3,
-          "sentiment": "neutral"
         },
         {
           "id": "github-https-github-com-obra-superpowers-issues-2817-aryatafvizi",
@@ -75,7 +64,7 @@
       "slug": "writing-plans",
       "ecosystem": "superpowers",
       "displayName": "Writing Plans",
-      "feedbackCount": 2,
+      "feedbackCount": 1,
       "comments": [
         {
           "id": "github-https-github-com-obra-superpowers-issues-2398-obra",
@@ -87,17 +76,6 @@
           "url": "https://github.com/obra/superpowers/issues/2398",
           "score": 10,
           "sentiment": "negative"
-        },
-        {
-          "id": "github-https-github-com-obra-superpowers-issues-2034-vida994",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "vida994",
-          "date": "2026-07-24",
-          "text": "Subagent dispatches outside SDD have no model guidance, so they inherit the session model ### Summary `subagent-driven-development` treats the subagent model as a required, explicit choice. Every other skill that dispatches a subagent omits it entirely, so those dispatches silently inherit the session model — the exact failure SDD's own guidance calls out. ### The inconsistency SDD's prompt templates make it a required field: ``` Subagent (general-purpose): model: [MODEL — REQUIRED: choose per SKILL.md Model Selection; an omitted model silently inherits the session's most expensive one] ``` an",
-          "url": "https://github.com/obra/superpowers/issues/2034",
-          "score": 4,
-          "sentiment": "positive"
         }
       ]
     },
@@ -228,7 +206,7 @@
       "slug": "requesting-code-review",
       "ecosystem": "superpowers",
       "displayName": "Requesting Code Review",
-      "feedbackCount": 5,
+      "feedbackCount": 4,
       "comments": [
         {
           "id": "github-https-github-com-obra-superpowers-issues-2034-vida994",
@@ -273,17 +251,6 @@
           "url": "https://github.com/obra/superpowers/issues/2797",
           "score": 1,
           "sentiment": "negative"
-        },
-        {
-          "id": "github-https-github-com-obra-superpowers-issues-2780-arittr",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "arittr",
-          "date": "2026-12-10",
-          "text": "Skill Markdown: label lines run together into one paragraph, and lists start with no blank line above them - [x] I searched existing issues and this is not a duplicate Closest: #2378 (open) is about the same one-paragraph rendering in the specs that brainstorming writes. This issue is about the skill files themselves. #1469 and #2769 (open pull requests) each fix part of one file; see the first table and the writing-plans bullet below. ## Who's filing this report? (required) Claude Fable 5.2 in Claude Code 2.1.341 (session `5877bd5e-4a01-4747-a179-d119a59803f1`), working with Drew Ritter (`@ar",
-          "url": "https://github.com/obra/superpowers/issues/2780",
-          "score": 0,
-          "sentiment": "negative"
         }
       ]
     },
@@ -291,20 +258,8 @@
       "slug": "using-superpowers",
       "ecosystem": "superpowers",
       "displayName": "Using Superpowers",
-      "feedbackCount": 1,
-      "comments": [
-        {
-          "id": "github-https-github-com-obra-superpowers-issues-2823-fabiomedinagomez",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "fabiomedinagomez",
-          "date": "2026-12-22",
-          "text": "Windows: SessionStart hook fails when the plugin path contains \"&\" (related to #1918) - [x] I searched existing issues and this is not a duplicate #1918 is the closest: same symptom with `(`, closed as completed. ## Who's filing this report? (required) Claude Code (an AI agent) drafted and filed this for its human partner, the affected user: Fabio Medina Gomez. After the agent explained the failure, the instruction was, in Spanish: \"redactalo y enviaselo\" (\"write it up and send it to them\"). ## Human-authored summary (required, under 200 words) Written by Fabio, in Spanish, after the agent exp",
-          "url": "https://github.com/obra/superpowers/issues/2823",
-          "score": 1,
-          "sentiment": "negative"
-        }
-      ]
+      "feedbackCount": 0,
+      "comments": []
     },
     "awesome-copilot/ai-ready": {
       "slug": "ai-ready",

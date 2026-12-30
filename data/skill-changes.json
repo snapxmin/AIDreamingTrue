@@ -1,5 +1,78 @@
 {
-  "generatedAt": "2026-12-29T07:30:59Z",
+  "generatedAt": "2026-12-30T06:57:28Z",
   "isBaselineRun": false,
-  "changes": []
+  "changes": [
+    {
+      "type": "added",
+      "key": "awesome-copilot/azure-container-registry-cli",
+      "ecosystem": "awesome-copilot",
+      "slug": "azure-container-registry-cli",
+      "displayName": "Azure Container Registry Cli",
+      "summary": "生态新增 Skill：Azure Container Registry Cli",
+      "detectedAt": "2026-12-30T06:58:25Z"
+    },
+    {
+      "type": "added",
+      "key": "awesome-copilot/convert-plaintext-to-md",
+      "ecosystem": "awesome-copilot",
+      "slug": "convert-plaintext-to-md",
+      "displayName": "Convert Plaintext To Md",
+      "summary": "生态新增 Skill：Convert Plaintext To Md",
+      "detectedAt": "2026-12-30T06:58:25Z"
+    },
+    {
+      "type": "added",
+      "key": "awesome-copilot/create-github-action-workflow-specification",
+      "ecosystem": "awesome-copilot",
+      "slug": "create-github-action-workflow-specification",
+      "displayName": "Create Github Action Workflow Specification",
+      "summary": "生态新增 Skill：Create Github Action Workflow Specification",
+      "detectedAt": "2026-12-30T06:58:25Z"
+    },
+    {
+      "type": "added",
+      "key": "awesome-copilot/dataverse-python-production-code",
+      "ecosystem": "awesome-copilot",
+      "slug": "dataverse-python-production-code",
+      "displayName": "Dataverse Python Production Code",
+      "summary": "生态新增 Skill：Dataverse Python Production Code",
+      "detectedAt": "2026-12-30T06:58:25Z"
+    },
+    {
+      "type": "added",
+      "key": "awesome-copilot/first-ask",
+      "ecosystem": "awesome-copilot",
+      "slug": "first-ask",
+      "displayName": "First Ask",
+      "summary": "生态新增 Skill：First Ask",
+      "detectedAt": "2026-12-30T06:58:25Z"
+    },
+    {
+      "type": "added",
+      "key": "awesome-copilot/qdrant-model-migration",
+      "ecosystem": "awesome-copilot",
+      "slug": "qdrant-model-migration",
+      "displayName": "Qdrant Model Migration",
+      "summary": "生态新增 Skill：Qdrant Model Migration",
+      "detectedAt": "2026-12-30T06:58:25Z"
+    },
+    {
+      "type": "added",
+      "key": "awesome-copilot/qdrant-scaling",
+      "ecosystem": "awesome-copilot",
+      "slug": "qdrant-scaling",
+      "displayName": "Qdrant Scaling",
+      "summary": "生态新增 Skill：Qdrant Scaling",
+      "detectedAt": "2026-12-30T06:58:25Z"
+    },
+    {
+      "type": "added",
+      "key": "openai-skills/screenshot",
+      "ecosystem": "openai-skills",
+      "slug": "screenshot",
+      "displayName": "Screenshot",
+      "summary": "生态新增 Skill：Screenshot",
+      "detectedAt": "2026-12-30T06:58:25Z"
+    }
+  ]
 }
