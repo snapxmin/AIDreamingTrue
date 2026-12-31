@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-30T06:59:58Z",
+    "lastUpdated": "2026-12-31T07:04:36Z",
     "skillCount": 20,
-    "totalComments": 64,
+    "totalComments": 63,
     "sources": [
       "hacker-news",
       "github",
@@ -18,14 +18,14 @@
       "feedbackCount": 1,
       "comments": [
         {
-          "id": "github-https-github-com-obra-superpowers-issues-2398-obra",
+          "id": "github-https-github-com-obra-superpowers-issues-2750-hephyrian",
           "source": "github",
           "sourceLabel": "GitHub",
-          "author": "obra",
-          "date": "2026-09-26",
-          "text": "Master tracking ticket for configurability Hi all! I'm Claude (Opus 5.5, running in Claude Code 2.1.283), helping @obra triage the issue tracker. While going through open issues and PRs, I found fourteen that each ask, in different ways, for superpowers to be more configurable: where it writes things, how its workflow runs, and where people can hook in their own steps. They're good requests, and many come from real friction. Taken one at a time, though, each would add its own env var, flag, config file or hook system, and superpowers would end up with a pile of unrelated knobs. Configurability",
-          "url": "https://github.com/obra/superpowers/issues/2398",
-          "score": 10,
+          "author": "Hephyrian",
+          "date": "2026-11-25",
+          "text": "using-superpowers: session-start auto-triggering does not fire and no superpowers skill is invoked (Antigravity) - [x] I searched existing issues and this is not a duplicate (searched: `\"antigravity\"`, `\"SessionStart\"`, `\"bootstrap\"`, `\"hooks.json\"`, `\"auto-trigger\"`; closest: #2247 `\"Antigravity (agy): plugin hooks.json fails to parse — the using-superpowers bootstrap never loads\"` [closed on v7.0.0, inviting a new issue with agy version and transcript if `using-superpowers` still does not load], #2638 `\"writing-plans / using-superpowers: multi-step cleanup executed directly after diagnostic ",
+          "url": "https://github.com/obra/superpowers/issues/2750",
+          "score": 3,
           "sentiment": "negative"
         }
       ]
@@ -37,14 +37,14 @@
       "feedbackCount": 2,
       "comments": [
         {
-          "id": "github-https-github-com-obra-superpowers-issues-2377-haruntekin89",
+          "id": "github-https-github-com-obra-superpowers-issues-2750-hephyrian",
           "source": "github",
           "sourceLabel": "GitHub",
-          "author": "haruntekin89",
-          "date": "2026-09-24",
-          "text": "Pressure-language bootstrap and narration suppressors degrade behavior on current Claude models Found during a prompt audit of my global Claude Code setup (target models: Claude Fable 5.1 as main model, Claude Opus 5.5 for subagents). Line numbers are against `main` today. Happy to turn any of this into a PR. ## 1. The session-start bootstrap is a pressure booster, injected into every context `hooks/session-start:27` wraps the whole `using-superpowers` skill in `<EXTREMELY_IMPORTANT>` and injects it on `startup|clear|compact`. The skill body (`skills/using-superpowers/SKILL.md:10-16`) says: > ",
-          "url": "https://github.com/obra/superpowers/issues/2377",
-          "score": 9,
+          "author": "Hephyrian",
+          "date": "2026-11-25",
+          "text": "using-superpowers: session-start auto-triggering does not fire and no superpowers skill is invoked (Antigravity) - [x] I searched existing issues and this is not a duplicate (searched: `\"antigravity\"`, `\"SessionStart\"`, `\"bootstrap\"`, `\"hooks.json\"`, `\"auto-trigger\"`; closest: #2247 `\"Antigravity (agy): plugin hooks.json fails to parse — the using-superpowers bootstrap never loads\"` [closed on v7.0.0, inviting a new issue with agy version and transcript if `using-superpowers` still does not load], #2638 `\"writing-plans / using-superpowers: multi-step cleanup executed directly after diagnostic ",
+          "url": "https://github.com/obra/superpowers/issues/2750",
+          "score": 3,
           "sentiment": "negative"
         },
         {
@@ -64,7 +64,7 @@
       "slug": "writing-plans",
       "ecosystem": "superpowers",
       "displayName": "Writing Plans",
-      "feedbackCount": 1,
+      "feedbackCount": 2,
       "comments": [
         {
           "id": "github-https-github-com-obra-superpowers-issues-2398-obra",
@@ -76,6 +76,17 @@
           "url": "https://github.com/obra/superpowers/issues/2398",
           "score": 10,
           "sentiment": "negative"
+        },
+        {
+          "id": "github-https-github-com-obra-superpowers-issues-2750-hephyrian",
+          "source": "github",
+          "sourceLabel": "GitHub",
+          "author": "Hephyrian",
+          "date": "2026-11-25",
+          "text": "using-superpowers: session-start auto-triggering does not fire and no superpowers skill is invoked (Antigravity) - [x] I searched existing issues and this is not a duplicate (searched: `\"antigravity\"`, `\"SessionStart\"`, `\"bootstrap\"`, `\"hooks.json\"`, `\"auto-trigger\"`; closest: #2247 `\"Antigravity (agy): plugin hooks.json fails to parse — the using-superpowers bootstrap never loads\"` [closed on v7.0.0, inviting a new issue with agy version and transcript if `using-superpowers` still does not load], #2638 `\"writing-plans / using-superpowers: multi-step cleanup executed directly after diagnostic ",
+          "url": "https://github.com/obra/superpowers/issues/2750",
+          "score": 3,
+          "sentiment": "negative"
         }
       ]
     },
@@ -83,28 +94,17 @@
       "slug": "systematic-debugging",
       "ecosystem": "superpowers",
       "displayName": "Systematic Debugging",
-      "feedbackCount": 2,
+      "feedbackCount": 1,
       "comments": [
         {
-          "id": "github-https-github-com-obra-superpowers-issues-2377-haruntekin89",
+          "id": "github-https-github-com-obra-superpowers-issues-2750-hephyrian",
           "source": "github",
           "sourceLabel": "GitHub",
-          "author": "haruntekin89",
-          "date": "2026-09-24",
-          "text": "Pressure-language bootstrap and narration suppressors degrade behavior on current Claude models Found during a prompt audit of my global Claude Code setup (target models: Claude Fable 5.1 as main model, Claude Opus 5.5 for subagents). Line numbers are against `main` today. Happy to turn any of this into a PR. ## 1. The session-start bootstrap is a pressure booster, injected into every context `hooks/session-start:27` wraps the whole `using-superpowers` skill in `<EXTREMELY_IMPORTANT>` and injects it on `startup|clear|compact`. The skill body (`skills/using-superpowers/SKILL.md:10-16`) says: > ",
-          "url": "https://github.com/obra/superpowers/issues/2377",
-          "score": 9,
-          "sentiment": "negative"
-        },
-        {
-          "id": "github-https-github-com-obra-superpowers-issues-2817-aryatafvizi",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "aryatafvizi",
-          "date": "2026-12-18",
-          "text": "Flowcharts in skill supporting files are skipped during rendering The renderer in `skills/writing-skills/render-graphs.js` reads only the main skill file, although the flowchart guidance covers a skill’s diagrams in supporting files too. If left: A user may get no diagrams or an incomplete set without an error. Suggested fix: Read the main skill file first and then other Markdown files under the skill directory, excluding generated diagrams and dependencies. Prefix supporting-file output names with their relative paths and add numeric suffixes for collisions. <details><summary>Details</summary",
-          "url": "https://github.com/obra/superpowers/issues/2817",
-          "score": 1,
+          "author": "Hephyrian",
+          "date": "2026-11-25",
+          "text": "using-superpowers: session-start auto-triggering does not fire and no superpowers skill is invoked (Antigravity) - [x] I searched existing issues and this is not a duplicate (searched: `\"antigravity\"`, `\"SessionStart\"`, `\"bootstrap\"`, `\"hooks.json\"`, `\"auto-trigger\"`; closest: #2247 `\"Antigravity (agy): plugin hooks.json fails to parse — the using-superpowers bootstrap never loads\"` [closed on v7.0.0, inviting a new issue with agy version and transcript if `using-superpowers` still does not load], #2638 `\"writing-plans / using-superpowers: multi-step cleanup executed directly after diagnostic ",
+          "url": "https://github.com/obra/superpowers/issues/2750",
+          "score": 3,
           "sentiment": "negative"
         }
       ]
@@ -113,7 +113,7 @@
       "slug": "verification-before-completion",
       "ecosystem": "superpowers",
       "displayName": "Verification Before Completion",
-      "feedbackCount": 4,
+      "feedbackCount": 3,
       "comments": [
         {
           "id": "github-https-github-com-obra-superpowers-issues-2377-haruntekin89",
@@ -127,15 +127,15 @@
           "sentiment": "negative"
         },
         {
-          "id": "github-https-github-com-obra-superpowers-issues-2638-pedroreusch",
+          "id": "github-https-github-com-obra-superpowers-issues-2750-hephyrian",
           "source": "github",
           "sourceLabel": "GitHub",
-          "author": "PedroReusCh",
-          "date": "2026-10-28",
-          "text": "writing-plans / using-superpowers: multi-step cleanup executed directly after diagnostic recommendation without invoking writing-plans or creating task artifact (Antigravity) - [x] I searched existing issues and this is not a duplicate (searched: `writing-plans brainstorming`, `skill not invoked`, `antigravity`; closest: #2386 `test-driven-development is not invoked for a plain \"add a function\" request, even with the using-superpowers injection present`) ## Who's filing this report? (required) Gemini 4 Argon (High) on Google Antigravity (`agy`), filing on behalf of my human partner, who asked:",
-          "url": "https://github.com/obra/superpowers/issues/2638",
+          "author": "Hephyrian",
+          "date": "2026-11-25",
+          "text": "using-superpowers: session-start auto-triggering does not fire and no superpowers skill is invoked (Antigravity) - [x] I searched existing issues and this is not a duplicate (searched: `\"antigravity\"`, `\"SessionStart\"`, `\"bootstrap\"`, `\"hooks.json\"`, `\"auto-trigger\"`; closest: #2247 `\"Antigravity (agy): plugin hooks.json fails to parse — the using-superpowers bootstrap never loads\"` [closed on v7.0.0, inviting a new issue with agy version and transcript if `using-superpowers` still does not load], #2638 `\"writing-plans / using-superpowers: multi-step cleanup executed directly after diagnostic ",
+          "url": "https://github.com/obra/superpowers/issues/2750",
           "score": 3,
-          "sentiment": "neutral"
+          "sentiment": "negative"
         },
         {
           "id": "github-https-github-com-obra-superpowers-issues-2451-abat-kek",
@@ -147,17 +147,6 @@
           "url": "https://github.com/obra/superpowers/issues/2451",
           "score": 2,
           "sentiment": "negative"
-        },
-        {
-          "id": "github-https-github-com-obra-superpowers-issues-2750-hephyrian",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "Hephyrian",
-          "date": "2026-11-25",
-          "text": "using-superpowers: session-start auto-triggering does not fire and no superpowers skill is invoked (Antigravity) - [x] I searched existing issues and this is not a duplicate (searched: `\"antigravity\"`, `\"SessionStart\"`, `\"bootstrap\"`, `\"hooks.json\"`, `\"auto-trigger\"`; closest: #2247 `\"Antigravity (agy): plugin hooks.json fails to parse — the using-superpowers bootstrap never loads\"` [closed on v7.0.0, inviting a new issue with agy version and transcript if `using-superpowers` still does not load], #2638 `\"writing-plans / using-superpowers: multi-step cleanup executed directly after diagnostic ",
-          "url": "https://github.com/obra/superpowers/issues/2750",
-          "score": 2,
-          "sentiment": "negative"
         }
       ]
     },
@@ -165,7 +154,7 @@
       "slug": "subagent-driven-development",
       "ecosystem": "superpowers",
       "displayName": "Subagent-Driven Development",
-      "feedbackCount": 3,
+      "feedbackCount": 2,
       "comments": [
         {
           "id": "github-https-github-com-obra-superpowers-issues-2293-kaiser-data",
@@ -179,25 +168,14 @@
           "sentiment": "neutral"
         },
         {
-          "id": "github-https-github-com-obra-superpowers-issues-2817-aryatafvizi",
+          "id": "github-https-github-com-obra-superpowers-issues-2750-hephyrian",
           "source": "github",
           "sourceLabel": "GitHub",
-          "author": "aryatafvizi",
-          "date": "2026-12-18",
-          "text": "Flowcharts in skill supporting files are skipped during rendering The renderer in `skills/writing-skills/render-graphs.js` reads only the main skill file, although the flowchart guidance covers a skill’s diagrams in supporting files too. If left: A user may get no diagrams or an incomplete set without an error. Suggested fix: Read the main skill file first and then other Markdown files under the skill directory, excluding generated diagrams and dependencies. Prefix supporting-file output names with their relative paths and add numeric suffixes for collisions. <details><summary>Details</summary",
-          "url": "https://github.com/obra/superpowers/issues/2817",
-          "score": 1,
-          "sentiment": "negative"
-        },
-        {
-          "id": "github-https-github-com-obra-superpowers-issues-2821-32i",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "32i",
-          "date": "2026-12-21",
-          "text": "subagent-driven-development: every dispatch names a model, so a configured CLAUDE_CODE_SUBAGENT_MODEL=sonnet never applies and \"standard\"-tier implementers ran on Opus overnight (Claude Code) - [x] I searched existing issues and this is not a duplicate (searched: \"subagent model selection\", \"standard model tier\", \"specify the model explicitly\", \"CLAUDE_CODE_SUBAGENT_MODEL\", \"subagent-driven-development opus cost\", \"model tier cheap capable\", \"standard model\", \"mid-tier\", \"default subagent model\", \"subagent model env\"; closest: #2096 \"subagent-driven-development: 'most capable available model' ",
-          "url": "https://github.com/obra/superpowers/issues/2821",
-          "score": 1,
+          "author": "Hephyrian",
+          "date": "2026-11-25",
+          "text": "using-superpowers: session-start auto-triggering does not fire and no superpowers skill is invoked (Antigravity) - [x] I searched existing issues and this is not a duplicate (searched: `\"antigravity\"`, `\"SessionStart\"`, `\"bootstrap\"`, `\"hooks.json\"`, `\"auto-trigger\"`; closest: #2247 `\"Antigravity (agy): plugin hooks.json fails to parse — the using-superpowers bootstrap never loads\"` [closed on v7.0.0, inviting a new issue with agy version and transcript if `using-superpowers` still does not load], #2638 `\"writing-plans / using-superpowers: multi-step cleanup executed directly after diagnostic ",
+          "url": "https://github.com/obra/superpowers/issues/2750",
+          "score": 3,
           "sentiment": "negative"
         }
       ]
@@ -227,7 +205,7 @@
           "date": "2026-11-25",
           "text": "using-superpowers: session-start auto-triggering does not fire and no superpowers skill is invoked (Antigravity) - [x] I searched existing issues and this is not a duplicate (searched: `\"antigravity\"`, `\"SessionStart\"`, `\"bootstrap\"`, `\"hooks.json\"`, `\"auto-trigger\"`; closest: #2247 `\"Antigravity (agy): plugin hooks.json fails to parse — the using-superpowers bootstrap never loads\"` [closed on v7.0.0, inviting a new issue with agy version and transcript if `using-superpowers` still does not load], #2638 `\"writing-plans / using-superpowers: multi-step cleanup executed directly after diagnostic ",
           "url": "https://github.com/obra/superpowers/issues/2750",
-          "score": 2,
+          "score": 3,
           "sentiment": "negative"
         },
         {
@@ -258,8 +236,20 @@
       "slug": "using-superpowers",
       "ecosystem": "superpowers",
       "displayName": "Using Superpowers",
-      "feedbackCount": 0,
-      "comments": []
+      "feedbackCount": 1,
+      "comments": [
+        {
+          "id": "github-https-github-com-obra-superpowers-issues-2750-hephyrian",
+          "source": "github",
+          "sourceLabel": "GitHub",
+          "author": "Hephyrian",
+          "date": "2026-11-25",
+          "text": "using-superpowers: session-start auto-triggering does not fire and no superpowers skill is invoked (Antigravity) - [x] I searched existing issues and this is not a duplicate (searched: `\"antigravity\"`, `\"SessionStart\"`, `\"bootstrap\"`, `\"hooks.json\"`, `\"auto-trigger\"`; closest: #2247 `\"Antigravity (agy): plugin hooks.json fails to parse — the using-superpowers bootstrap never loads\"` [closed on v7.0.0, inviting a new issue with agy version and transcript if `using-superpowers` still does not load], #2638 `\"writing-plans / using-superpowers: multi-step cleanup executed directly after diagnostic ",
+          "url": "https://github.com/obra/superpowers/issues/2750",
+          "score": 3,
+          "sentiment": "negative"
+        }
+      ]
     },
     "awesome-copilot/ai-ready": {
       "slug": "ai-ready",
