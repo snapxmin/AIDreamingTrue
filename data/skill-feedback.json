@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-31T07:04:36Z",
+    "lastUpdated": "2027-01-01T07:27:54Z",
     "skillCount": 20,
-    "totalComments": 63,
+    "totalComments": 65,
     "sources": [
       "hacker-news",
       "github",
@@ -154,19 +154,8 @@
       "slug": "subagent-driven-development",
       "ecosystem": "superpowers",
       "displayName": "Subagent-Driven Development",
-      "feedbackCount": 2,
+      "feedbackCount": 1,
       "comments": [
-        {
-          "id": "github-https-github-com-obra-superpowers-issues-2293-kaiser-data",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "kaiser-data",
-          "date": "2026-09-12",
-          "text": "subagent-driven-development: the ledger records no in-flight task, so an outage mid-task re-dispatches work that is already committed *Found while setting up a sequential `subagent-driven-development` run (2026-09-12), reading the skill text before dispatching Task 1. Filed rather than patched locally because the plugin is version-pinned.* *Version: **superpowers 6.1.1**. Quotes below are from that copy of `skills/subagent-driven-development/SKILL.md`.* Related but, I believe, distinct — close as duplicate if you read them as the same thing: - **#2267** — the ledger carries no cross-task *disc",
-          "url": "https://github.com/obra/superpowers/issues/2293",
-          "score": 3,
-          "sentiment": "neutral"
-        },
         {
           "id": "github-https-github-com-obra-superpowers-issues-2750-hephyrian",
           "source": "github",
@@ -255,7 +244,7 @@
       "slug": "ai-ready",
       "ecosystem": "awesome-copilot",
       "displayName": "AI Ready",
-      "feedbackCount": 4,
+      "feedbackCount": 5,
       "comments": [
         {
           "id": "github-https-github-com-github-awesome-copilot-issues-1750-johnpapa",
@@ -298,6 +287,17 @@
           "date": "2026-12-25",
           "text": "📋 Resource Staleness Report ### Summary - **Stale (>30 days):** 866 resources - **Aging (14–30 days):** 18 resources - **Fresh (<14 days):** 35 resources (not listed below) As of 2026-12-25. `prompts/` contains no resources. Dates come from git history, skipping renames, frontmatter-only and whitespace-only edits, merges, and bulk or formatting commits. Never-modified files use their added date. ### 🔴 Stale Resources (>30 days since last major change) To fit the issue size limit, resources sharing a date and type are grouped in one row. Names omit the folder and suffix: `agents/NAME.agent.md`,",
           "url": "https://github.com/github/awesome-copilot/issues/7492",
+          "score": 1,
+          "sentiment": "negative"
+        },
+        {
+          "id": "github-https-github-com-github-awesome-copilot-issues-7700-github-actions-bot-",
+          "source": "github",
+          "sourceLabel": "GitHub",
+          "author": "github-actions[bot]",
+          "date": "2027-01-01",
+          "text": "📋 Resource Staleness Report ### Summary - **Stale (>30 days):** 871 resources - **Aging (14–30 days):** 16 resources - **Fresh (<14 days):** 32 resources (not listed below) Audit date: 2027-01-01. There is no `prompts/` directory. Merge, rename-only, whitespace-only, frontmatter-only and bulk-maintenance commits were ignored. ### 🔴 Stale Resources (>30 days since last major change) Grouped by date and type to fit the issue size limit. Paths: `agents/<name>.agent.md`, `instructions/<name>.instructions.md`, `skills/<name>/`, `hooks/<name>/`. <details> <summary>All 871 stale resources, oldest fir",
+          "url": "https://github.com/github/awesome-copilot/issues/7700",
           "score": 0,
           "sentiment": "negative"
         }
@@ -307,7 +307,7 @@
       "slug": "security-review",
       "ecosystem": "awesome-copilot",
       "displayName": "Security Review",
-      "feedbackCount": 1,
+      "feedbackCount": 3,
       "comments": [
         {
           "id": "github-https-github-com-github-awesome-copilot-issues-7492-github-actions-bot-",
@@ -317,6 +317,28 @@
           "date": "2026-12-25",
           "text": "📋 Resource Staleness Report ### Summary - **Stale (>30 days):** 866 resources - **Aging (14–30 days):** 18 resources - **Fresh (<14 days):** 35 resources (not listed below) As of 2026-12-25. `prompts/` contains no resources. Dates come from git history, skipping renames, frontmatter-only and whitespace-only edits, merges, and bulk or formatting commits. Never-modified files use their added date. ### 🔴 Stale Resources (>30 days since last major change) To fit the issue size limit, resources sharing a date and type are grouped in one row. Names omit the folder and suffix: `agents/NAME.agent.md`,",
           "url": "https://github.com/github/awesome-copilot/issues/7492",
+          "score": 1,
+          "sentiment": "negative"
+        },
+        {
+          "id": "github-https-github-com-github-awesome-copilot-issues-7682-ely-clover",
+          "source": "github",
+          "sourceLabel": "GitHub",
+          "author": "ely-clover",
+          "date": "2026-12-31",
+          "text": "[External Plugin]: Clover Security - Kura ### Plugin name clover ### Short description Kura equips coding agents with precise security context so they can securely plan, implement, and test every change ### GitHub repository clover-security-public/agentic-security-marketplace ### Plugin path inside the repository copilot-plugin ### Ref to review v0.1.121 ### Commit SHA to review f17ae3b9bab58fd4485ef44b8efc5b4a6f5fb86e ### Version 0.1.121 ### License identifier AGPL-3.0-only ### Author name Clover Security ### Author URL https://clover.security ### Homepage URL https://docs.cloversec.io/produc",
+          "url": "https://github.com/github/awesome-copilot/issues/7682",
+          "score": 0,
+          "sentiment": "positive"
+        },
+        {
+          "id": "github-https-github-com-github-awesome-copilot-issues-7700-github-actions-bot-",
+          "source": "github",
+          "sourceLabel": "GitHub",
+          "author": "github-actions[bot]",
+          "date": "2027-01-01",
+          "text": "📋 Resource Staleness Report ### Summary - **Stale (>30 days):** 871 resources - **Aging (14–30 days):** 16 resources - **Fresh (<14 days):** 32 resources (not listed below) Audit date: 2027-01-01. There is no `prompts/` directory. Merge, rename-only, whitespace-only, frontmatter-only and bulk-maintenance commits were ignored. ### 🔴 Stale Resources (>30 days since last major change) Grouped by date and type to fit the issue size limit. Paths: `agents/<name>.agent.md`, `instructions/<name>.instructions.md`, `skills/<name>/`, `hooks/<name>/`. <details> <summary>All 871 stale resources, oldest fir",
+          "url": "https://github.com/github/awesome-copilot/issues/7700",
           "score": 0,
           "sentiment": "negative"
         }
@@ -340,17 +362,6 @@
           "sentiment": "negative"
         },
         {
-          "id": "github-https-github-com-github-awesome-copilot-issues-5114-github-actions-bot-",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "github-actions[bot]",
-          "date": "2026-10-16",
-          "text": "📋 Resource Staleness Report ### Summary - **Stale (>30 days):** 803 resources - **Aging (14–30 days):** 15 resources - **Fresh (<14 days):** 38 resources (not listed below) Note: dates come from the latest `M`/`A` commit per file (no renames; commits mentioning formatting/line endings/bulk/normalize/rename excluded). Prompts directory (`prompts/`) no longer exists. Many old dates (2025-07-02/13) reflect bulk lint-style commits that could not all be filtered, so some dates may be slightly generous. ### 🔴 Stale Resources (>30 days since last major change) <details><summary>803 stale resources (o",
-          "url": "https://github.com/github/awesome-copilot/issues/5114",
-          "score": 1,
-          "sentiment": "negative"
-        },
-        {
           "id": "github-https-github-com-github-awesome-copilot-issues-5320-github-actions-bot-",
           "source": "github",
           "sourceLabel": "GitHub",
@@ -402,6 +413,17 @@
           "date": "2026-12-25",
           "text": "📋 Resource Staleness Report ### Summary - **Stale (>30 days):** 866 resources - **Aging (14–30 days):** 18 resources - **Fresh (<14 days):** 35 resources (not listed below) As of 2026-12-25. `prompts/` contains no resources. Dates come from git history, skipping renames, frontmatter-only and whitespace-only edits, merges, and bulk or formatting commits. Never-modified files use their added date. ### 🔴 Stale Resources (>30 days since last major change) To fit the issue size limit, resources sharing a date and type are grouped in one row. Names omit the folder and suffix: `agents/NAME.agent.md`,",
           "url": "https://github.com/github/awesome-copilot/issues/7492",
+          "score": 1,
+          "sentiment": "negative"
+        },
+        {
+          "id": "github-https-github-com-github-awesome-copilot-issues-7700-github-actions-bot-",
+          "source": "github",
+          "sourceLabel": "GitHub",
+          "author": "github-actions[bot]",
+          "date": "2027-01-01",
+          "text": "📋 Resource Staleness Report ### Summary - **Stale (>30 days):** 871 resources - **Aging (14–30 days):** 16 resources - **Fresh (<14 days):** 32 resources (not listed below) Audit date: 2027-01-01. There is no `prompts/` directory. Merge, rename-only, whitespace-only, frontmatter-only and bulk-maintenance commits were ignored. ### 🔴 Stale Resources (>30 days since last major change) Grouped by date and type to fit the issue size limit. Paths: `agents/<name>.agent.md`, `instructions/<name>.instructions.md`, `skills/<name>/`, `hooks/<name>/`. <details> <summary>All 871 stale resources, oldest fir",
+          "url": "https://github.com/github/awesome-copilot/issues/7700",
           "score": 0,
           "sentiment": "negative"
         }
@@ -425,17 +447,6 @@
           "sentiment": "positive"
         },
         {
-          "id": "github-https-github-com-github-awesome-copilot-issues-5320-github-actions-bot-",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "github-actions[bot]",
-          "date": "2026-10-23",
-          "text": "📋 Resource Staleness Report ### Summary - **Stale (>30 days):** 791 resources - **Aging (14–30 days):** 17 resources - **Fresh (<14 days):** 45 resources (not listed below) Dates are from `git log` on the current checkout, ignoring commits whose messages indicate formatting, renaming, line-ending or bulk changes. Most files were last touched by large repo-wide commits, so the age figures are approximate. ### 🔴 Stale Resources (>30 days since last major change) <details> <summary>791 stale resources</summary> | Resource | Type | Last Major Change | Days Ago | |----------|------|----------------",
-          "url": "https://github.com/github/awesome-copilot/issues/5320",
-          "score": 1,
-          "sentiment": "neutral"
-        },
-        {
           "id": "github-https-github-com-github-awesome-copilot-issues-5990-github-actions-bot-",
           "source": "github",
           "sourceLabel": "GitHub",
@@ -476,6 +487,17 @@
           "date": "2026-12-25",
           "text": "📋 Resource Staleness Report ### Summary - **Stale (>30 days):** 866 resources - **Aging (14–30 days):** 18 resources - **Fresh (<14 days):** 35 resources (not listed below) As of 2026-12-25. `prompts/` contains no resources. Dates come from git history, skipping renames, frontmatter-only and whitespace-only edits, merges, and bulk or formatting commits. Never-modified files use their added date. ### 🔴 Stale Resources (>30 days since last major change) To fit the issue size limit, resources sharing a date and type are grouped in one row. Names omit the folder and suffix: `agents/NAME.agent.md`,",
           "url": "https://github.com/github/awesome-copilot/issues/7492",
+          "score": 1,
+          "sentiment": "negative"
+        },
+        {
+          "id": "github-https-github-com-github-awesome-copilot-issues-7700-github-actions-bot-",
+          "source": "github",
+          "sourceLabel": "GitHub",
+          "author": "github-actions[bot]",
+          "date": "2027-01-01",
+          "text": "📋 Resource Staleness Report ### Summary - **Stale (>30 days):** 871 resources - **Aging (14–30 days):** 16 resources - **Fresh (<14 days):** 32 resources (not listed below) Audit date: 2027-01-01. There is no `prompts/` directory. Merge, rename-only, whitespace-only, frontmatter-only and bulk-maintenance commits were ignored. ### 🔴 Stale Resources (>30 days since last major change) Grouped by date and type to fit the issue size limit. Paths: `agents/<name>.agent.md`, `instructions/<name>.instructions.md`, `skills/<name>/`, `hooks/<name>/`. <details> <summary>All 871 stale resources, oldest fir",
+          "url": "https://github.com/github/awesome-copilot/issues/7700",
           "score": 0,
           "sentiment": "negative"
         }
@@ -808,17 +830,6 @@
       "feedbackCount": 5,
       "comments": [
         {
-          "id": "github-https-github-com-github-awesome-copilot-issues-5320-github-actions-bot-",
-          "source": "github",
-          "sourceLabel": "GitHub",
-          "author": "github-actions[bot]",
-          "date": "2026-10-23",
-          "text": "📋 Resource Staleness Report ### Summary - **Stale (>30 days):** 791 resources - **Aging (14–30 days):** 17 resources - **Fresh (<14 days):** 45 resources (not listed below) Dates are from `git log` on the current checkout, ignoring commits whose messages indicate formatting, renaming, line-ending or bulk changes. Most files were last touched by large repo-wide commits, so the age figures are approximate. ### 🔴 Stale Resources (>30 days since last major change) <details> <summary>791 stale resources</summary> | Resource | Type | Last Major Change | Days Ago | |----------|------|----------------",
-          "url": "https://github.com/github/awesome-copilot/issues/5320",
-          "score": 1,
-          "sentiment": "neutral"
-        },
-        {
           "id": "github-https-github-com-github-awesome-copilot-issues-5990-github-actions-bot-",
           "source": "github",
           "sourceLabel": "GitHub",
@@ -859,6 +870,17 @@
           "date": "2026-12-25",
           "text": "📋 Resource Staleness Report ### Summary - **Stale (>30 days):** 866 resources - **Aging (14–30 days):** 18 resources - **Fresh (<14 days):** 35 resources (not listed below) As of 2026-12-25. `prompts/` contains no resources. Dates come from git history, skipping renames, frontmatter-only and whitespace-only edits, merges, and bulk or formatting commits. Never-modified files use their added date. ### 🔴 Stale Resources (>30 days since last major change) To fit the issue size limit, resources sharing a date and type are grouped in one row. Names omit the folder and suffix: `agents/NAME.agent.md`,",
           "url": "https://github.com/github/awesome-copilot/issues/7492",
+          "score": 1,
+          "sentiment": "negative"
+        },
+        {
+          "id": "github-https-github-com-github-awesome-copilot-issues-7700-github-actions-bot-",
+          "source": "github",
+          "sourceLabel": "GitHub",
+          "author": "github-actions[bot]",
+          "date": "2027-01-01",
+          "text": "📋 Resource Staleness Report ### Summary - **Stale (>30 days):** 871 resources - **Aging (14–30 days):** 16 resources - **Fresh (<14 days):** 32 resources (not listed below) Audit date: 2027-01-01. There is no `prompts/` directory. Merge, rename-only, whitespace-only, frontmatter-only and bulk-maintenance commits were ignored. ### 🔴 Stale Resources (>30 days since last major change) Grouped by date and type to fit the issue size limit. Paths: `agents/<name>.agent.md`, `instructions/<name>.instructions.md`, `skills/<name>/`, `hooks/<name>/`. <details> <summary>All 871 stale resources, oldest fir",
+          "url": "https://github.com/github/awesome-copilot/issues/7700",
           "score": 0,
           "sentiment": "negative"
         }
